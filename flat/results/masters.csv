@@ -1,0 +1,25 @@
+file,source,scene,width,height,bytes,sha256
+masters/2K/branches-5415.xyz,Blackmagic Design Pocket Cinema Camera 6k Pro,Branches,1998,1080,12947040,c7d2815ecd8aece7ad6e98ea53e11c449e9e5e3888bcf8b130a8ae94587a65e6
+masters/4K/branches-5415.xyz,Blackmagic Design Pocket Cinema Camera 6k Pro,Branches,3996,2160,51788160,bd696d5ff3fc5ee3ed0f5b3c0eb36e30bb1c4639b88421629bb8f1fd81b640fb
+masters/2K/low light-4354.xyz,Blackmagic Pocket Cinema Camera 4k,Low light,1998,1080,12947040,8f1c4b721524c145aa0234c410c71d4e339e2f2da00f525ff308b9febc754e5d
+masters/4K/low light-4354.xyz,Blackmagic Pocket Cinema Camera 4k,Low light,3996,2160,51788160,a9254ccbc68339db6ac67480e2a1ee72fcf88791719b3a0b176e4204a45319d5
+masters/2K/waterfront-4437.xyz,Blackmagic Pocket Cinema Camera 4k,Waterfront,1998,1080,12947040,68dd0c109bde02327d0fc17b993493e67d553e70318f5492f222cfcc11aeb1c3
+masters/4K/waterfront-4437.xyz,Blackmagic Pocket Cinema Camera 4k,Waterfront,3996,2160,51788160,c1d74f79f08fb7a59a1b2b5cb140d09ec0847bb801f4ea8b17f6d95a5eb94cd9
+masters/2K/workshop-970.xyz,Blackmagic URSA 4K,Workshop,1998,1080,12947040,bf94f72e72ac6bcdc52dc24658e0284393d1dc27a310abd8f6bf8601bcb182bf
+masters/4K/workshop-970.xyz,Blackmagic URSA 4K,Workshop,3996,2160,51788160,717091b32c46f90a971238badbbaa16b7237b59fa532dfcc89df8c3a109180e2
+masters/2K/leaves-4145.xyz,Sony ILCE-7C,Leaves,1998,1080,12947040,2b39468e8759bb133094a599feeab2d40331e4eb7cf4e7f0651a9d70a755ae7e
+masters/4K/leaves-4145.xyz,Sony ILCE-7C,Leaves,3996,2160,51788160,894edef5b6d5915f2dd98a0b0871fa0da992656fb76c4a08fb1ddf889a3a28e6
+masters/2K/brickwork-7790.xyz,Panasonic DC-S5M2,Brickwork,1998,1080,12947040,b79a2d41c114a90f3087360b598d43d4901f8df4a8593fe2c6b91583ed73b4cf
+masters/4K/brickwork-7790.xyz,Panasonic DC-S5M2,Brickwork,3996,2160,51788160,4f11b922e0c09c43ffa77b795df31e2259aee5fca9ff018599834c0af934d44a
+masters/2K/trail-250.xyz,Chimera,Trail,1998,1080,12947040,082186d468fdbb5f85525d7bff140bbe92e0ff779c995a7d7433ee193d5d6d79
+masters/4K/trail-250.xyz,Chimera,Trail,3996,2160,51788160,4ed35c211072e4ab11dbe218aec0047c0da68ae59546d381d3aee98fda3ec0a8
+masters/2K/portrait-790.xyz,Chimera,Portrait,1998,1080,12947040,39ad4da6a3c7247485cf57a1a13c49199a3549e82bfa6f6efaabef7b3573d1cb
+masters/4K/portrait-790.xyz,Chimera,Portrait,3996,2160,51788160,865e033e871c385abe548d79ee51e4e742ab672772cbfd2b2cabeb28ca4fd8e9
+masters/2K/fountains-4250.xyz,Chimera,Fountains,1998,1080,12947040,afa6fced2a38bed267ab19cd203be105884f47501bfc3c960db26e43584620f9
+masters/4K/fountains-4250.xyz,Chimera,Fountains,3996,2160,51788160,d5827d9a015dd6aae19e8cc9c64167f18a35bbf0eac3c09e39f0abf38d6f7542
+masters/2K/backlight-650.xyz,Sparks,Backlight,1998,1080,12947040,c68b22856ef243162b30e9fba82db1dffd44bda04cf5f9cf6f92a91887c5e962
+masters/4K/backlight-650.xyz,Sparks,Backlight,3996,2160,51788160,df3a4a476cb60601fdf7c426fec8c64fab82ab034c144bac65e1fcea89ef1e04
+masters/2K/stairwell-3750.xyz,Sparks,Stairwell,1998,1080,12947040,5fee2cfd6cb7a37c08fe09424618efc01479377f9fde71d8b80e73a297b5e0a7
+masters/4K/stairwell-3750.xyz,Sparks,Stairwell,3996,2160,51788160,9698b7818e2a330221c1ce3cfc72a3f2ca7481a20d20f9892d0d870d1b194a35
+masters/2K/grinding-5000.xyz,Sparks,Grinding,1998,1080,12947040,2441eac0f2b71a8d686234e3bd800669db0d4f3f6a591cf5f41fdbb7c25e1284
+masters/4K/grinding-5000.xyz,Sparks,Grinding,3996,2160,51788160,99e40bfbdf444653f159a726f719999c0175a3fd534cee68abebdfb4854f8a97

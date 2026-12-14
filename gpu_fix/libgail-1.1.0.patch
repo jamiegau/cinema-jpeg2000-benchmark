@@ -1,0 +1,149 @@
+diff --git a/src/core/frame_source.cpp b/src/core/frame_source.cpp
+index d541b21..278cf00 100644
+--- a/src/core/frame_source.cpp
++++ b/src/core/frame_source.cpp
+@@ -298,19 +298,28 @@ public:
+         if (!f) throw std::runtime_error("cannot open " + path);
+         uint16_t* p = (uint16_t*)dst;
+         const size_t n = (size_t)fmt_.width * fmt_.height * 3;
+-        const size_t got = fread(p, 2, n, f);
++        // The destination can be write-combined GPU upload memory. Never
++        // read it back on the CPU. Convert from cached chunks in scan order.
++        size_t got = 0;
++        while (got < n) {
++            const size_t want = std::min(n - got, scratch_.size());
++            const size_t count = fread(scratch_.data(), sizeof(uint16_t), want, f);
++            for (size_t i = 0; i < count; ++i)
++                p[got + i] = (uint16_t)((scratch_[i] * 65535u + 2047u) / 4095u);
++            got += count;
++            if (count != want) break;
++        }
+         fclose(f);
+         if (got != n)
+             throw std::runtime_error(path + " holds " + std::to_string(got) + " samples, not the " + std::to_string(n) +
+                                      " of a " + std::to_string(fmt_.width) + "x" + std::to_string(fmt_.height) + " frame");
+-        // 12-bit code -> 16-bit signal value; the gamma26/xyz color path maps it back exactly
+-        for (size_t i = 0; i < n; ++i) p[i] = (uint16_t)((p[i] * 65535u + 2047u) / 4095u);
+         return true;
+     }
+ 
+ private:
+     FrameFormat fmt_;
+     std::vector<std::string> files_;
++    std::vector<uint16_t> scratch_ = std::vector<uint16_t>(65536);
+     size_t next_ = 0;
+ };
+ 
+diff --git a/src/cuda/cuda_backend.cu b/src/cuda/cuda_backend.cu
+index 9000ec9..16c4569 100644
+--- a/src/cuda/cuda_backend.cu
++++ b/src/cuda/cuda_backend.cu
+@@ -593,7 +593,15 @@ __global__ void __launch_bounds__(64) t1mqKernel(T1mqParams P) {
+     if (gid >= P.n) return;
+     // Symbols did not fit (pathological content): some chunks were never written, and the
+     // host redoes this frame on the CPU
+-    if (P.counters[2] & 1u) return;
++    if (P.counters[2] & 1u) {
++        // Scan and compact still run before the host sees the overflow.
++        // Word 2 is a plane count, not yet a byte offset. Word 3 can
++        // still hold the previous frame's length on a reused slot.
++        P.info[4 * gid + 1] = 0;
++        P.info[4 * gid + 2] = 0;
++        P.info[4 * gid + 3] = 0;
++        return;
++    }
+     const uint32_t cb = P.perm[gid];
+     const uint32_t np = P.info[4 * cb + 1];
+     if (np == 0) {
+@@ -766,7 +774,7 @@ SlotSizes slotSizes(const FrameLayout& L, const EncodeSettings& s) {
+     z.bands = L.bands.size();
+     z.inBytes = s.input.bytes();
+     // Generous capacities; overflow is detected and falls back to the CPU coder.
+-    z.symCap = std::max<size_t>(64ull << 20, z.n * 6144);
++    z.symCap = std::max<size_t>(64ull << 20, z.n * 12288);
+     z.outCap = z.symCap / 2 + z.n * 80;
+     z.passCap = z.n * MAX_PASSES;
+     z.dataCap = std::max<size_t>(32ull << 20, z.n * 2048);
+diff --git a/src/vulkan/shaders/t1_cm.comp b/src/vulkan/shaders/t1_cm.comp
+index 6817bde..a64c71d 100644
+--- a/src/vulkan/shaders/t1_cm.comp
++++ b/src/vulkan/shaders/t1_cm.comp
+@@ -142,7 +142,10 @@ void codeZcSign(uint CL, uint CR, uint CU, uint CD, uint sgnL, uint sgnR, uint s
+ void main() {
+     lane = gl_SubgroupInvocationID;
+     sg = gl_SubgroupID;
+-    uint cb = gl_WorkGroupID.x * SUBGROUPS + sg;
++    // One code-block has 32 columns. On wave64 keep only the lower
++    // half active so subgroup reductions count precisely those columns.
++    if (lane >= 32u) return;
++    uint cb = gl_WorkGroupID.x * (gl_WorkGroupSize.x / gl_SubgroupSize) + sg;
+     if (cb >= numCblks) return;
+ 
+     U32Buf T = U32Buf(cblkTab);
+diff --git a/src/vulkan/shaders/t1_mq.comp b/src/vulkan/shaders/t1_mq.comp
+index 29ce801..f1085a6 100644
+--- a/src/vulkan/shaders/t1_mq.comp
++++ b/src/vulkan/shaders/t1_mq.comp
+@@ -74,7 +74,14 @@ void main() {
+     U32Buf CNT = U32Buf(counters);
+     // Symbols did not fit (pathological content): some chunks were never written, and the
+     // host redoes this frame on the CPU
+-    if ((CNT.v[2] & 1u) != 0u) return;
++    if ((CNT.v[2] & 1u) != 0u) {
++        // Scan and compact still run. Discard the plane count and any
++        // stale byte length before they can be used as a copy range.
++        INFO.v[4u * cb + 1u] = 0u;
++        INFO.v[4u * cb + 2u] = 0u;
++        INFO.v[4u * cb + 3u] = 0u;
++        return;
++    }
+     uint nbps = INFO.v[4u * cb];
+     uint np = INFO.v[4u * cb + 1u];
+     if (np == 0u) {
+diff --git a/src/vulkan/vk_backend.cpp b/src/vulkan/vk_backend.cpp
+index c6f9fe0..5f13806 100644
+--- a/src/vulkan/vk_backend.cpp
++++ b/src/vulkan/vk_backend.cpp
+@@ -137,7 +137,7 @@ SlotSizes slotSizes(const FrameLayout& L, const EncodeSettings& s) {
+     z.bands = L.bands.size();
+     z.inBytes = s.input.bytes();
+     // Generous capacities; overflow is detected and falls back to the CPU coder.
+-    z.symCap = std::max<size_t>(64ull << 20, z.n * 6144);
++    z.symCap = std::max<size_t>(64ull << 20, z.n * 12288);
+     z.outCap = z.symCap / 2 + z.n * 80;
+     z.passCap = z.n * kMaxPasses;
+     z.dataCap = std::max<size_t>(32ull << 20, z.n * 2048);
+@@ -509,7 +509,8 @@ private:
+         PcT1cm cm{planesA_.addr, cblkTab_.addr,     info_.addr,           passEnd_.addr, passDist_.addr,
+                   chunks_.addr,  symbols_.addr,     counters_.addr,       bandTab_.addr, frameParams_.addr,
+                   n_,            (uint32_t)symCap_, (uint32_t)kMaxPasses, W,             npix};
+-        dispatch(cb, P_T1CM, cm, (n_ + 3) / 4);
++        const uint32_t blocks = d_.blocksPerGroup_;
++        dispatch(cb, P_T1CM, cm, (n_ + blocks - 1) / blocks);
+         stageSync(cb);
+         stamp(cb, TS_T1CM);
+ 
+@@ -663,8 +664,10 @@ VulkanDevice::VulkanDevice(VkPhysicalDevice phys, const Logger& log) : phys_(phy
+         if (sscp.minSubgroupSize <= 32 && sscp.maxSubgroupSize >= 32 &&
+             (sscp.requiredSubgroupSizeStages & VK_SHADER_STAGE_COMPUTE_BIT))
+             forceSubgroup32_ = true;
++        else if (sgp.subgroupSize == 64)
++            blocksPerGroup_ = 2;
+         else
+-            throw std::runtime_error(name_ + ": Tier-1 kernel needs 32-wide subgroups");
++            throw std::runtime_error(name_ + ": Tier-1 kernel needs 32- or 64-wide subgroups");
+     }
+ 
+     uint32_t nq = 0;
+diff --git a/src/vulkan/vk_device.h b/src/vulkan/vk_device.h
+index b623fdc..f0aa1c1 100644
+--- a/src/vulkan/vk_device.h
++++ b/src/vulkan/vk_device.h
+@@ -88,6 +88,7 @@ public:
+ 
+     VkDevice dev_ = VK_NULL_HANDLE;
+     VkPhysicalDevice phys_;
++    uint32_t blocksPerGroup_ = 4;  // 128 threads, one code-block per subgroup
+     struct Queue {
+         VkQueue q = VK_NULL_HANDLE;
+         std::mutex m;

@@ -1,0 +1,134 @@
+cuda: gail_cuda13 loaded: CUDA 13.4.92, sm 75
+cuda: gail_cuda12 not loaded: libgail_cuda12.so is not next to the gail library
+cuda: device 0 NVIDIA GeForce RTX 2080 SUPER (sm_75, 48 SMs, 8.2 GB) [gail_cuda13]
+gail-enc: CINEMA4K 3996x2160, 6 levels, 25986 code-blocks, 24 fps, max 250 Mbit/s, input RGB48
+  color: X'Y'Z' pass-through
+  device 0: NVIDIA GeForce RTX 2080 SUPER (CUDA)
+frame      0 dev 0  1248670 bytes  est.PSNR  38.63 dB  T1 48.0 ms (color 1.0 dwt 1.6 q 0.0 t1 38.6) RC+T2 27.1 ms 
+frame      1 dev 0  1301946 bytes  est.PSNR  42.42 dB  T1 99.4 ms (color 0.6 dwt 3.0 q 0.0 t1 43.9) RC+T2 24.5 ms 
+frame      2 dev 0  1301764 bytes  est.PSNR  41.26 dB  T1 94.1 ms (color 23.4 dwt 14.9 q 0.0 t1 42.7) RC+T2 37.6 ms 
+frame      3 dev 0  1302062 bytes  est.PSNR  52.32 dB  T1 34.2 ms (color 1.0 dwt 17.0 q 0.0 t1 11.2) RC+T2 66.1 ms 
+frame      4 dev 0  1301107 bytes  est.PSNR  37.78 dB  T1 28.0 ms (color 3.2 dwt 1.9 q 0.0 t1 17.7) RC+T2 12.6 ms 
+frame      5 dev 0  1267364 bytes  est.PSNR  42.72 dB  T1 22.1 ms (color 0.5 dwt 1.5 q 0.0 t1 14.6) RC+T2 9.1 ms 
+frame      6 dev 0  1255321 bytes  est.PSNR  32.81 dB  T1 41.8 ms (color 0.5 dwt 2.1 q 0.0 t1 21.4) RC+T2 12.7 ms 
+frame      7 dev 0  1301835 bytes  est.PSNR  29.68 dB  T1 46.8 ms (color 3.1 dwt 2.6 q 0.0 t1 24.0) RC+T2 13.2 ms 
+frame      8 dev 0  1301819 bytes  est.PSNR  39.48 dB  T1 34.2 ms (color 4.2 dwt 7.4 q 0.0 t1 17.1) RC+T2 12.9 ms 
+frame      9 dev 0  1302026 bytes  est.PSNR  53.31 dB  T1 12.7 ms (color 0.4 dwt 1.5 q 0.0 t1 6.2) RC+T2 68.8 ms 
+frame     10 dev 0  1302038 bytes  est.PSNR  45.86 dB  T1 44.5 ms (color 11.9 dwt 9.6 q 0.0 t1 18.4) RC+T2 117.7 ms 
+frame     11 dev 0  1301493 bytes  est.PSNR  45.91 dB  T1 31.6 ms (color 3.5 dwt 9.5 q 0.0 t1 13.1) RC+T2 150.9 ms 
+frame     12 dev 0  1301835 bytes  est.PSNR  29.64 dB  T1 81.1 ms (color 4.8 dwt 18.5 q 0.0 t1 50.1) RC+T2 24.8 ms 
+frame     13 dev 0  1255062 bytes  est.PSNR  32.73 dB  T1 33.2 ms (color 0.5 dwt 1.5 q 0.0 t1 25.4) RC+T2 14.9 ms 
+frame     14 dev 0  1302026 bytes  est.PSNR  53.31 dB  T1 13.8 ms (color 0.4 dwt 1.5 q 0.0 t1 7.3) RC+T2 76.6 ms 
+frame     15 dev 0  1301764 bytes  est.PSNR  41.26 dB  T1 30.5 ms (color 0.5 dwt 1.9 q 0.0 t1 12.8) RC+T2 112.6 ms 
+frame     16 dev 0  1301819 bytes  est.PSNR  39.15 dB  T1 50.5 ms (color 9.5 dwt 7.5 q 0.0 t1 14.9) RC+T2 122.7 ms 
+frame     17 dev 0  1266711 bytes  est.PSNR  42.04 dB  T1 42.6 ms (color 10.3 dwt 3.2 q 0.0 t1 23.3) RC+T2 16.5 ms 
+frame     18 dev 0  1299728 bytes  est.PSNR  47.11 dB  T1 17.9 ms (color 0.5 dwt 1.5 q 0.0 t1 10.6) RC+T2 9.3 ms 
+frame     19 dev 0  1299530 bytes  est.PSNR  46.95 dB  T1 19.0 ms (color 0.5 dwt 1.5 q 0.0 t1 11.9) RC+T2 13.4 ms 
+frame     20 dev 0  1301210 bytes  est.PSNR  43.48 dB  T1 23.0 ms (color 0.5 dwt 1.5 q 0.0 t1 14.2) RC+T2 9.4 ms 
+frame     21 dev 0  1249369 bytes  est.PSNR  38.71 dB  T1 26.6 ms (color 0.5 dwt 2.9 q 0.0 t1 17.9) RC+T2 13.1 ms 
+frame     22 dev 0  1302062 bytes  est.PSNR  52.32 dB  T1 15.6 ms (color 0.5 dwt 1.5 q 0.0 t1 8.8) RC+T2 87.2 ms 
+frame     23 dev 0  1301107 bytes  est.PSNR  37.78 dB  T1 44.6 ms (color 0.5 dwt 1.5 q 0.0 t1 20.7) RC+T2 10.7 ms 
+frame     24 dev 0  1302062 bytes  est.PSNR  52.32 dB  T1 36.8 ms (color 0.8 dwt 15.5 q 0.0 t1 15.1) RC+T2 74.4 ms 
+frame     25 dev 0  1301835 bytes  est.PSNR  29.68 dB  T1 39.2 ms (color 4.7 dwt 8.1 q 0.0 t1 20.6) RC+T2 11.8 ms 
+frame     26 dev 0  1301493 bytes  est.PSNR  45.98 dB  T1 25.4 ms (color 0.5 dwt 1.5 q 0.0 t1 17.5) RC+T2 14.3 ms 
+frame     27 dev 0  1301694 bytes  est.PSNR  53.69 dB  T1 19.4 ms (color 0.4 dwt 1.5 q 0.0 t1 12.4) RC+T2 10.0 ms 
+frame     28 dev 0  1249369 bytes  est.PSNR  38.71 dB  T1 38.3 ms (color 0.5 dwt 1.5 q 0.0 t1 17.1) RC+T2 24.7 ms 
+frame     29 dev 0  1301978 bytes  est.PSNR  37.60 dB  T1 50.3 ms (color 0.9 dwt 1.7 q 0.0 t1 31.6) RC+T2 18.7 ms 
+frame     30 dev 0  1301537 bytes  est.PSNR  42.45 dB  T1 43.9 ms (color 1.4 dwt 12.9 q 0.0 t1 23.7) RC+T2 15.6 ms 
+frame     31 dev 0  1302038 bytes  est.PSNR  45.86 dB  T1 17.2 ms (color 0.5 dwt 1.5 q 0.0 t1 10.5) RC+T2 119.1 ms 
+frame     32 dev 0  1301819 bytes  est.PSNR  39.45 dB  T1 54.3 ms (color 0.5 dwt 1.6 q 0.0 t1 20.5) RC+T2 16.6 ms 
+frame     33 dev 0  1255321 bytes  est.PSNR  32.77 dB  T1 61.8 ms (color 2.6 dwt 18.5 q 0.0 t1 34.6) RC+T2 18.7 ms 
+frame     34 dev 0  1301024 bytes  est.PSNR  42.34 dB  T1 18.1 ms (color 0.5 dwt 1.5 q 0.0 t1 11.1) RC+T2 7.8 ms 
+frame     35 dev 0  1267157 bytes  est.PSNR  42.21 dB  T1 23.9 ms (color 0.5 dwt 1.5 q 0.0 t1 16.6) RC+T2 9.7 ms 
+frame     36 dev 0  1255321 bytes  est.PSNR  32.77 dB  T1 35.9 ms (color 0.5 dwt 1.5 q 0.0 t1 23.5) RC+T2 26.2 ms 
+frame     37 dev 0  1299728 bytes  est.PSNR  47.10 dB  T1 23.5 ms (color 4.7 dwt 3.0 q 0.0 t1 10.9) RC+T2 12.8 ms 
+frame     38 dev 0  1267364 bytes  est.PSNR  42.58 dB  T1 20.6 ms (color 0.5 dwt 1.5 q 0.0 t1 13.1) RC+T2 12.8 ms 
+frame     39 dev 0  1301774 bytes  est.PSNR  41.74 dB  T1 21.1 ms (color 0.5 dwt 1.5 q 0.0 t1 14.0) RC+T2 8.6 ms 
+frame     40 dev 0  1301835 bytes  est.PSNR  29.67 dB  T1 40.6 ms (color 0.5 dwt 1.5 q 0.0 t1 21.9) RC+T2 24.7 ms 
+frame     41 dev 0  1301107 bytes  est.PSNR  37.78 dB  T1 27.7 ms (color 0.8 dwt 1.5 q 0.0 t1 17.1) RC+T2 16.2 ms 
+frame     42 dev 0  1302026 bytes  est.PSNR  53.31 dB  T1 15.9 ms (color 0.5 dwt 1.6 q 0.0 t1 8.4) RC+T2 57.3 ms 
+frame     43 dev 0  1302062 bytes  est.PSNR  52.32 dB  T1 12.6 ms (color 0.5 dwt 1.5 q 0.0 t1 5.8) RC+T2 69.5 ms 
+frame     44 dev 0  1301537 bytes  est.PSNR  42.45 dB  T1 54.7 ms (color 1.5 dwt 9.2 q 0.0 t1 27.1) RC+T2 33.5 ms 
+frame     45 dev 0  1249369 bytes  est.PSNR  38.65 dB  T1 41.9 ms (color 5.6 dwt 8.0 q 0.0 t1 22.2) RC+T2 21.6 ms 
+frame     46 dev 0  1301891 bytes  est.PSNR  45.92 dB  T1 23.7 ms (color 0.5 dwt 1.5 q 0.0 t1 16.4) RC+T2 20.2 ms 
+frame     47 dev 0  1301819 bytes  est.PSNR  39.45 dB  T1 21.9 ms (color 0.5 dwt 1.5 q 0.0 t1 14.7) RC+T2 11.1 ms 
+frame     48 dev 0  1300616 bytes  est.PSNR  29.65 dB  T1 39.1 ms (color 0.5 dwt 1.5 q 0.0 t1 27.7) RC+T2 25.2 ms 
+frame     49 dev 0  1302026 bytes  est.PSNR  53.31 dB  T1 22.1 ms (color 5.0 dwt 2.0 q 0.0 t1 9.5) RC+T2 79.2 ms 
+frame     50 dev 0  1302038 bytes  est.PSNR  45.86 dB  T1 17.8 ms (color 0.8 dwt 1.6 q 0.0 t1 10.3) RC+T2 87.8 ms 
+frame     51 dev 0  1301946 bytes  est.PSNR  42.42 dB  T1 27.0 ms (color 1.3 dwt 10.8 q 0.0 t1 9.7) RC+T2 101.9 ms 
+frame     52 dev 0  1302035 bytes  est.PSNR  39.27 dB  T1 54.8 ms (color 3.5 dwt 11.1 q 0.0 t1 24.5) RC+T2 13.1 ms 
+frame     53 dev 0  1255062 bytes  est.PSNR  32.73 dB  T1 44.1 ms (color 7.9 dwt 7.0 q 0.0 t1 23.0) RC+T2 19.7 ms 
+frame     54 dev 0  1301799 bytes  est.PSNR  46.96 dB  T1 19.9 ms (color 0.5 dwt 1.5 q 0.0 t1 13.1) RC+T2 10.1 ms 
+frame     55 dev 0  1302062 bytes  est.PSNR  52.32 dB  T1 12.1 ms (color 0.5 dwt 1.5 q 0.0 t1 5.7) RC+T2 87.7 ms 
+frame     56 dev 0  1249369 bytes  est.PSNR  38.71 dB  T1 70.9 ms (color 10.5 dwt 10.5 q 0.0 t1 44.4) RC+T2 25.5 ms 
+frame     57 dev 0  1301143 bytes  est.PSNR  37.66 dB  T1 56.3 ms (color 2.2 dwt 14.8 q 0.0 t1 32.5) RC+T2 17.0 ms 
+frame     58 dev 0  1267400 bytes  est.PSNR  43.39 dB  T1 18.1 ms (color 0.5 dwt 1.5 q 0.0 t1 11.4) RC+T2 10.9 ms 
+frame     59 dev 0  1301774 bytes  est.PSNR  42.95 dB  T1 18.9 ms (color 0.5 dwt 1.5 q 0.0 t1 12.1) RC+T2 10.7 ms 
+frame     60 dev 0  1302062 bytes  est.PSNR  52.32 dB  T1 14.6 ms (color 0.5 dwt 1.5 q 0.0 t1 8.0) RC+T2 95.3 ms 
+frame     61 dev 0  1249369 bytes  est.PSNR  38.82 dB  T1 37.0 ms (color 0.5 dwt 1.5 q 0.0 t1 19.0) RC+T2 21.7 ms 
+frame     62 dev 0  1301819 bytes  est.PSNR  39.45 dB  T1 42.8 ms (color 9.4 dwt 9.9 q 0.0 t1 17.5) RC+T2 21.3 ms 
+frame     63 dev 0  1301493 bytes  est.PSNR  45.91 dB  T1 17.7 ms (color 0.5 dwt 1.5 q 0.0 t1 11.0) RC+T2 119.1 ms 
+frame     64 dev 0  1301891 bytes  est.PSNR  45.92 dB  T1 44.3 ms (color 0.5 dwt 1.6 q 0.0 t1 23.0) RC+T2 20.0 ms 
+frame     65 dev 0  1301537 bytes  est.PSNR  42.45 dB  T1 51.9 ms (color 9.1 dwt 12.1 q 0.0 t1 24.8) RC+T2 29.2 ms 
+frame     66 dev 0  1300616 bytes  est.PSNR  29.65 dB  T1 32.9 ms (color 0.5 dwt 1.5 q 0.0 t1 25.0) RC+T2 20.4 ms 
+frame     67 dev 0  1255321 bytes  est.PSNR  32.77 dB  T1 28.7 ms (color 0.5 dwt 1.5 q 0.0 t1 21.0) RC+T2 13.2 ms 
+frame     68 dev 0  1301697 bytes  est.PSNR  37.59 dB  T1 16.8 ms (color 0.5 dwt 1.5 q 0.0 t1 9.8) RC+T2 130.7 ms 
+frame     69 dev 0  1302026 bytes  est.PSNR  53.31 dB  T1 14.3 ms (color 0.4 dwt 1.5 q 0.0 t1 7.7) RC+T2 94.1 ms 
+frame     70 dev 0  1267347 bytes  est.PSNR  42.01 dB  T1 59.7 ms (color 8.8 dwt 21.2 q 0.0 t1 24.7) RC+T2 69.3 ms 
+frame     71 dev 0  1301774 bytes  est.PSNR  41.99 dB  T1 20.7 ms (color 0.5 dwt 1.5 q 0.0 t1 13.6) RC+T2 13.4 ms 
+frame     72 dev 0  1267364 bytes  est.PSNR  42.58 dB  T1 20.9 ms (color 0.5 dwt 1.5 q 0.0 t1 13.6) RC+T2 14.4 ms 
+frame     73 dev 0  1301819 bytes  est.PSNR  39.45 dB  T1 25.7 ms (color 0.5 dwt 1.5 q 0.0 t1 16.8) RC+T2 11.1 ms 
+frame     74 dev 0  1301531 bytes  est.PSNR  46.94 dB  T1 18.4 ms (color 0.5 dwt 2.1 q 0.0 t1 10.9) RC+T2 16.1 ms 
+frame     75 dev 0  1301759 bytes  est.PSNR  37.90 dB  T1 28.9 ms (color 0.5 dwt 1.5 q 0.0 t1 17.1) RC+T2 15.7 ms 
+frame     76 dev 0  1302026 bytes  est.PSNR  53.31 dB  T1 16.9 ms (color 0.5 dwt 2.2 q 0.0 t1 9.6) RC+T2 73.4 ms 
+frame     77 dev 0  1301799 bytes  est.PSNR  46.26 dB  T1 31.7 ms (color 0.5 dwt 1.5 q 0.0 t1 16.5) RC+T2 12.4 ms 
+frame     78 dev 0  1301774 bytes  est.PSNR  41.99 dB  T1 20.0 ms (color 0.6 dwt 2.0 q 0.0 t1 12.3) RC+T2 9.8 ms 
+frame     79 dev 0  1301585 bytes  est.PSNR  42.61 dB  T1 24.7 ms (color 0.5 dwt 1.5 q 0.0 t1 17.1) RC+T2 13.0 ms 
+frame     80 dev 0  1254855 bytes  est.PSNR  32.71 dB  T1 48.3 ms (color 0.5 dwt 1.6 q 0.0 t1 31.7) RC+T2 16.9 ms 
+frame     81 dev 0  1249369 bytes  est.PSNR  38.83 dB  T1 35.7 ms (color 8.0 dwt 2.7 q 0.0 t1 17.8) RC+T2 12.9 ms 
+frame     82 dev 0  1302062 bytes  est.PSNR  52.32 dB  T1 22.6 ms (color 2.6 dwt 3.8 q 0.0 t1 10.9) RC+T2 71.2 ms 
+frame     83 dev 0  1301835 bytes  est.PSNR  29.74 dB  T1 42.5 ms (color 5.3 dwt 3.6 q 0.0 t1 21.4) RC+T2 13.9 ms 
+frame     84 dev 0  1301774 bytes  est.PSNR  42.95 dB  T1 23.3 ms (color 4.0 dwt 2.4 q 0.0 t1 11.9) RC+T2 8.7 ms 
+frame     85 dev 0  1267347 bytes  est.PSNR  42.01 dB  T1 14.6 ms (color 0.5 dwt 1.5 q 0.0 t1 7.8) RC+T2 78.5 ms 
+frame     86 dev 0  1255133 bytes  est.PSNR  33.53 dB  T1 34.2 ms (color 0.5 dwt 1.6 q 0.0 t1 15.3) RC+T2 13.1 ms 
+frame     87 dev 0  1302026 bytes  est.PSNR  53.31 dB  T1 37.6 ms (color 10.4 dwt 15.2 q 0.0 t1 6.9) RC+T2 60.7 ms 
+frame     88 dev 0  1301819 bytes  est.PSNR  39.15 dB  T1 38.3 ms (color 5.5 dwt 9.0 q 0.0 t1 10.5) RC+T2 120.4 ms 
+frame     89 dev 0  1299728 bytes  est.PSNR  47.09 dB  T1 19.8 ms (color 0.5 dwt 1.5 q 0.0 t1 12.5) RC+T2 9.5 ms 
+frame     90 dev 0  1300616 bytes  est.PSNR  29.65 dB  T1 66.1 ms (color 2.8 dwt 19.9 q 0.0 t1 37.6) RC+T2 19.2 ms 
+frame     91 dev 0  1302062 bytes  est.PSNR  52.32 dB  T1 50.5 ms (color 2.8 dwt 17.5 q 0.0 t1 22.9) RC+T2 61.0 ms 
+frame     92 dev 0  1301210 bytes  est.PSNR  43.48 dB  T1 20.5 ms (color 0.5 dwt 1.5 q 0.0 t1 12.3) RC+T2 13.3 ms 
+frame     93 dev 0  1301978 bytes  est.PSNR  37.60 dB  T1 45.1 ms (color 0.5 dwt 1.5 q 0.0 t1 31.3) RC+T2 28.4 ms 
+frame     94 dev 0  1301523 bytes  est.PSNR  46.76 dB  T1 28.4 ms (color 8.1 dwt 1.8 q 0.0 t1 12.8) RC+T2 16.3 ms 
+frame     95 dev 0  1249369 bytes  est.PSNR  38.83 dB  T1 23.8 ms (color 1.0 dwt 1.7 q 0.0 t1 15.6) RC+T2 17.2 ms 
+frame     96 dev 0  1301585 bytes  est.PSNR  43.98 dB  T1 17.9 ms (color 0.5 dwt 1.5 q 0.0 t1 11.1) RC+T2 10.5 ms 
+frame     97 dev 0  1267400 bytes  est.PSNR  43.39 dB  T1 17.8 ms (color 0.5 dwt 1.5 q 0.0 t1 10.9) RC+T2 16.3 ms 
+frame     98 dev 0  1249369 bytes  est.PSNR  38.83 dB  T1 33.9 ms (color 0.5 dwt 1.5 q 0.0 t1 16.5) RC+T2 24.8 ms 
+frame     99 dev 0  1301107 bytes  est.PSNR  37.80 dB  T1 24.4 ms (color 0.6 dwt 1.6 q 0.0 t1 16.5) RC+T2 15.1 ms 
+frame    100 dev 0  1255321 bytes  est.PSNR  32.78 dB  T1 26.6 ms (color 0.5 dwt 1.5 q 0.0 t1 19.0) RC+T2 17.6 ms 
+frame    101 dev 0  1302038 bytes  est.PSNR  45.86 dB  T1 17.4 ms (color 0.5 dwt 1.5 q 0.0 t1 10.7) RC+T2 82.5 ms 
+frame    102 dev 0  1301819 bytes  est.PSNR  39.15 dB  T1 46.8 ms (color 14.7 dwt 12.1 q 0.0 t1 14.5) RC+T2 121.6 ms 
+frame    103 dev 0  1302026 bytes  est.PSNR  53.31 dB  T1 28.7 ms (color 6.1 dwt 8.7 q 0.0 t1 8.5) RC+T2 78.8 ms 
+frame    104 dev 0  1302062 bytes  est.PSNR  52.32 dB  T1 42.5 ms (color 7.3 dwt 17.1 q 0.0 t1 12.8) RC+T2 82.6 ms 
+frame    105 dev 0  1301835 bytes  est.PSNR  29.64 dB  T1 49.8 ms (color 3.5 dwt 9.2 q 0.0 t1 30.5) RC+T2 23.5 ms 
+frame    106 dev 0  1301493 bytes  est.PSNR  45.91 dB  T1 17.7 ms (color 0.5 dwt 1.7 q 0.0 t1 10.8) RC+T2 97.7 ms 
+frame    107 dev 0  1301764 bytes  est.PSNR  41.26 dB  T1 38.6 ms (color 5.4 dwt 12.3 q 0.0 t1 12.5) RC+T2 102.9 ms 
+frame    108 dev 0  1301819 bytes  est.PSNR  39.15 dB  T1 20.8 ms (color 2.3 dwt 2.8 q 0.0 t1 10.9) RC+T2 138.8 ms 
+frame    109 dev 0  1301799 bytes  est.PSNR  46.29 dB  T1 53.6 ms (color 14.2 dwt 17.6 q 0.0 t1 16.1) RC+T2 17.1 ms 
+frame    110 dev 0  1249369 bytes  est.PSNR  38.71 dB  T1 25.7 ms (color 0.5 dwt 1.5 q 0.0 t1 17.2) RC+T2 19.1 ms 
+frame    111 dev 0  1302026 bytes  est.PSNR  53.31 dB  T1 14.7 ms (color 0.4 dwt 1.5 q 0.0 t1 7.8) RC+T2 71.6 ms 
+frame    112 dev 0  1302038 bytes  est.PSNR  45.86 dB  T1 41.6 ms (color 9.8 dwt 8.4 q 0.0 t1 15.6) RC+T2 101.6 ms 
+frame    113 dev 0  1301585 bytes  est.PSNR  43.98 dB  T1 24.4 ms (color 3.4 dwt 2.7 q 0.0 t1 12.7) RC+T2 14.6 ms 
+frame    114 dev 0  1255321 bytes  est.PSNR  32.77 dB  T1 47.0 ms (color 5.6 dwt 5.4 q 0.0 t1 24.3) RC+T2 17.9 ms 
+frame    115 dev 0  1267364 bytes  est.PSNR  42.51 dB  T1 29.1 ms (color 0.8 dwt 7.2 q 0.0 t1 14.4) RC+T2 13.1 ms 
+frame    116 dev 0  1301143 bytes  est.PSNR  37.66 dB  T1 45.5 ms (color 0.5 dwt 1.5 q 0.0 t1 22.8) RC+T2 17.2 ms 
+frame    117 dev 0  1300616 bytes  est.PSNR  29.65 dB  T1 45.3 ms (color 1.7 dwt 1.9 q 0.0 t1 29.6) RC+T2 24.4 ms 
+frame    118 dev 0  1302062 bytes  est.PSNR  52.32 dB  T1 23.5 ms (color 4.6 dwt 1.8 q 0.0 t1 11.9) RC+T2 80.0 ms 
+frame    119 dev 0  1301774 bytes  est.PSNR  42.00 dB  T1 38.0 ms (color 12.4 dwt 8.5 q 0.0 t1 12.1) RC+T2 13.4 ms 
+
+encoded 120 frames in 4.10 s (29.24 fps), avg 1290535 bytes/frame (247.8 Mbit/s at 24 fps), max 1302062, non-compliant 0
+  device 0: 120 frames (3 in flight)
+cuda: gail_cuda13 loaded: CUDA 13.4.92, sm 75
+cuda: gail_cuda12 not loaded: libgail_cuda12.so is not next to the gail library
+cuda: device 0 NVIDIA GeForce RTX 2080 SUPER (sm_75, 48 SMs, 8.2 GB) [gail_cuda13]
+gail 1.1.0+0.g6081656.dirty (cuda vulkan cpu; gail_cuda13): decoding 3996x2160 on NVIDIA GeForce RTX 2080 SUPER (CUDA), 3 frames in flight
+120 frames decoded at 3996x2160 in 1.63 s: 73.7 fps, 248 Mbit/s of codestream at 24 fps, on NVIDIA GeForce RTX 2080 SUPER (CUDA)

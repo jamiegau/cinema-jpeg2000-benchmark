@@ -1,0 +1,62 @@
+[
+  {
+    "id": 5415,
+    "scene": "Branches",
+    "camera": "Blackmagic Design Pocket Cinema Camera 6k Pro",
+    "depth": "12bit",
+    "file": "5415.dng",
+    "url": "https://raw.pixls.us/getfile.php/5415/nice/Blackmagic%20Design%20-%20Pocket%20Cinema%20Camera%206k%20Pro%20-%2012bit%20(16:9).dng",
+    "sha256": "28b6a26662fea4723afa2fdd7148bf9fa2691c00c8cacf771469e90eaeb90736",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "id": 4354,
+    "scene": "Low light",
+    "camera": "Blackmagic Pocket Cinema Camera 4k",
+    "depth": "12bit",
+    "file": "4354.dng",
+    "url": "https://raw.pixls.us/getfile.php/4354/nice/Blackmagic%20-%20Blackmagic%20Pocket%20Cinema%20Camera%204k%20-%2012bit%20(16:9).dng",
+    "sha256": "a5c06d82b458da23965a04ab53277369e3cb01ee1dfc4130cda56f8f21dee9f7",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "id": 4437,
+    "scene": "Waterfront",
+    "camera": "Blackmagic Pocket Cinema Camera 4k",
+    "depth": "12bit",
+    "file": "4437.dng",
+    "url": "https://raw.pixls.us/getfile.php/4437/nice/Blackmagic%20-%20Blackmagic%20Pocket%20Cinema%20Camera%204k%20-%2012bit%20(16:9).dng",
+    "sha256": "1253e2e1fb76cf9c1ecace9849f13181f2a9abd5538ecc0290ea2b0609f79fd9",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "id": 970,
+    "scene": "Workshop",
+    "camera": "Blackmagic URSA 4K",
+    "depth": "12bit",
+    "file": "970.dng",
+    "url": "https://raw.pixls.us/getfile.php/970/nice/Blackmagic%20-%20URSA%204K%20-%2012bit%20(16:9).dng",
+    "sha256": "851f4d470d9bf18ef5429f40a257e2ce07a73c9329dfc0ee7e522c2f6a93d5bb",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "id": 4145,
+    "scene": "Leaves",
+    "camera": "Sony ILCE-7C",
+    "depth": "14bit",
+    "file": "4145.ARW",
+    "url": "https://raw.pixls.us/getfile.php/4145/nice/Sony%20-%20ILCE-7C%20-%2014bit%2014bit%20uncompressed%20(3:2).ARW",
+    "sha256": "386ce0122687b802e8e57151d36643b830f87e59eed15b65c690d1032eb3b763",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "id": 7790,
+    "scene": "Brickwork",
+    "camera": "Panasonic DC-S5M2",
+    "depth": "14bit",
+    "file": "7790.RW2",
+    "url": "https://raw.pixls.us/getfile.php/7790/nice/Panasonic%20-%20DC-S5M2%20-%2014bit%20(3:2).RW2",
+    "sha256": "53a171521a7f9af6910b4ab61c5a4a42de0cceb24166e15b07eee1e00675028f",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+]

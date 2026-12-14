@@ -1,0 +1,350 @@
+[
+  {
+    "profile": 2,
+    "index": 0,
+    "frame": 250,
+    "id": 250,
+    "scene": "Trail",
+    "title": "Chimera",
+    "file": "Chimera_DCI4k2398p_HDR_P3PQ_00250.tif",
+    "depth": "16bit",
+    "url": "https://s3.amazonaws.com/download.opencontent.netflix.com/Chimera/tif_DCI4k2398p/Chimera_DCI4k2398p_HDR_P3PQ_00250.tif",
+    "sha256": "c6c13ead400ce44b002daa5571dfe008f31b755d471161bcebb937b797009b8c",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "source_size": [
+      4096,
+      2160
+    ],
+    "crop": [
+      50,
+      0,
+      3996,
+      2160
+    ],
+    "size": [
+      1998,
+      1080
+    ],
+    "bytes": 12947040,
+    "xyz_sha256": "082186d468fdbb5f85525d7bff140bbe92e0ff779c995a7d7433ee193d5d6d79"
+  },
+  {
+    "profile": 4,
+    "index": 0,
+    "frame": 250,
+    "id": 250,
+    "scene": "Trail",
+    "title": "Chimera",
+    "file": "Chimera_DCI4k2398p_HDR_P3PQ_00250.tif",
+    "depth": "16bit",
+    "url": "https://s3.amazonaws.com/download.opencontent.netflix.com/Chimera/tif_DCI4k2398p/Chimera_DCI4k2398p_HDR_P3PQ_00250.tif",
+    "sha256": "c6c13ead400ce44b002daa5571dfe008f31b755d471161bcebb937b797009b8c",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "source_size": [
+      4096,
+      2160
+    ],
+    "crop": [
+      50,
+      0,
+      3996,
+      2160
+    ],
+    "size": [
+      3996,
+      2160
+    ],
+    "bytes": 51788160,
+    "xyz_sha256": "4ed35c211072e4ab11dbe218aec0047c0da68ae59546d381d3aee98fda3ec0a8"
+  },
+  {
+    "profile": 2,
+    "index": 1,
+    "frame": 790,
+    "id": 790,
+    "scene": "Portrait",
+    "title": "Chimera",
+    "file": "Chimera_DCI4k2398p_HDR_P3PQ_00790.tif",
+    "depth": "16bit",
+    "url": "https://s3.amazonaws.com/download.opencontent.netflix.com/Chimera/tif_DCI4k2398p/Chimera_DCI4k2398p_HDR_P3PQ_00790.tif",
+    "sha256": "5de25150fbceb737d05ed7c7b16d106e385145c779f9e44906d416d0abdba9a9",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "source_size": [
+      4096,
+      2160
+    ],
+    "crop": [
+      50,
+      0,
+      3996,
+      2160
+    ],
+    "size": [
+      1998,
+      1080
+    ],
+    "bytes": 12947040,
+    "xyz_sha256": "39ad4da6a3c7247485cf57a1a13c49199a3549e82bfa6f6efaabef7b3573d1cb"
+  },
+  {
+    "profile": 4,
+    "index": 1,
+    "frame": 790,
+    "id": 790,
+    "scene": "Portrait",
+    "title": "Chimera",
+    "file": "Chimera_DCI4k2398p_HDR_P3PQ_00790.tif",
+    "depth": "16bit",
+    "url": "https://s3.amazonaws.com/download.opencontent.netflix.com/Chimera/tif_DCI4k2398p/Chimera_DCI4k2398p_HDR_P3PQ_00790.tif",
+    "sha256": "5de25150fbceb737d05ed7c7b16d106e385145c779f9e44906d416d0abdba9a9",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "source_size": [
+      4096,
+      2160
+    ],
+    "crop": [
+      50,
+      0,
+      3996,
+      2160
+    ],
+    "size": [
+      3996,
+      2160
+    ],
+    "bytes": 51788160,
+    "xyz_sha256": "865e033e871c385abe548d79ee51e4e742ab672772cbfd2b2cabeb28ca4fd8e9"
+  },
+  {
+    "profile": 2,
+    "index": 2,
+    "frame": 4250,
+    "id": 4250,
+    "scene": "Fountains",
+    "title": "Chimera",
+    "file": "Chimera_DCI4k2398p_HDR_P3PQ_04250.tif",
+    "depth": "16bit",
+    "url": "https://s3.amazonaws.com/download.opencontent.netflix.com/Chimera/tif_DCI4k2398p/Chimera_DCI4k2398p_HDR_P3PQ_04250.tif",
+    "sha256": "fc3769df8dac9a853fc054c26747bd5fd0f5f23a0614ff755c7747fd0e70c768",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "source_size": [
+      4096,
+      2160
+    ],
+    "crop": [
+      50,
+      0,
+      3996,
+      2160
+    ],
+    "size": [
+      1998,
+      1080
+    ],
+    "bytes": 12947040,
+    "xyz_sha256": "afa6fced2a38bed267ab19cd203be105884f47501bfc3c960db26e43584620f9"
+  },
+  {
+    "profile": 4,
+    "index": 2,
+    "frame": 4250,
+    "id": 4250,
+    "scene": "Fountains",
+    "title": "Chimera",
+    "file": "Chimera_DCI4k2398p_HDR_P3PQ_04250.tif",
+    "depth": "16bit",
+    "url": "https://s3.amazonaws.com/download.opencontent.netflix.com/Chimera/tif_DCI4k2398p/Chimera_DCI4k2398p_HDR_P3PQ_04250.tif",
+    "sha256": "fc3769df8dac9a853fc054c26747bd5fd0f5f23a0614ff755c7747fd0e70c768",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "source_size": [
+      4096,
+      2160
+    ],
+    "crop": [
+      50,
+      0,
+      3996,
+      2160
+    ],
+    "size": [
+      3996,
+      2160
+    ],
+    "bytes": 51788160,
+    "xyz_sha256": "d5827d9a015dd6aae19e8cc9c64167f18a35bbf0eac3c09e39f0abf38d6f7542"
+  },
+  {
+    "profile": 2,
+    "index": 3,
+    "frame": 650,
+    "id": 650,
+    "scene": "Backlight",
+    "title": "Sparks",
+    "file": "SPARKS_HDR10_4K_2020_PQ_1000nits_00650.tif",
+    "depth": "16bit",
+    "url": "https://s3.amazonaws.com/download.opencontent.netflix.com/sparks/HDR10_1000nit_PQ_2020_image_sequence/SPARKS_HDR10_4K_2020_PQ_1000nits_00650.tif",
+    "sha256": "ef2afe6662edac996ccc3196d69b160eac856788207b3670b5543f1e1e3439c0",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "source_size": [
+      4096,
+      2160
+    ],
+    "crop": [
+      50,
+      0,
+      3996,
+      2160
+    ],
+    "size": [
+      1998,
+      1080
+    ],
+    "bytes": 12947040,
+    "xyz_sha256": "c68b22856ef243162b30e9fba82db1dffd44bda04cf5f9cf6f92a91887c5e962"
+  },
+  {
+    "profile": 4,
+    "index": 3,
+    "frame": 650,
+    "id": 650,
+    "scene": "Backlight",
+    "title": "Sparks",
+    "file": "SPARKS_HDR10_4K_2020_PQ_1000nits_00650.tif",
+    "depth": "16bit",
+    "url": "https://s3.amazonaws.com/download.opencontent.netflix.com/sparks/HDR10_1000nit_PQ_2020_image_sequence/SPARKS_HDR10_4K_2020_PQ_1000nits_00650.tif",
+    "sha256": "ef2afe6662edac996ccc3196d69b160eac856788207b3670b5543f1e1e3439c0",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "source_size": [
+      4096,
+      2160
+    ],
+    "crop": [
+      50,
+      0,
+      3996,
+      2160
+    ],
+    "size": [
+      3996,
+      2160
+    ],
+    "bytes": 51788160,
+    "xyz_sha256": "df3a4a476cb60601fdf7c426fec8c64fab82ab034c144bac65e1fcea89ef1e04"
+  },
+  {
+    "profile": 2,
+    "index": 4,
+    "frame": 3750,
+    "id": 3750,
+    "scene": "Stairwell",
+    "title": "Sparks",
+    "file": "SPARKS_HDR10_4K_2020_PQ_1000nits_03750.tif",
+    "depth": "16bit",
+    "url": "https://s3.amazonaws.com/download.opencontent.netflix.com/sparks/HDR10_1000nit_PQ_2020_image_sequence/SPARKS_HDR10_4K_2020_PQ_1000nits_03750.tif",
+    "sha256": "2cc70a252383ecb6b8c442342edea5668e4fa5f1d5dc6c7c8ee4506c29438ee3",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "source_size": [
+      4096,
+      2160
+    ],
+    "crop": [
+      50,
+      0,
+      3996,
+      2160
+    ],
+    "size": [
+      1998,
+      1080
+    ],
+    "bytes": 12947040,
+    "xyz_sha256": "5fee2cfd6cb7a37c08fe09424618efc01479377f9fde71d8b80e73a297b5e0a7"
+  },
+  {
+    "profile": 4,
+    "index": 4,
+    "frame": 3750,
+    "id": 3750,
+    "scene": "Stairwell",
+    "title": "Sparks",
+    "file": "SPARKS_HDR10_4K_2020_PQ_1000nits_03750.tif",
+    "depth": "16bit",
+    "url": "https://s3.amazonaws.com/download.opencontent.netflix.com/sparks/HDR10_1000nit_PQ_2020_image_sequence/SPARKS_HDR10_4K_2020_PQ_1000nits_03750.tif",
+    "sha256": "2cc70a252383ecb6b8c442342edea5668e4fa5f1d5dc6c7c8ee4506c29438ee3",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "source_size": [
+      4096,
+      2160
+    ],
+    "crop": [
+      50,
+      0,
+      3996,
+      2160
+    ],
+    "size": [
+      3996,
+      2160
+    ],
+    "bytes": 51788160,
+    "xyz_sha256": "9698b7818e2a330221c1ce3cfc72a3f2ca7481a20d20f9892d0d870d1b194a35"
+  },
+  {
+    "profile": 2,
+    "index": 5,
+    "frame": 5000,
+    "id": 5000,
+    "scene": "Grinding",
+    "title": "Sparks",
+    "file": "SPARKS_HDR10_4K_2020_PQ_1000nits_05000.tif",
+    "depth": "16bit",
+    "url": "https://s3.amazonaws.com/download.opencontent.netflix.com/sparks/HDR10_1000nit_PQ_2020_image_sequence/SPARKS_HDR10_4K_2020_PQ_1000nits_05000.tif",
+    "sha256": "cd4abf50c4f782a03b120ab4501dd3933122eb71cc4711c213c9c275a55e6779",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "source_size": [
+      4096,
+      2160
+    ],
+    "crop": [
+      50,
+      0,
+      3996,
+      2160
+    ],
+    "size": [
+      1998,
+      1080
+    ],
+    "bytes": 12947040,
+    "xyz_sha256": "2441eac0f2b71a8d686234e3bd800669db0d4f3f6a591cf5f41fdbb7c25e1284"
+  },
+  {
+    "profile": 4,
+    "index": 5,
+    "frame": 5000,
+    "id": 5000,
+    "scene": "Grinding",
+    "title": "Sparks",
+    "file": "SPARKS_HDR10_4K_2020_PQ_1000nits_05000.tif",
+    "depth": "16bit",
+    "url": "https://s3.amazonaws.com/download.opencontent.netflix.com/sparks/HDR10_1000nit_PQ_2020_image_sequence/SPARKS_HDR10_4K_2020_PQ_1000nits_05000.tif",
+    "sha256": "cd4abf50c4f782a03b120ab4501dd3933122eb71cc4711c213c9c275a55e6779",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "source_size": [
+      4096,
+      2160
+    ],
+    "crop": [
+      50,
+      0,
+      3996,
+      2160
+    ],
+    "size": [
+      3996,
+      2160
+    ],
+    "bytes": 51788160,
+    "xyz_sha256": "99e40bfbdf444653f159a726f719999c0175a3fd534cee68abebdfb4854f8a97"
+  }
+]

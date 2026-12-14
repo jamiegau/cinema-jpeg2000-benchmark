@@ -1,0 +1,146 @@
+[
+  {
+    "profile": 2,
+    "index": 0,
+    "frame": 1300,
+    "url": "https://media.xiph.org/tearsofsteel/tearsofsteel-4k-tiff/graded_edit_01300.tif",
+    "size": [
+      2048,
+      858
+    ],
+    "source_sha1": "e4850b762f1a77ec2c9894721b65fa06ecf8c6ef",
+    "xyz_sha256": "846b754e064926a28416bdd4ee0233fe05cf3b3b77e4081525461a149e1145c8"
+  },
+  {
+    "profile": 4,
+    "index": 0,
+    "frame": 1300,
+    "url": "https://media.xiph.org/tearsofsteel/tearsofsteel-4k-tiff/graded_edit_01300.tif",
+    "size": [
+      4096,
+      1716
+    ],
+    "source_sha1": "e4850b762f1a77ec2c9894721b65fa06ecf8c6ef",
+    "xyz_sha256": "df191957076b69c54e26346192084db535be110d04e02b8445c7bcb289600d42"
+  },
+  {
+    "profile": 2,
+    "index": 1,
+    "frame": 3500,
+    "url": "https://media.xiph.org/tearsofsteel/tearsofsteel-4k-tiff/graded_edit_03500.tif",
+    "size": [
+      2048,
+      858
+    ],
+    "source_sha1": "7722e624ea0ba55a4a1689c2f94e4aef366fb6d7",
+    "xyz_sha256": "09d835c33a74da555f331e399e71e8d1d386dee1b0a2107bb032b17ff622622b"
+  },
+  {
+    "profile": 4,
+    "index": 1,
+    "frame": 3500,
+    "url": "https://media.xiph.org/tearsofsteel/tearsofsteel-4k-tiff/graded_edit_03500.tif",
+    "size": [
+      4096,
+      1716
+    ],
+    "source_sha1": "7722e624ea0ba55a4a1689c2f94e4aef366fb6d7",
+    "xyz_sha256": "ccc8c3343a81d5b38e79001f3a863c64ae94b86216a0f6d1325ff3c51d77138c"
+  },
+  {
+    "profile": 2,
+    "index": 2,
+    "frame": 5700,
+    "url": "https://media.xiph.org/tearsofsteel/tearsofsteel-4k-tiff/graded_edit_05700.tif",
+    "size": [
+      2048,
+      858
+    ],
+    "source_sha1": "6913f04274e4e4f083867feeb2f6343e5abe38aa",
+    "xyz_sha256": "03483cdd66cc5326abf0262ed7ea21c24a1d368319fe81d6db9a9e912a0137b6"
+  },
+  {
+    "profile": 4,
+    "index": 2,
+    "frame": 5700,
+    "url": "https://media.xiph.org/tearsofsteel/tearsofsteel-4k-tiff/graded_edit_05700.tif",
+    "size": [
+      4096,
+      1716
+    ],
+    "source_sha1": "6913f04274e4e4f083867feeb2f6343e5abe38aa",
+    "xyz_sha256": "b047e2e7e5d2d222212e94fbef0766fc46887788ed4838359a4b114d09758ce3"
+  },
+  {
+    "profile": 2,
+    "index": 3,
+    "frame": 8400,
+    "url": "https://media.xiph.org/tearsofsteel/tearsofsteel-4k-tiff/graded_edit_08400.tif",
+    "size": [
+      2048,
+      858
+    ],
+    "source_sha1": "159eb2f7bdc8e503ff3e0ca3a7566e2c55243592",
+    "xyz_sha256": "e731814a0e41e0b3e4cec78eb371b7128f71524d82652f69ef34e231d1a3b68f"
+  },
+  {
+    "profile": 4,
+    "index": 3,
+    "frame": 8400,
+    "url": "https://media.xiph.org/tearsofsteel/tearsofsteel-4k-tiff/graded_edit_08400.tif",
+    "size": [
+      4096,
+      1716
+    ],
+    "source_sha1": "159eb2f7bdc8e503ff3e0ca3a7566e2c55243592",
+    "xyz_sha256": "00f9c7903d2f187982c67e76b29a5b99257b41fd3c50e823b4ceaccd6233b141"
+  },
+  {
+    "profile": 2,
+    "index": 4,
+    "frame": 10700,
+    "url": "https://media.xiph.org/tearsofsteel/tearsofsteel-4k-tiff/graded_edit_10700.tif",
+    "size": [
+      2048,
+      858
+    ],
+    "source_sha1": "1b53af46570e3d19051f19405f50dcaf01778aab",
+    "xyz_sha256": "01013eaffd65b6c0e81e056c33464476dcc18542a3a4c0cdce98e66d186dba59"
+  },
+  {
+    "profile": 4,
+    "index": 4,
+    "frame": 10700,
+    "url": "https://media.xiph.org/tearsofsteel/tearsofsteel-4k-tiff/graded_edit_10700.tif",
+    "size": [
+      4096,
+      1716
+    ],
+    "source_sha1": "1b53af46570e3d19051f19405f50dcaf01778aab",
+    "xyz_sha256": "cad3ae84226c4fd9f1602b9f5b2395eef7662bdb984b9e3b63acd7ff1122fd3b"
+  },
+  {
+    "profile": 2,
+    "index": 5,
+    "frame": 13400,
+    "url": "https://media.xiph.org/tearsofsteel/tearsofsteel-4k-tiff/graded_edit_13400.tif",
+    "size": [
+      2048,
+      858
+    ],
+    "source_sha1": "4a757e7ea516ac844af33573e9bebb75b56bd66a",
+    "xyz_sha256": "600bf5d13acd4c643766d7485271a7149a756759c0c6ef63fad3d747993968eb"
+  },
+  {
+    "profile": 4,
+    "index": 5,
+    "frame": 13400,
+    "url": "https://media.xiph.org/tearsofsteel/tearsofsteel-4k-tiff/graded_edit_13400.tif",
+    "size": [
+      4096,
+      1716
+    ],
+    "source_sha1": "4a757e7ea516ac844af33573e9bebb75b56bd66a",
+    "xyz_sha256": "68365def7b5dd8f052a089c581021af6c07277b91138ead44dfe96a689ee1fed"
+  }
+]

@@ -1,0 +1,9 @@
+	apiVersion        = 1.4.335 (4211023)
+	deviceName        = AMD Radeon RX 580 Series (RADV POLARIS10)
+	driverInfo                                           = Mesa 26.0.8-1ubuntu0.3
+	maxSubgroupSize                                                               = 64
+	minSubgroupSize                                                               = 64
+	subgroupSize                      = 64
+libgail: vulkan: skipping device 0: AMD Radeon RX 580 Series (RADV POLARIS10): Tier-1 kernel needs 32-wide subgroups
+not supported no usable vulkan devices
+not supported no usable vulkan devices

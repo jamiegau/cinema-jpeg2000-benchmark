@@ -1,0 +1,243 @@
+k,mbps,mode,style,operation,reduce,frames,fps,ns_1,ns_2,ns_3,device,warnings,command
+2,50,opj24,-1,enc,0,6,7.15428,848629812,819516099,838658317,opj,,.cache/worker enc opj 24 1 2 50 -1 0 3 1 .cache/2k/ref .cache/2k/50/enc-opj24 6
+2,50,opj24,-1,dec,0,6,19.28089,311188917,314517846,308564799,opj,,.cache/worker dec opj 24 1 2 50 -1 0 3 1 .cache/2k/50/enc-opj24 .cache/2k/50/dec-opj24 6
+2,50,kdu24,-1,enc,0,6,28.03399,217279455,212730514,214025882,kdu,,.cache/worker enc kdu 24 1 2 50 -1 0 3 1 .cache/2k/ref .cache/2k/50/enc-kdu24 6
+2,50,kdu24,-1,dec,0,6,65.00997,91949719,95166419,92293536,kdu,,.cache/worker dec kdu 24 1 2 50 -1 0 3 1 .cache/2k/50/enc-opj24 .cache/2k/50/dec-kdu24 6
+2,50,cpu24,-1,enc,0,6,7.24875,859994797,827729266,811948034,CPU (24 threads),,.cache/worker enc cpu 24 1 2 50 -1 0 3 1 .cache/2k/ref .cache/2k/50/enc-cpu24 6
+2,50,cpu24,-1,dec,0,6,43.02353,142668580,136379609,139458585,CPU (24 threads),,.cache/worker dec cpu 24 1 2 50 -1 0 3 1 .cache/2k/50/enc-opj24 .cache/2k/50/dec-cpu24 6
+2,100,opj24,-1,enc,0,6,6.08369,986243748,992783510,976929855,opj,,.cache/worker enc opj 24 1 2 100 -1 0 3 1 .cache/2k/ref .cache/2k/100/enc-opj24 6
+2,100,opj24,-1,dec,0,6,16.34723,349864590,375042823,367034704,opj,,.cache/worker dec opj 24 1 2 100 -1 0 3 1 .cache/2k/100/enc-opj24 .cache/2k/100/dec-opj24 6
+2,100,kdu24,-1,enc,0,6,18.23098,321912294,329157007,329110076,kdu,,.cache/worker enc kdu 24 1 2 100 -1 0 3 1 .cache/2k/ref .cache/2k/100/enc-kdu24 6
+2,100,kdu24,-1,dec,0,6,43.5632,137959708,133348331,137730916,kdu,,.cache/worker dec kdu 24 1 2 100 -1 0 3 1 .cache/2k/100/enc-opj24 .cache/2k/100/dec-kdu24 6
+2,100,cpu24,-1,enc,0,6,6.46498,928076526,932944978,881282667,CPU (24 threads),,.cache/worker enc cpu 24 1 2 100 -1 0 3 1 .cache/2k/ref .cache/2k/100/enc-cpu24 6
+2,100,cpu24,-1,dec,0,6,36.84513,162843782,161820505,163161757,CPU (24 threads),,.cache/worker dec cpu 24 1 2 100 -1 0 3 1 .cache/2k/100/enc-opj24 .cache/2k/100/dec-cpu24 6
+2,150,opj24,-1,enc,0,6,6.92863,868332136,865971589,848719554,opj,,.cache/worker enc opj 24 1 2 150 -1 0 3 1 .cache/2k/ref .cache/2k/150/enc-opj24 6
+2,150,opj24,-1,dec,0,6,17.84016,336319800,335044895,424128087,opj,,.cache/worker dec opj 24 1 2 150 -1 0 3 1 .cache/2k/150/enc-opj24 .cache/2k/150/dec-opj24 6
+2,150,kdu24,-1,enc,0,6,18.99249,317795724,315117063,315914341,kdu,,.cache/worker enc kdu 24 1 2 150 -1 0 3 1 .cache/2k/ref .cache/2k/150/enc-kdu24 6
+2,150,kdu24,-1,dec,0,6,40.38525,148569109,156636800,141655989,kdu,,.cache/worker dec kdu 24 1 2 150 -1 0 3 1 .cache/2k/150/enc-opj24 .cache/2k/150/dec-kdu24 6
+2,150,cpu24,-1,enc,0,6,6.84559,878864504,867104232,876476371,CPU (24 threads),,.cache/worker enc cpu 24 1 2 150 -1 0 3 1 .cache/2k/ref .cache/2k/150/enc-cpu24 6
+2,150,cpu24,-1,dec,0,6,28.19776,213780538,212782823,208810680,CPU (24 threads),,.cache/worker dec cpu 24 1 2 150 -1 0 3 1 .cache/2k/150/enc-opj24 .cache/2k/150/dec-cpu24 6
+2,200,opj24,-1,enc,0,6,5.8765,960202798,1021015928,1040182171,opj,,.cache/worker enc opj 24 1 2 200 -1 0 3 1 .cache/2k/ref .cache/2k/200/enc-opj24 6
+2,200,opj24,-1,dec,0,6,14.16104,415259206,423697602,431221530,opj,,.cache/worker dec opj 24 1 2 200 -1 0 3 1 .cache/2k/200/enc-opj24 .cache/2k/200/dec-opj24 6
+2,200,kdu24,-1,enc,0,6,13.99245,428802669,404534991,429169880,kdu,,.cache/worker enc kdu 24 1 2 200 -1 0 3 1 .cache/2k/ref .cache/2k/200/enc-kdu24 6
+2,200,kdu24,-1,dec,0,6,26.3189,225977930,227973081,230115452,kdu,,.cache/worker dec kdu 24 1 2 200 -1 0 3 1 .cache/2k/200/enc-opj24 .cache/2k/200/dec-kdu24 6
+2,200,cpu24,-1,enc,0,6,5.70741,1065838241,1049809710,1051264868,CPU (24 threads),,.cache/worker enc cpu 24 1 2 200 -1 0 3 1 .cache/2k/ref .cache/2k/200/enc-cpu24 6
+2,200,cpu24,-1,dec,0,6,19.85872,302134335,300159577,305329524,CPU (24 threads),,.cache/worker dec cpu 24 1 2 200 -1 0 3 1 .cache/2k/200/enc-opj24 .cache/2k/200/dec-cpu24 6
+2,230,opj24,-1,enc,0,6,6.63805,959157313,903880013,890252815,opj,,.cache/worker enc opj 24 1 2 230 -1 0 3 1 .cache/2k/ref .cache/2k/230/enc-opj24 6
+2,230,opj24,-1,dec,0,6,16.21691,389792120,369270867,369984060,opj,,.cache/worker dec opj 24 1 2 230 -1 0 3 1 .cache/2k/230/enc-opj24 .cache/2k/230/dec-opj24 6
+2,230,kdu24,-1,enc,0,6,15.93078,381794545,376629488,371188078,kdu,,.cache/worker enc kdu 24 1 2 230 -1 0 3 1 .cache/2k/ref .cache/2k/230/enc-kdu24 6
+2,230,kdu24,-1,dec,0,6,23.03296,383434008,260496316,200906061,kdu,,.cache/worker dec kdu 24 1 2 230 -1 0 3 1 .cache/2k/230/enc-opj24 .cache/2k/230/dec-kdu24 6
+2,230,cpu24,-1,enc,0,6,6.18699,975238223,969777679,963444967,CPU (24 threads),,.cache/worker enc cpu 24 1 2 230 -1 0 3 1 .cache/2k/ref .cache/2k/230/enc-cpu24 6
+2,230,cpu24,-1,dec,0,6,21.03791,285199498,287759225,284312199,CPU (24 threads),,.cache/worker dec cpu 24 1 2 230 -1 0 3 1 .cache/2k/230/enc-opj24 .cache/2k/230/dec-cpu24 6
+2,230,opj1,-1,enc,0,6,1.32423,4478201060,4543406411,4530921774,opj,,.cache/worker enc opj 1 1 2 230 -1 0 3 1 .cache/2k/ref .cache/2k/230/enc-opj1 6
+2,230,opj1,-1,dec,0,6,3.41489,1757013178,1755351158,1776671433,opj,,.cache/worker dec opj 1 1 2 230 -1 0 3 1 .cache/2k/230/enc-opj24 .cache/2k/230/dec-opj1 6
+2,230,kdu1,-1,enc,0,6,2.53046,2363404087,2371114974,2382523467,kdu,,.cache/worker enc kdu 1 1 2 230 -1 0 3 1 .cache/2k/ref .cache/2k/230/enc-kdu1 6
+2,230,kdu1,-1,dec,0,6,4.48363,1331359688,1349447970,1338200454,kdu,,.cache/worker dec kdu 1 1 2 230 -1 0 3 1 .cache/2k/230/enc-opj24 .cache/2k/230/dec-kdu1 6
+2,230,cpu1,-1,enc,0,6,0.86572,6930681212,6952211353,6857935031,CPU (1 threads),,.cache/worker enc cpu 1 1 2 230 -1 0 3 1 .cache/2k/ref .cache/2k/230/enc-cpu1 6
+2,230,cpu1,-1,dec,0,6,2.84506,2135058074,2108918093,2108184229,CPU (1 threads),,.cache/worker dec cpu 1 1 2 230 -1 0 3 1 .cache/2k/230/enc-opj24 .cache/2k/230/dec-cpu1 6
+2,230,opj12,-1,enc,0,6,6.79108,883512519,905921371,863380967,opj,,.cache/worker enc opj 12 1 2 230 -1 0 3 1 .cache/2k/ref .cache/2k/230/enc-opj12 6
+2,230,opj12,-1,dec,0,6,16.02795,384195657,371773804,374346172,opj,,.cache/worker dec opj 12 1 2 230 -1 0 3 1 .cache/2k/230/enc-opj24 .cache/2k/230/dec-opj12 6
+2,230,kdu12,-1,enc,0,6,16.41882,368764247,357142955,365434270,kdu,,.cache/worker enc kdu 12 1 2 230 -1 0 3 1 .cache/2k/ref .cache/2k/230/enc-kdu12 6
+2,230,kdu12,-1,dec,0,6,32.23166,186152359,186454342,182460338,kdu,,.cache/worker dec kdu 12 1 2 230 -1 0 3 1 .cache/2k/230/enc-opj24 .cache/2k/230/dec-kdu12 6
+2,230,cpu12,-1,enc,0,6,6.17703,971339939,970586729,972899716,CPU (12 threads),,.cache/worker enc cpu 12 1 2 230 -1 0 3 1 .cache/2k/ref .cache/2k/230/enc-cpu12 6
+2,230,cpu12,-1,dec,0,6,20.93107,288077830,286655216,284261775,CPU (12 threads),,.cache/worker dec cpu 12 1 2 230 -1 0 3 1 .cache/2k/230/enc-opj24 .cache/2k/230/dec-cpu12 6
+2,230,cpu24x2,-1,enc,0,6,5.56342,1050769261,1078472930,1248461830,CPU (24 threads),,.cache/worker enc cpu 24 2 2 230 -1 0 3 1 .cache/2k/ref .cache/2k/230/enc-cpu24x2 6
+2,230,cpu24x2,-1,dec,0,6,20.65585,290474622,286433408,293119692,CPU (24 threads),,.cache/worker dec cpu 24 2 2 230 -1 0 3 1 .cache/2k/230/enc-opj24 .cache/2k/230/dec-cpu24x2 6
+2,250,opj24,-1,enc,0,6,6.50625,922190635,876250905,950848859,opj,,.cache/worker enc opj 24 1 2 250 -1 0 3 1 .cache/2k/ref .cache/2k/250/enc-opj24 6
+2,250,opj24,-1,dec,0,6,14.01192,470541939,425761321,428206862,opj,,.cache/worker dec opj 24 1 2 250 -1 0 3 1 .cache/2k/250/enc-opj24 .cache/2k/250/dec-opj24 6
+2,250,kdu24,-1,enc,0,6,13.15283,478674162,456175428,450060844,kdu,,.cache/worker enc kdu 24 1 2 250 -1 0 3 1 .cache/2k/ref .cache/2k/250/enc-kdu24 6
+2,250,kdu24,-1,dec,0,6,23.98205,240164530,251518688,250187145,kdu,,.cache/worker dec kdu 24 1 2 250 -1 0 3 1 .cache/2k/250/enc-opj24 .cache/2k/250/dec-kdu24 6
+2,250,cpu24,-1,enc,0,6,5.38809,1113566995,1148376887,1110353090,CPU (24 threads),,.cache/worker enc cpu 24 1 2 250 -1 0 3 1 .cache/2k/ref .cache/2k/250/enc-cpu24 6
+2,250,cpu24,-1,dec,0,6,17.19691,340822218,348899897,367059904,CPU (24 threads),,.cache/worker dec cpu 24 1 2 250 -1 0 3 1 .cache/2k/250/enc-opj24 .cache/2k/250/dec-cpu24 6
+2,230,opj24,-1,dec,1,6,43.25287,138719130,139282937,135939900,opj,,.cache/worker dec opj 24 1 2 230 -1 1 3 1 .cache/2k/230/enc-opj24 .cache/2k/230/dec-opj24-r1 6
+2,230,kdu24,-1,dec,1,6,70.59896,85805871,84987082,84293863,kdu,,.cache/worker dec kdu 24 1 2 230 -1 1 3 1 .cache/2k/230/enc-opj24 .cache/2k/230/dec-kdu24-r1 6
+2,230,cpu24,-1,dec,1,6,48.7032,123195183,123620640,121937947,CPU (24 threads),,.cache/worker dec cpu 24 1 2 230 -1 1 3 1 .cache/2k/230/enc-opj24 .cache/2k/230/dec-cpu24-r1 6
+2,230,opj24,-1,dec,2,6,97.95141,63837911,60784286,61254858,opj,,.cache/worker dec opj 24 1 2 230 -1 2 3 1 .cache/2k/230/enc-opj24 .cache/2k/230/dec-opj24-r2 6
+2,230,kdu24,-1,dec,2,6,178.85355,33547000,34036917,33136069,kdu,,.cache/worker dec kdu 24 1 2 230 -1 2 3 1 .cache/2k/230/enc-opj24 .cache/2k/230/dec-kdu24-r2 6
+2,230,cpu24,-1,dec,2,6,125.77379,48493590,46523161,47704692,CPU (24 threads),,.cache/worker dec cpu 24 1 2 230 -1 2 3 1 .cache/2k/230/enc-opj24 .cache/2k/230/dec-cpu24-r2 6
+4,50,opj24,-1,enc,0,6,1.6331,3673991733,3627710283,3968932468,opj,,.cache/worker enc opj 24 1 4 50 -1 0 3 1 .cache/4k/ref .cache/4k/50/enc-opj24 6
+4,50,opj24,-1,dec,0,6,4.78031,1255149928,1214490491,1266923190,opj,,.cache/worker dec opj 24 1 4 50 -1 0 3 1 .cache/4k/50/enc-opj24 .cache/4k/50/dec-opj24 6
+4,50,kdu24,-1,enc,0,6,10.55764,622326345,562856982,568309006,kdu,,.cache/worker enc kdu 24 1 4 50 -1 0 3 1 .cache/4k/ref .cache/4k/50/enc-kdu24 6
+4,50,kdu24,-1,dec,0,6,19.4547,323057080,308408701,301890589,kdu,,.cache/worker dec kdu 24 1 4 50 -1 0 3 1 .cache/4k/50/enc-opj24 .cache/4k/50/dec-kdu24 6
+4,50,cpu24,-1,enc,0,6,3.01125,1977431945,1992530224,2116555998,CPU (24 threads),,.cache/worker enc cpu 24 1 4 50 -1 0 3 1 .cache/4k/ref .cache/4k/50/enc-cpu24 6
+4,50,cpu24,-1,dec,0,6,15.52628,368678275,386441459,428731699,CPU (24 threads),,.cache/worker dec cpu 24 1 4 50 -1 0 3 1 .cache/4k/50/enc-opj24 .cache/4k/50/dec-cpu24 6
+4,100,opj24,-1,enc,0,6,1.56936,3852403244,3823223047,3388634189,opj,,.cache/worker enc opj 24 1 4 100 -1 0 3 1 .cache/4k/ref .cache/4k/100/enc-opj24 6
+4,100,opj24,-1,dec,0,6,5.22615,1148073717,1158398315,1144937682,opj,,.cache/worker dec opj 24 1 4 100 -1 0 3 1 .cache/4k/100/enc-opj24 .cache/4k/100/dec-opj24 6
+4,100,kdu24,-1,enc,0,6,10.7254,559419942,560502860,554013732,kdu,,.cache/worker enc kdu 24 1 4 100 -1 0 3 1 .cache/4k/ref .cache/4k/100/enc-kdu24 6
+4,100,kdu24,-1,dec,0,6,19.70023,304564990,304814594,301948136,kdu,,.cache/worker dec kdu 24 1 4 100 -1 0 3 1 .cache/4k/100/enc-opj24 .cache/4k/100/dec-kdu24 6
+4,100,cpu24,-1,enc,0,6,2.79,2228498917,2142817778,2150538093,CPU (24 threads),,.cache/worker enc cpu 24 1 4 100 -1 0 3 1 .cache/4k/ref .cache/4k/100/enc-cpu24 6
+4,100,cpu24,-1,dec,0,6,15.7705,379923696,382731629,380457194,CPU (24 threads),,.cache/worker dec cpu 24 1 4 100 -1 0 3 1 .cache/4k/100/enc-opj24 .cache/4k/100/dec-cpu24 6
+4,150,opj24,-1,enc,0,6,1.75099,3539806599,3426632006,3367189391,opj,,.cache/worker enc opj 24 1 4 150 -1 0 3 1 .cache/4k/ref .cache/4k/150/enc-opj24 6
+4,150,opj24,-1,dec,0,6,5.20391,1146693845,1152979534,1177860743,opj,,.cache/worker dec opj 24 1 4 150 -1 0 3 1 .cache/4k/150/enc-opj24 .cache/4k/150/dec-opj24 6
+4,150,kdu24,-1,enc,0,6,9.40108,647831422,637042956,638224207,kdu,,.cache/worker enc kdu 24 1 4 150 -1 0 3 1 .cache/4k/ref .cache/4k/150/enc-kdu24 6
+4,150,kdu24,-1,dec,0,6,18.69786,330467940,318598091,320892361,kdu,,.cache/worker dec kdu 24 1 4 150 -1 0 3 1 .cache/4k/150/enc-opj24 .cache/4k/150/dec-kdu24 6
+4,150,cpu24,-1,enc,0,6,2.58429,2321719767,2415143987,2303720110,CPU (24 threads),,.cache/worker enc cpu 24 1 4 150 -1 0 3 1 .cache/4k/ref .cache/4k/150/enc-cpu24 6
+4,150,cpu24,-1,dec,0,6,14.06823,427198601,424407220,426492881,CPU (24 threads),,.cache/worker dec cpu 24 1 4 150 -1 0 3 1 .cache/4k/150/enc-opj24 .cache/4k/150/dec-cpu24 6
+4,200,opj24,-1,enc,0,6,1.74247,3613055409,3443380713,3427453308,opj,,.cache/worker enc opj 24 1 4 200 -1 0 3 1 .cache/4k/ref .cache/4k/200/enc-opj24 6
+4,200,opj24,-1,dec,0,6,5.14206,1169484993,1163842309,1166847396,opj,,.cache/worker dec opj 24 1 4 200 -1 0 3 1 .cache/4k/200/enc-opj24 .cache/4k/200/dec-opj24 6
+4,200,kdu24,-1,enc,0,6,8.6058,710519160,694559211,697204141,kdu,,.cache/worker enc kdu 24 1 4 200 -1 0 3 1 .cache/4k/ref .cache/4k/200/enc-kdu24 6
+4,200,kdu24,-1,dec,0,6,17.11223,368471413,350626448,341829501,kdu,,.cache/worker dec kdu 24 1 4 200 -1 0 3 1 .cache/4k/200/enc-opj24 .cache/4k/200/dec-kdu24 6
+4,200,cpu24,-1,enc,0,6,2.47206,2406868316,2427120688,2548841578,CPU (24 threads),,.cache/worker enc cpu 24 1 4 200 -1 0 3 1 .cache/4k/ref .cache/4k/200/enc-cpu24 6
+4,200,cpu24,-1,dec,0,6,11.01335,544793283,548392837,541000904,CPU (24 threads),,.cache/worker dec cpu 24 1 4 200 -1 0 3 1 .cache/4k/200/enc-opj24 .cache/4k/200/dec-cpu24 6
+4,230,opj24,-1,enc,0,6,1.58178,4005524083,3793197523,3431506814,opj,,.cache/worker enc opj 24 1 4 230 -1 0 3 1 .cache/4k/ref .cache/4k/230/enc-opj24 6
+4,230,opj24,-1,dec,0,6,5.13777,1164705025,1167822134,1168767191,opj,,.cache/worker dec opj 24 1 4 230 -1 0 3 1 .cache/4k/230/enc-opj24 .cache/4k/230/dec-opj24 6
+4,230,kdu24,-1,enc,0,6,7.98783,969665977,745324513,751142771,kdu,,.cache/worker enc kdu 24 1 4 230 -1 0 3 1 .cache/4k/ref .cache/4k/230/enc-kdu24 6
+4,230,kdu24,-1,dec,0,6,16.04366,373979449,382541179,348002121,kdu,,.cache/worker dec kdu 24 1 4 230 -1 0 3 1 .cache/4k/230/enc-opj24 .cache/4k/230/dec-kdu24 6
+4,230,cpu24,-1,enc,0,6,2.20962,2512763905,2758182047,2715396301,CPU (24 threads),,.cache/worker enc cpu 24 1 4 230 -1 0 3 1 .cache/4k/ref .cache/4k/230/enc-cpu24 6
+4,230,cpu24,-1,dec,0,6,11.27535,533632716,532134117,506538669,CPU (24 threads),,.cache/worker dec cpu 24 1 4 230 -1 0 3 1 .cache/4k/230/enc-opj24 .cache/4k/230/dec-cpu24 6
+4,230,opj1,-1,enc,0,6,0.39804,15540362958,15073796096,14974513251,opj,,.cache/worker enc opj 1 1 4 230 -1 0 3 1 .cache/4k/ref .cache/4k/230/enc-opj1 6
+4,230,opj1,-1,dec,0,6,2.04575,2979206593,2931243568,2932915436,opj,,.cache/worker dec opj 1 1 4 230 -1 0 3 1 .cache/4k/230/enc-opj24 .cache/4k/230/dec-opj1 6
+4,230,kdu1,-1,enc,0,6,1.30914,4583175825,4594948039,4555372218,kdu,,.cache/worker enc kdu 1 1 4 230 -1 0 3 1 .cache/4k/ref .cache/4k/230/enc-kdu1 6
+4,230,kdu1,-1,dec,0,6,3.4271,1759871116,1750752841,1740499409,kdu,,.cache/worker dec kdu 1 1 4 230 -1 0 3 1 .cache/4k/230/enc-opj24 .cache/4k/230/dec-kdu1 6
+4,230,cpu1,-1,enc,0,6,0.33394,17441131122,17967378330,18112443070,CPU (1 threads),,.cache/worker enc cpu 1 1 4 230 -1 0 3 1 .cache/4k/ref .cache/4k/230/enc-cpu1 6
+4,230,cpu1,-1,dec,0,6,1.80361,3248115108,3326661110,3367419230,CPU (1 threads),,.cache/worker dec cpu 1 1 4 230 -1 0 3 1 .cache/4k/230/enc-opj24 .cache/4k/230/dec-cpu1 6
+4,230,opj12,-1,enc,0,6,1.65528,3624753803,3548402481,3643326766,opj,,.cache/worker enc opj 12 1 4 230 -1 0 3 1 .cache/4k/ref .cache/4k/230/enc-opj12 6
+4,230,opj12,-1,dec,0,6,5.22441,1149251895,1148455944,1126352009,opj,,.cache/worker dec opj 12 1 4 230 -1 0 3 1 .cache/4k/230/enc-opj24 .cache/4k/230/dec-opj12 6
+4,230,kdu12,-1,enc,0,6,8.64375,705432532,694142904,693689092,kdu,,.cache/worker enc kdu 12 1 4 230 -1 0 3 1 .cache/4k/ref .cache/4k/230/enc-kdu12 6
+4,230,kdu12,-1,dec,0,6,17.55348,341812600,335079176,342160746,kdu,,.cache/worker dec kdu 12 1 4 230 -1 0 3 1 .cache/4k/230/enc-opj24 .cache/4k/230/dec-kdu12 6
+4,230,cpu12,-1,enc,0,6,2.28466,2631129256,2542177014,2626212474,CPU (12 threads),,.cache/worker enc cpu 12 1 4 230 -1 0 3 1 .cache/4k/ref .cache/4k/230/enc-cpu12 6
+4,230,cpu12,-1,dec,0,6,11.27094,525079505,532342237,538733173,CPU (12 threads),,.cache/worker dec cpu 12 1 4 230 -1 0 3 1 .cache/4k/230/enc-opj24 .cache/4k/230/dec-cpu12 6
+4,230,cpu24x2,-1,enc,0,6,1.70486,3424594603,3519344920,3801782160,CPU (24 threads),,.cache/worker enc cpu 24 2 4 230 -1 0 3 1 .cache/4k/ref .cache/4k/230/enc-cpu24x2 6
+4,230,cpu24x2,-1,dec,0,6,12.21271,498241696,489584706,491291283,CPU (24 threads),,.cache/worker dec cpu 24 2 4 230 -1 0 3 1 .cache/4k/230/enc-opj24 .cache/4k/230/dec-cpu24x2 6
+4,250,opj24,-1,enc,0,6,1.68776,3534368053,3555003491,3576980110,opj,,.cache/worker enc opj 24 1 4 250 -1 0 3 1 .cache/4k/ref .cache/4k/250/enc-opj24 6
+4,250,opj24,-1,dec,0,6,5.06246,1185194850,1184820235,1186138020,opj,,.cache/worker dec opj 24 1 4 250 -1 0 3 1 .cache/4k/250/enc-opj24 .cache/4k/250/dec-opj24 6
+4,250,kdu24,-1,enc,0,6,7.77387,769849405,779760210,771816272,kdu,,.cache/worker enc kdu 24 1 4 250 -1 0 3 1 .cache/4k/ref .cache/4k/250/enc-kdu24 6
+4,250,kdu24,-1,dec,0,6,16.51357,364919140,363337503,353786438,kdu,,.cache/worker dec kdu 24 1 4 250 -1 0 3 1 .cache/4k/250/enc-opj24 .cache/4k/250/dec-kdu24 6
+4,250,cpu24,-1,enc,0,6,2.34113,2526055039,2640220433,2562870068,CPU (24 threads),,.cache/worker enc cpu 24 1 4 250 -1 0 3 1 .cache/4k/ref .cache/4k/250/enc-cpu24 6
+4,250,cpu24,-1,dec,0,6,11.8494,511496166,502814661,506354853,CPU (24 threads),,.cache/worker dec cpu 24 1 4 250 -1 0 3 1 .cache/4k/250/enc-opj24 .cache/4k/250/dec-cpu24 6
+4,230,opj24,-1,dec,1,6,16.8146,357302466,351198288,356832731,opj,,.cache/worker dec opj 24 1 4 230 -1 1 3 1 .cache/4k/230/enc-opj24 .cache/4k/230/dec-opj24-r1 6
+4,230,kdu24,-1,dec,1,6,40.94987,150363190,146520597,145415959,kdu,,.cache/worker dec kdu 24 1 4 230 -1 1 3 1 .cache/4k/230/enc-opj24 .cache/4k/230/dec-kdu24-r1 6
+4,230,cpu24,-1,dec,1,6,27.69824,216620242,226326278,214806950,CPU (24 threads),,.cache/worker dec cpu 24 1 4 230 -1 1 3 1 .cache/4k/230/enc-opj24 .cache/4k/230/dec-cpu24-r1 6
+4,230,opj24,-1,dec,2,6,39.29536,153344113,149017189,152689794,opj,,.cache/worker dec opj 24 1 4 230 -1 2 3 1 .cache/4k/230/enc-opj24 .cache/4k/230/dec-opj24-r2 6
+4,230,kdu24,-1,dec,2,6,87.13145,68861476,68056305,68987534,kdu,,.cache/worker dec kdu 24 1 4 230 -1 2 3 1 .cache/4k/230/enc-opj24 .cache/4k/230/dec-kdu24-r2 6
+4,230,cpu24,-1,dec,2,6,62.13782,96559557,96179146,98833224,CPU (24 threads),,.cache/worker dec cpu 24 1 4 230 -1 2 3 1 .cache/4k/230/enc-opj24 .cache/4k/230/dec-cpu24-r2 6
+2,150,opj24,0,enc,0,1,10.0033,105792577,99966985,97750515,opj,,.cache/worker enc opj 24 1 2 150 0 0 3 1 .cache/2k/ref .cache/2k/150/enc-style0 1
+2,150,opj24,0,dec,0,1,20.49352,54901705,48528508,48795921,opj,,.cache/worker dec opj 24 1 2 150 0 0 3 1 .cache/2k/150/enc-style0 .cache/2k/150/dec-style0 1
+2,150,opj24,1,enc,0,1,11.62232,96449491,86041366,85043162,opj,,.cache/worker enc opj 24 1 2 150 1 0 3 1 .cache/2k/ref .cache/2k/150/enc-style1 1
+2,150,opj24,1,dec,0,1,21.37463,53111741,46023676,46784428,opj,,.cache/worker dec opj 24 1 2 150 1 0 3 1 .cache/2k/150/enc-style1 .cache/2k/150/dec-style1 1
+2,150,opj24,2,enc,0,1,9.38478,120355473,106555564,105109625,opj,,.cache/worker enc opj 24 1 2 150 2 0 3 1 .cache/2k/ref .cache/2k/150/enc-style2 1
+2,150,opj24,2,dec,0,1,19.09277,56331791,52375851,48500504,opj,,.cache/worker dec opj 24 1 2 150 2 0 3 1 .cache/2k/150/enc-style2 .cache/2k/150/dec-style2 1
+2,150,opj24,3,enc,0,1,11.64296,93832637,85888839,84162287,opj,,.cache/worker enc opj 24 1 2 150 3 0 3 1 .cache/2k/ref .cache/2k/150/enc-style3 1
+2,150,opj24,3,dec,0,1,20.86945,52030080,47916931,46426365,opj,,.cache/worker dec opj 24 1 2 150 3 0 3 1 .cache/2k/150/enc-style3 .cache/2k/150/dec-style3 1
+2,150,opj24,4,enc,0,1,9.81931,108077558,101840198,100646306,opj,,.cache/worker enc opj 24 1 2 150 4 0 3 1 .cache/2k/ref .cache/2k/150/enc-style4 1
+2,150,opj24,4,dec,0,1,20.01143,55644440,49971445,49526713,opj,,.cache/worker dec opj 24 1 2 150 4 0 3 1 .cache/2k/150/enc-style4 .cache/2k/150/dec-style4 1
+2,150,opj24,5,enc,0,1,10.64882,105087137,93907154,92972713,opj,,.cache/worker enc opj 24 1 2 150 5 0 3 1 .cache/2k/ref .cache/2k/150/enc-style5 1
+2,150,opj24,5,dec,0,1,21.71994,55234347,46040647,45026589,opj,,.cache/worker dec opj 24 1 2 150 5 0 3 1 .cache/2k/150/enc-style5 .cache/2k/150/dec-style5 1
+2,150,opj24,6,enc,0,1,9.7523,109767793,102539911,101096346,opj,,.cache/worker enc opj 24 1 2 150 6 0 3 1 .cache/2k/ref .cache/2k/150/enc-style6 1
+2,150,opj24,6,dec,0,1,19.43215,56644878,51461104,49968302,opj,,.cache/worker dec opj 24 1 2 150 6 0 3 1 .cache/2k/150/enc-style6 .cache/2k/150/dec-style6 1
+2,150,opj24,7,enc,0,1,11.17528,97797238,89478406,89483225,opj,,.cache/worker enc opj 24 1 2 150 7 0 3 1 .cache/2k/ref .cache/2k/150/enc-style7 1
+2,150,opj24,7,dec,0,1,21.52113,53497250,46459329,46465963,opj,,.cache/worker dec opj 24 1 2 150 7 0 3 1 .cache/2k/150/enc-style7 .cache/2k/150/dec-style7 1
+2,150,opj24,8,enc,0,1,9.94228,105028193,100580517,96337051,opj,,.cache/worker enc opj 24 1 2 150 8 0 3 1 .cache/2k/ref .cache/2k/150/enc-style8 1
+2,150,opj24,8,dec,0,1,17.37656,57731778,57548800,48986999,opj,,.cache/worker dec opj 24 1 2 150 8 0 3 1 .cache/2k/150/enc-style8 .cache/2k/150/dec-style8 1
+2,150,opj24,9,enc,0,1,11.81637,94370743,84628390,84370686,opj,,.cache/worker enc opj 24 1 2 150 9 0 3 1 .cache/2k/ref .cache/2k/150/enc-style9 1
+2,150,opj24,9,dec,0,1,21.61303,52312437,44426396,46268390,opj,,.cache/worker dec opj 24 1 2 150 9 0 3 1 .cache/2k/150/enc-style9 .cache/2k/150/dec-style9 1
+2,150,opj24,10,enc,0,1,10.29843,105614000,97102203,96395995,opj,,.cache/worker enc opj 24 1 2 150 10 0 3 1 .cache/2k/ref .cache/2k/150/enc-style10 1
+2,150,opj24,10,dec,0,1,17.92522,56615755,55787330,48945656,opj,,.cache/worker dec opj 24 1 2 150 10 0 3 1 .cache/2k/150/enc-style10 .cache/2k/150/dec-style10 1
+2,150,opj24,11,enc,0,1,11.65765,95771009,85227607,85780589,opj,,.cache/worker enc opj 24 1 2 150 11 0 3 1 .cache/2k/ref .cache/2k/150/enc-style11 1
+2,150,opj24,11,dec,0,1,22.16787,51386586,45110325,44769583,opj,,.cache/worker dec opj 24 1 2 150 11 0 3 1 .cache/2k/150/enc-style11 .cache/2k/150/dec-style11 1
+2,150,opj24,12,enc,0,1,9.65484,108766237,103574990,98253983,opj,,.cache/worker enc opj 24 1 2 150 12 0 3 1 .cache/2k/ref .cache/2k/150/enc-style12 1
+2,150,opj24,12,dec,0,1,19.12401,57408424,49234997,52290298,opj,,.cache/worker dec opj 24 1 2 150 12 0 3 1 .cache/2k/150/enc-style12 .cache/2k/150/dec-style12 1
+2,150,opj24,13,enc,0,1,11.45976,97447066,87230300,87261866,opj,,.cache/worker enc opj 24 1 2 150 13 0 3 1 .cache/2k/ref .cache/2k/150/enc-style13 1
+2,150,opj24,13,dec,0,1,20.69131,53476368,48329469,45545491,opj,,.cache/worker dec opj 24 1 2 150 13 0 3 1 .cache/2k/150/enc-style13 .cache/2k/150/dec-style13 1
+2,150,opj24,14,enc,0,1,9.76911,108857307,102363498,98761291,opj,,.cache/worker enc opj 24 1 2 150 14 0 3 1 .cache/2k/ref .cache/2k/150/enc-style14 1
+2,150,opj24,14,dec,0,1,18.90921,56424816,51208357,52884277,opj,,.cache/worker dec opj 24 1 2 150 14 0 3 1 .cache/2k/150/enc-style14 .cache/2k/150/dec-style14 1
+2,150,opj24,15,enc,0,1,11.32835,98631670,87717913,88274108,opj,,.cache/worker enc opj 24 1 2 150 15 0 3 1 .cache/2k/ref .cache/2k/150/enc-style15 1
+2,150,opj24,15,dec,0,1,21.73481,53441868,46009149,45876525,opj,,.cache/worker dec opj 24 1 2 150 15 0 3 1 .cache/2k/150/enc-style15 .cache/2k/150/dec-style15 1
+2,150,opj24,16,enc,0,1,9.90614,107003439,100947520,96323991,opj,,.cache/worker enc opj 24 1 2 150 16 0 3 1 .cache/2k/ref .cache/2k/150/enc-style16 1
+2,150,opj24,16,dec,0,1,19.80977,55353910,50480150,49376420,opj,PTERM check failure: 7 synthesized 0xFF markers read,.cache/worker dec opj 24 1 2 150 16 0 3 1 .cache/2k/150/enc-style16 .cache/2k/150/dec-style16 1
+2,150,opj24,17,enc,0,1,11.56015,97919595,86504047,85373150,opj,,.cache/worker enc opj 24 1 2 150 17 0 3 1 .cache/2k/ref .cache/2k/150/enc-style17 1
+2,150,opj24,17,dec,0,1,20.86623,52345331,45521256,47924335,opj,PTERM check failure: 7 synthesized 0xFF markers read,.cache/worker dec opj 24 1 2 150 17 0 3 1 .cache/2k/150/enc-style17 .cache/2k/150/dec-style17 1
+2,150,opj24,18,enc,0,1,10.07208,106236401,99284382,96088495,opj,,.cache/worker enc opj 24 1 2 150 18 0 3 1 .cache/2k/ref .cache/2k/150/enc-style18 1
+2,150,opj24,18,dec,0,1,18.0535,55390925,57809298,48365924,opj,,.cache/worker dec opj 24 1 2 150 18 0 3 1 .cache/2k/150/enc-style18 .cache/2k/150/dec-style18 1
+2,150,opj24,19,enc,0,1,11.63954,94757440,85914050,85553683,opj,,.cache/worker enc opj 24 1 2 150 19 0 3 1 .cache/2k/ref .cache/2k/150/enc-style19 1
+2,150,opj24,19,dec,0,1,21.60305,53919425,45517554,46289761,opj,PTERM check failure: 6 synthesized 0xFF markers read,.cache/worker dec opj 24 1 2 150 19 0 3 1 .cache/2k/150/enc-style19 .cache/2k/150/dec-style19 1
+2,150,opj24,20,enc,0,1,9.38488,110329645,106554377,101412785,opj,,.cache/worker enc opj 24 1 2 150 20 0 3 1 .cache/2k/ref .cache/2k/150/enc-style20 1
+2,150,opj24,20,dec,0,1,19.42833,60396542,51471230,49004040,opj,,.cache/worker dec opj 24 1 2 150 20 0 3 1 .cache/2k/150/enc-style20 .cache/2k/150/dec-style20 1
+2,150,opj24,21,enc,0,1,11.36283,98803682,88006277,87208929,opj,,.cache/worker enc opj 24 1 2 150 21 0 3 1 .cache/2k/ref .cache/2k/150/enc-style21 1
+2,150,opj24,21,dec,0,1,22.01393,54515637,45425787,45390379,opj,,.cache/worker dec opj 24 1 2 150 21 0 3 1 .cache/2k/150/enc-style21 .cache/2k/150/dec-style21 1
+2,150,opj24,22,enc,0,1,9.65695,111622220,103552362,102385847,opj,,.cache/worker enc opj 24 1 2 150 22 0 3 1 .cache/2k/ref .cache/2k/150/enc-style22 1
+2,150,opj24,22,dec,0,1,20.18532,58949205,49540960,48897397,opj,,.cache/worker dec opj 24 1 2 150 22 0 3 1 .cache/2k/150/enc-style22 .cache/2k/150/dec-style22 1
+2,150,opj24,23,enc,0,1,11.20384,97337141,89255132,89175725,opj,,.cache/worker enc opj 24 1 2 150 23 0 3 1 .cache/2k/ref .cache/2k/150/enc-style23 1
+2,150,opj24,23,dec,0,1,19.77532,57308206,49298759,50568077,opj,,.cache/worker dec opj 24 1 2 150 23 0 3 1 .cache/2k/150/enc-style23 .cache/2k/150/dec-style23 1
+2,150,opj24,24,enc,0,1,10.08814,108236232,99126267,97461873,opj,,.cache/worker enc opj 24 1 2 150 24 0 3 1 .cache/2k/ref .cache/2k/150/enc-style24 1
+2,150,opj24,24,dec,0,1,17.77268,59617980,56266144,51250051,opj,,.cache/worker dec opj 24 1 2 150 24 0 3 1 .cache/2k/150/enc-style24 .cache/2k/150/dec-style24 1
+2,150,opj24,25,enc,0,1,11.57092,96078159,86300677,86423523,opj,,.cache/worker enc opj 24 1 2 150 25 0 3 1 .cache/2k/ref .cache/2k/150/enc-style25 1
+2,150,opj24,25,dec,0,1,21.99533,52261176,45244555,45464198,opj,,.cache/worker dec opj 24 1 2 150 25 0 3 1 .cache/2k/150/enc-style25 .cache/2k/150/dec-style25 1
+2,150,opj24,26,enc,0,1,10.35251,105014295,95640410,96594965,opj,,.cache/worker enc opj 24 1 2 150 26 0 3 1 .cache/2k/ref .cache/2k/150/enc-style26 1
+2,150,opj24,26,dec,0,1,19.53563,57582392,49939878,51188524,opj,,.cache/worker dec opj 24 1 2 150 26 0 3 1 .cache/2k/150/enc-style26 .cache/2k/150/dec-style26 1
+2,150,opj24,27,enc,0,1,11.70784,101731459,85412888,84476910,opj,,.cache/worker enc opj 24 1 2 150 27 0 3 1 .cache/2k/ref .cache/2k/150/enc-style27 1
+2,150,opj24,27,dec,0,1,21.91035,51865400,45640541,45253635,opj,PTERM check failure: 6 synthesized 0xFF markers read,.cache/worker dec opj 24 1 2 150 27 0 3 1 .cache/2k/150/enc-style27 .cache/2k/150/dec-style27 1
+2,150,opj24,28,enc,0,1,9.68681,110102600,103233200,99862576,opj,,.cache/worker enc opj 24 1 2 150 28 0 3 1 .cache/2k/ref .cache/2k/150/enc-style28 1
+2,150,opj24,28,dec,0,1,19.97071,57495165,50073340,48859405,opj,,.cache/worker dec opj 24 1 2 150 28 0 3 1 .cache/2k/150/enc-style28 .cache/2k/150/dec-style28 1
+2,150,opj24,29,enc,0,1,11.44392,97082020,87382618,86652804,opj,,.cache/worker enc opj 24 1 2 150 29 0 3 1 .cache/2k/ref .cache/2k/150/enc-style29 1
+2,150,opj24,29,dec,0,1,19.32241,53201204,51753379,46223065,opj,,.cache/worker dec opj 24 1 2 150 29 0 3 1 .cache/2k/150/enc-style29 .cache/2k/150/dec-style29 1
+2,150,opj24,30,enc,0,1,7.51096,155634891,133138811,104096196,opj,,.cache/worker enc opj 24 1 2 150 30 0 3 1 .cache/2k/ref .cache/2k/150/enc-style30 1
+2,150,opj24,30,dec,0,1,19.8828,59812341,50293891,50294728,opj,,.cache/worker dec opj 24 1 2 150 30 0 3 1 .cache/2k/150/enc-style30 .cache/2k/150/dec-style30 1
+2,150,opj24,31,enc,0,1,11.07937,99299397,90257875,89046314,opj,,.cache/worker enc opj 24 1 2 150 31 0 3 1 .cache/2k/ref .cache/2k/150/enc-style31 1
+2,150,opj24,31,dec,0,1,21.69292,54405013,45337091,46097984,opj,,.cache/worker dec opj 24 1 2 150 31 0 3 1 .cache/2k/150/enc-style31 .cache/2k/150/dec-style31 1
+2,150,opj24,32,enc,0,1,10.08152,106453529,98301473,99191357,opj,,.cache/worker enc opj 24 1 2 150 32 0 3 1 .cache/2k/ref .cache/2k/150/enc-style32 1
+2,150,opj24,32,dec,0,1,18.14262,58355297,55118834,51631161,opj,,.cache/worker dec opj 24 1 2 150 32 0 3 1 .cache/2k/150/enc-style32 .cache/2k/150/dec-style32 1
+2,150,opj24,33,enc,0,1,11.57551,94565524,86389302,84147482,opj,,.cache/worker enc opj 24 1 2 150 33 0 3 1 .cache/2k/ref .cache/2k/150/enc-style33 1
+2,150,opj24,33,dec,0,1,21.76004,58252634,45955793,45723160,opj,,.cache/worker dec opj 24 1 2 150 33 0 3 1 .cache/2k/150/enc-style33 .cache/2k/150/dec-style33 1
+2,150,opj24,34,enc,0,1,10.03422,105589695,99658926,99174526,opj,,.cache/worker enc opj 24 1 2 150 34 0 3 1 .cache/2k/ref .cache/2k/150/enc-style34 1
+2,150,opj24,34,dec,0,1,20.29694,55667626,49268519,48833494,opj,,.cache/worker dec opj 24 1 2 150 34 0 3 1 .cache/2k/150/enc-style34 .cache/2k/150/dec-style34 1
+2,150,opj24,35,enc,0,1,11.43736,93609852,87432762,86356059,opj,,.cache/worker enc opj 24 1 2 150 35 0 3 1 .cache/2k/ref .cache/2k/150/enc-style35 1
+2,150,opj24,35,dec,0,1,21.49386,53755235,46085483,46524908,opj,,.cache/worker dec opj 24 1 2 150 35 0 3 1 .cache/2k/150/enc-style35 .cache/2k/150/dec-style35 1
+2,150,opj24,36,enc,0,1,9.68033,112085249,103302270,101021758,opj,,.cache/worker enc opj 24 1 2 150 36 0 3 1 .cache/2k/ref .cache/2k/150/enc-style36 1
+2,150,opj24,36,dec,0,1,19.97999,56308745,50050084,49690345,opj,,.cache/worker dec opj 24 1 2 150 36 0 3 1 .cache/2k/150/enc-style36 .cache/2k/150/dec-style36 1
+2,150,opj24,37,enc,0,1,10.75352,96385310,88298412,92992827,opj,,.cache/worker enc opj 24 1 2 150 37 0 3 1 .cache/2k/ref .cache/2k/150/enc-style37 1
+2,150,opj24,37,dec,0,1,21.3157,52756751,46561294,46913770,opj,,.cache/worker dec opj 24 1 2 150 37 0 3 1 .cache/2k/150/enc-style37 .cache/2k/150/dec-style37 1
+2,150,opj24,38,enc,0,1,9.71048,110509969,102285558,102981571,opj,,.cache/worker enc opj 24 1 2 150 38 0 3 1 .cache/2k/ref .cache/2k/150/enc-style38 1
+2,150,opj24,38,dec,0,1,20.07419,57548591,49631960,49815216,opj,,.cache/worker dec opj 24 1 2 150 38 0 3 1 .cache/2k/150/enc-style38 .cache/2k/150/dec-style38 1
+2,150,opj24,39,enc,0,1,11.10026,99959931,90087958,88219774,opj,,.cache/worker enc opj 24 1 2 150 39 0 3 1 .cache/2k/ref .cache/2k/150/enc-style39 1
+2,150,opj24,39,dec,0,1,21.32704,55138529,46888837,45664076,opj,,.cache/worker dec opj 24 1 2 150 39 0 3 1 .cache/2k/150/enc-style39 .cache/2k/150/dec-style39 1
+2,150,opj24,40,enc,0,1,9.50387,105220249,98235405,108786561,opj,,.cache/worker enc opj 24 1 2 150 40 0 3 1 .cache/2k/ref .cache/2k/150/enc-style40 1
+2,150,opj24,40,dec,0,1,19.79512,55186996,50517514,48974359,opj,,.cache/worker dec opj 24 1 2 150 40 0 3 1 .cache/2k/150/enc-style40 .cache/2k/150/dec-style40 1
+2,150,opj24,41,enc,0,1,11.71363,93912114,85370636,84633419,opj,,.cache/worker enc opj 24 1 2 150 41 0 3 1 .cache/2k/ref .cache/2k/150/enc-style41 1
+2,150,opj24,41,dec,0,1,21.87296,51647503,45718551,45319423,opj,,.cache/worker dec opj 24 1 2 150 41 0 3 1 .cache/2k/150/enc-style41 .cache/2k/150/dec-style41 1
+2,150,opj24,42,enc,0,1,10.12499,105047608,97166106,98765550,opj,,.cache/worker enc opj 24 1 2 150 42 0 3 1 .cache/2k/ref .cache/2k/150/enc-style42 1
+2,150,opj24,42,dec,0,1,18.6722,55095368,52924154,53555566,opj,,.cache/worker dec opj 24 1 2 150 42 0 3 1 .cache/2k/150/enc-style42 .cache/2k/150/dec-style42 1
+2,150,opj24,43,enc,0,1,11.42861,104931466,87499668,85694897,opj,,.cache/worker enc opj 24 1 2 150 43 0 3 1 .cache/2k/ref .cache/2k/150/enc-style43 1
+2,150,opj24,43,dec,0,1,21.23188,51736129,47098982,45443456,opj,,.cache/worker dec opj 24 1 2 150 43 0 3 1 .cache/2k/150/enc-style43 .cache/2k/150/dec-style43 1
+2,150,opj24,44,enc,0,1,8.55453,123274660,116897064,106291574,opj,,.cache/worker enc opj 24 1 2 150 44 0 3 1 .cache/2k/ref .cache/2k/150/enc-style44 1
+2,150,opj24,44,dec,0,1,19.97466,57045682,50063422,48968562,opj,,.cache/worker dec opj 24 1 2 150 44 0 3 1 .cache/2k/150/enc-style44 .cache/2k/150/dec-style44 1
+2,150,opj24,45,enc,0,1,11.3559,96869361,88059913,87094254,opj,,.cache/worker enc opj 24 1 2 150 45 0 3 1 .cache/2k/ref .cache/2k/150/enc-style45 1
+2,150,opj24,45,dec,0,1,21.41322,53704182,45017999,46700133,opj,,.cache/worker dec opj 24 1 2 150 45 0 3 1 .cache/2k/150/enc-style45 .cache/2k/150/dec-style45 1
+2,150,opj24,46,enc,0,1,9.53492,110368755,104877690,99894422,opj,,.cache/worker enc opj 24 1 2 150 46 0 3 1 .cache/2k/ref .cache/2k/150/enc-style46 1
+2,150,opj24,46,dec,0,1,20.1746,56412526,49567289,49388781,opj,,.cache/worker dec opj 24 1 2 150 46 0 3 1 .cache/2k/150/enc-style46 .cache/2k/150/dec-style46 1
+2,150,opj24,47,enc,0,1,11.42345,98640889,87539265,86693031,opj,,.cache/worker enc opj 24 1 2 150 47 0 3 1 .cache/2k/ref .cache/2k/150/enc-style47 1
+2,150,opj24,47,dec,0,1,19.18337,57278384,52128482,46110485,opj,,.cache/worker dec opj 24 1 2 150 47 0 3 1 .cache/2k/150/enc-style47 .cache/2k/150/dec-style47 1
+2,150,opj24,48,enc,0,1,9.52316,114597835,104756799,105007171,opj,,.cache/worker enc opj 24 1 2 150 48 0 3 1 .cache/2k/ref .cache/2k/150/enc-style48 1
+2,150,opj24,48,dec,0,1,20.36466,58330295,48581168,49104678,opj,,.cache/worker dec opj 24 1 2 150 48 0 3 1 .cache/2k/150/enc-style48 .cache/2k/150/dec-style48 1
+2,150,opj24,49,enc,0,1,11.72215,93416888,85308549,85221530,opj,,.cache/worker enc opj 24 1 2 150 49 0 3 1 .cache/2k/ref .cache/2k/150/enc-style49 1
+2,150,opj24,49,dec,0,1,21.93239,52519579,45594657,45287437,opj,,.cache/worker dec opj 24 1 2 150 49 0 3 1 .cache/2k/150/enc-style49 .cache/2k/150/dec-style49 1
+2,150,opj24,50,enc,0,1,9.99819,105935117,100018107,98160190,opj,,.cache/worker enc opj 24 1 2 150 50 0 3 1 .cache/2k/ref .cache/2k/150/enc-style50 1
+2,150,opj24,50,dec,0,1,19.76811,54073000,50254222,50586514,opj,,.cache/worker dec opj 24 1 2 150 50 0 3 1 .cache/2k/150/enc-style50 .cache/2k/150/dec-style50 1
+2,150,opj24,51,enc,0,1,10.33529,105169127,96755874,91926460,opj,,.cache/worker enc opj 24 1 2 150 51 0 3 1 .cache/2k/ref .cache/2k/150/enc-style51 1
+2,150,opj24,51,dec,0,1,21.63965,57728984,44883280,46211472,opj,,.cache/worker dec opj 24 1 2 150 51 0 3 1 .cache/2k/150/enc-style51 .cache/2k/150/dec-style51 1
+2,150,opj24,52,enc,0,1,9.89057,109918505,101106403,99940447,opj,,.cache/worker enc opj 24 1 2 150 52 0 3 1 .cache/2k/ref .cache/2k/150/enc-style52 1
+2,150,opj24,52,dec,0,1,19.9529,58161355,50118037,48693678,opj,,.cache/worker dec opj 24 1 2 150 52 0 3 1 .cache/2k/150/enc-style52 .cache/2k/150/dec-style52 1
+2,150,opj24,53,enc,0,1,11.14028,98010734,87610361,89764326,opj,,.cache/worker enc opj 24 1 2 150 53 0 3 1 .cache/2k/ref .cache/2k/150/enc-style53 1
+2,150,opj24,53,dec,0,1,21.61671,52942382,46260499,46100568,opj,,.cache/worker dec opj 24 1 2 150 53 0 3 1 .cache/2k/150/enc-style53 .cache/2k/150/dec-style53 1
+2,150,opj24,54,enc,0,1,9.71254,110371408,102959642,101592759,opj,,.cache/worker enc opj 24 1 2 150 54 0 3 1 .cache/2k/ref .cache/2k/150/enc-style54 1
+2,150,opj24,54,dec,0,1,19.85705,56103769,48446030,50359957,opj,,.cache/worker dec opj 24 1 2 150 54 0 3 1 .cache/2k/150/enc-style54 .cache/2k/150/dec-style54 1
+2,150,opj24,55,enc,0,1,11.08024,99529096,90250751,88597601,opj,,.cache/worker enc opj 24 1 2 150 55 0 3 1 .cache/2k/ref .cache/2k/150/enc-style55 1
+2,150,opj24,55,dec,0,1,21.41767,52625314,46690426,45117798,opj,,.cache/worker dec opj 24 1 2 150 55 0 3 1 .cache/2k/150/enc-style55 .cache/2k/150/dec-style55 1
+2,150,opj24,56,enc,0,1,10.23516,105828823,97702467,95345622,opj,,.cache/worker enc opj 24 1 2 150 56 0 3 1 .cache/2k/ref .cache/2k/150/enc-style56 1
+2,150,opj24,56,dec,0,1,19.90937,54380779,50227613,49027157,opj,,.cache/worker dec opj 24 1 2 150 56 0 3 1 .cache/2k/150/enc-style56 .cache/2k/150/dec-style56 1
+2,150,opj24,57,enc,0,1,11.39767,94224572,87431155,87737258,opj,,.cache/worker enc opj 24 1 2 150 57 0 3 1 .cache/2k/ref .cache/2k/150/enc-style57 1
+2,150,opj24,57,dec,0,1,22.10535,53596700,45237921,44807785,opj,,.cache/worker dec opj 24 1 2 150 57 0 3 1 .cache/2k/150/enc-style57 .cache/2k/150/dec-style57 1
+2,150,opj24,58,enc,0,1,10.21161,105619028,97927766,97442806,opj,,.cache/worker enc opj 24 1 2 150 58 0 3 1 .cache/2k/ref .cache/2k/150/enc-style58 1
+2,150,opj24,58,dec,0,1,20.00779,55610009,49980524,49339685,opj,,.cache/worker dec opj 24 1 2 150 58 0 3 1 .cache/2k/150/enc-style58 .cache/2k/150/dec-style58 1
+2,150,opj24,59,enc,0,1,11.69773,102611286,85203232,85486638,opj,,.cache/worker enc opj 24 1 2 150 59 0 3 1 .cache/2k/ref .cache/2k/150/enc-style59 1
+2,150,opj24,59,dec,0,1,21.56105,52262782,46379923,45633627,opj,,.cache/worker dec opj 24 1 2 150 59 0 3 1 .cache/2k/150/enc-style59 .cache/2k/150/dec-style59 1
+2,150,opj24,60,enc,0,1,9.69982,113020180,103094710,102141551,opj,,.cache/worker enc opj 24 1 2 150 60 0 3 1 .cache/2k/ref .cache/2k/150/enc-style60 1
+2,150,opj24,60,dec,0,1,19.45724,57437198,50615777,51394758,opj,,.cache/worker dec opj 24 1 2 150 60 0 3 1 .cache/2k/150/enc-style60 .cache/2k/150/dec-style60 1
+2,150,opj24,61,enc,0,1,11.02648,96851762,90690735,87176035,opj,,.cache/worker enc opj 24 1 2 150 61 0 3 1 .cache/2k/ref .cache/2k/150/enc-style61 1
+2,150,opj24,61,dec,0,1,22.01227,53128362,45429208,45285481,opj,,.cache/worker dec opj 24 1 2 150 61 0 3 1 .cache/2k/150/enc-style61 .cache/2k/150/dec-style61 1
+2,150,opj24,62,enc,0,1,7.97493,131698039,125393006,107744567,opj,,.cache/worker enc opj 24 1 2 150 62 0 3 1 .cache/2k/ref .cache/2k/150/enc-style62 1
+2,150,opj24,62,dec,0,1,20.2934,57762018,49129121,49277110,opj,,.cache/worker dec opj 24 1 2 150 62 0 3 1 .cache/2k/150/enc-style62 .cache/2k/150/dec-style62 1
+2,150,opj24,63,enc,0,1,11.35723,97120431,87999293,88049647,opj,,.cache/worker enc opj 24 1 2 150 63 0 3 1 .cache/2k/ref .cache/2k/150/enc-style63 1
+2,150,opj24,63,dec,0,1,21.54895,51492811,46405973,45560017,opj,,.cache/worker dec opj 24 1 2 150 63 0 3 1 .cache/2k/150/enc-style63 .cache/2k/150/dec-style63 1
+2,0,opj24,64,enc,0,1,9.66281,111162960,103489577,101994611,opj,,.cache/worker enc opj 24 1 2 0 64 0 3 1 .cache/2k/ref .cache/2k/0/enc-style64 1
+2,0,opj24,64,dec,0,1,12.1738,83257108,79543997,82143600,opj,,.cache/worker dec opj 24 1 2 0 64 0 3 1 .cache/2k/0/enc-style64 .cache/2k/0/dec-style64 1

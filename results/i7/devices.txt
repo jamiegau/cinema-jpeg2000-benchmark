@@ -1,0 +1,27 @@
+CPU(s):                                  12
+Model name:                              Intel(R) Core(TM) i7-4930K CPU @ 3.40GHz
+Thread(s) per core:                      2
+CPU(s) scaling MHz:                      90%
+cuda: gail_cuda13 loaded: CUDA 13.4.92, sm 75 86 89 120
+cuda: gail_cuda13 cannot be used: CUDA driver version is insufficient for CUDA runtime version
+cuda: gail_cuda12 loaded: CUDA 12.9.86, sm 50 52 60 61 70
+cuda: gail_cuda12 cannot be used: CUDA driver version is insufficient for CUDA runtime version
+vulkan 0: AMD Radeon RX 580 Series (RADV POLARIS10)  GPU-ID  0000:02:00.0
+cpu    0: CPU (12 threads)
+vulkan encode
+libgail: vulkan: skipping device 0: AMD Radeon RX 580 Series (RADV POLARIS10): Tier-1 kernel needs 32-wide subgroups
+not supported no usable vulkan devices
+cpu encode
+CPU (12 threads)
+174445310
+kdu encode
+84549196
+opj encode
+170070057
+vulkan decode
+not supported no usable vulkan devices
+cpu decode
+CPU (12 threads)
+57896808
+kdu decode
+43533230

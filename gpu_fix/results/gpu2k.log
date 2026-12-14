@@ -1,0 +1,8 @@
+vulkan: AMD Radeon RX 580 Series (RADV POLARIS10) (4 compute queues, 4 transfer queues, subgroup 64)
+[gpu2k]
+  DWT max abs diff vs CPU 0.003232 at comp 0 x 272 y 169
+AMD Radeon RX 580 Series (RADV POLARIS10) (Vulkan): xyz codes differing 504 / 6473520, coefficients off by >1 step 0 / 6868992
+  MQ lane efficiency: natural order 64.3%, sorted 98.7%, max block 16603 symbols, mean 3507
+  GPU time 36.48 ms (upload 0.00 color 2.23 dwt 5.58 quant 2.09 t1cm 8.26 t1mq 17.14 download 1.17), wall 118.69 ms, data 2563860 bytes
+  comment: GAIL 1.1.0+0.g6081656.dirty vulk
+all tests passed

@@ -1,0 +1,6 @@
+[gpudec2k]
+  AMD Radeon RX 580 Series (RADV POLARIS10) (Vulkan) CINEMA2K reduce 0: Tier-1 0.00 ms, wavelet 0.00, color + download 0.00, total 235.07; pixels: max diff 1, 0.0054% differ
+    steady state: Tier-1 62.87 ms, wavelet 5.59, color + download 5.77, total 77.32
+  AMD Radeon RX 580 Series (RADV POLARIS10) (Vulkan) CINEMA2K reduce 1: Tier-1 0.00 ms, wavelet 0.00, color + download 0.00, total 186.07; pixels: max diff 1, 0.0046% differ
+    steady state: Tier-1 31.28 ms, wavelet 1.39, color + download 1.46, total 35.39
+all tests passed

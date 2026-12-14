@@ -1,0 +1,27 @@
+2026-12-13T09:04:50+11:00
+Linux 7.0.0-48-generic x86_64 GNU/Linux
+CPU(s):                                  24
+Model name:                              AMD Ryzen 9 3900XT 12-Core Processor
+Thread(s) per core:                      2
+CPU(s) scaling MHz:                      60%
+name, driver_version, memory.total [MiB]
+NVIDIA GeForce RTX 2080 SUPER, 595.112.07, 8192 MiB
+cuda   0: NVIDIA GeForce RTX 2080 SUPER  GPU-ID  0000:2d:00.0  [gail_cuda13]
+cuda: gail_cuda13 loaded: CUDA 13.4.92, sm 75 86 89 120
+cuda: gail_cuda12 loaded: CUDA 12.9.86, sm 50 52 60 61 70
+vulkan 0: NVIDIA GeForce RTX 2080 SUPER  GPU-ID  0000:2d:00.0
+cpu    0: CPU (24 threads)
+gail-enc: CINEMA2K 2048x858, 5 levels, 5424 code-blocks, 24 fps, max 230 Mbit/s, input RGB48
+  color: bt1886 bt709, gamut unconstrained, peak 48 cd/m2
+  device 0: NVIDIA GeForce RTX 2080 SUPER (CUDA)
+frame 0
+encoded 4 frames in 0.15 s (27.19 fps), avg 1197749 bytes/frame (230.0 Mbit/s at 24 fps), max 1197855, non-compliant 0
+  device 0: 4 frames (3 in flight)
+4 frames decoded at 2048x858 in 0.06 s: 65.9 fps, 230 Mbit/s of codestream at 24 fps, on NVIDIA GeForce RTX 2080 SUPER (CUDA)
+gail-enc: CINEMA2K 2048x858, 5 levels, 5424 code-blocks, 24 fps, max 230 Mbit/s, input RGB48
+  color: bt1886 bt709, gamut unconstrained, peak 48 cd/m2
+  device 0: NVIDIA GeForce RTX 2080 SUPER (Vulkan)
+frame 0
+encoded 4 frames in 0.15 s (26.24 fps), avg 1197772 bytes/frame (230.0 Mbit/s at 24 fps), max 1197850, non-compliant 0
+  device 0: 4 frames (3 in flight)
+4 frames decoded at 2048x858 in 0.13 s: 31.4 fps, 230 Mbit/s of codestream at 24 fps, on NVIDIA GeForce RTX 2080 SUPER (Vulkan)

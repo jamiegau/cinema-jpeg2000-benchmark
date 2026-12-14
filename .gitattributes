@@ -1,0 +1,4 @@
+# Preserve upstream patch context and raw timing logs.
+*.patch -whitespace -text
+*.log -whitespace -text
+*.pdf binary

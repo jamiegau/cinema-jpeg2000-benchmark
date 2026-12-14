@@ -1,0 +1,315 @@
+k,mbps,mode,style,operation,reduce,frames,fps,ns_1,ns_2,ns_3,device,warnings,command
+2,50,opj24,-1,enc,0,6,11.04908,566384165,543031839,514450158,opj,,.cache/worker enc opj 24 1 2 50 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/50/enc-opj24 6
+2,50,opj24,-1,dec,0,6,24.71962,244042391,242722226,242613485,opj,,.cache/worker dec opj 24 1 2 50 -1 0 3 1 .cache/camera/2k/50/enc-opj24 .cache/camera/2k/50/dec-opj24 6
+2,50,kdu24,-1,enc,0,6,46.38966,133271232,129339180,118996548,kdu,,.cache/worker enc kdu 24 1 2 50 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/50/enc-kdu24 6
+2,50,kdu24,-1,dec,0,6,110.619,56658197,54240231,53213780,kdu,,.cache/worker dec kdu 24 1 2 50 -1 0 3 1 .cache/camera/2k/50/enc-opj24 .cache/camera/2k/50/dec-kdu24 6
+2,50,cpu24,-1,enc,0,6,14.27051,420447614,412625179,426610961,CPU (24 threads),,.cache/worker enc cpu 24 1 2 50 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/50/enc-cpu24 6
+2,50,cpu24,-1,dec,0,6,91.97168,72168246,64928858,65237472,CPU (24 threads),,.cache/worker dec cpu 24 1 2 50 -1 0 3 1 .cache/camera/2k/50/enc-opj24 .cache/camera/2k/50/dec-cpu24 6
+2,50,cuda3,-1,enc,0,24,85.33592,295054276,281241466,277153961,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker enc cuda 1 3 2 50 -1 0 3 4 .cache/camera/2k/ref .cache/camera/2k/50/enc-cuda3 6
+2,50,cuda3,-1,dec,0,24,186.13679,128338269,128937436,132690677,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker dec cuda 1 3 2 50 -1 0 3 4 .cache/camera/2k/50/enc-opj24 .cache/camera/2k/50/dec-cuda3 6
+2,50,vk3,-1,enc,0,24,76.18848,315008264,313463737,345466737,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker enc vulkan 1 3 2 50 -1 0 3 4 .cache/camera/2k/ref .cache/camera/2k/50/enc-vk3 6
+2,50,vk3,-1,dec,0,24,75.04626,281283577,320876738,319802747,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker dec vulkan 1 3 2 50 -1 0 3 4 .cache/camera/2k/50/enc-opj24 .cache/camera/2k/50/dec-vk3 6
+2,100,opj24,-1,enc,0,6,10.54457,569013403,561625353,576355833,opj,,.cache/worker enc opj 24 1 2 100 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/100/enc-opj24 6
+2,100,opj24,-1,dec,0,6,24.35892,244700918,246316375,246674370,opj,,.cache/worker dec opj 24 1 2 100 -1 0 3 1 .cache/camera/2k/100/enc-opj24 .cache/camera/2k/100/dec-opj24 6
+2,100,kdu24,-1,enc,0,6,45.87857,144736188,129752435,130780026,kdu,,.cache/worker enc kdu 24 1 2 100 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/100/enc-kdu24 6
+2,100,kdu24,-1,dec,0,6,101.30435,61433300,59227466,55369374,kdu,,.cache/worker dec kdu 24 1 2 100 -1 0 3 1 .cache/camera/2k/100/enc-opj24 .cache/camera/2k/100/dec-kdu24 6
+2,100,cpu24,-1,enc,0,6,13.09706,474676875,453128950,458118135,CPU (24 threads),,.cache/worker enc cpu 24 1 2 100 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/100/enc-cpu24 6
+2,100,cpu24,-1,dec,0,6,72.27738,83013525,81850193,85017567,CPU (24 threads),,.cache/worker dec cpu 24 1 2 100 -1 0 3 1 .cache/camera/2k/100/enc-opj24 .cache/camera/2k/100/dec-cpu24 6
+2,100,cuda3,-1,enc,0,24,81.24727,302130283,295394530,287872869,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker enc cuda 1 3 2 100 -1 0 3 4 .cache/camera/2k/ref .cache/camera/2k/100/enc-cuda3 6
+2,100,cuda3,-1,dec,0,24,162.22884,154203411,146096043,147939173,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker dec cuda 1 3 2 100 -1 0 3 4 .cache/camera/2k/100/enc-opj24 .cache/camera/2k/100/dec-cuda3 6
+2,100,vk3,-1,enc,0,24,70.03429,341554724,342689286,350424841,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker enc vulkan 1 3 2 100 -1 0 3 4 .cache/camera/2k/ref .cache/camera/2k/100/enc-vk3 6
+2,100,vk3,-1,dec,0,24,51.79285,493263758,463384461,442182331,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker dec vulkan 1 3 2 100 -1 0 3 4 .cache/camera/2k/100/enc-opj24 .cache/camera/2k/100/dec-vk3 6
+2,150,opj24,-1,enc,0,6,10.95426,580140854,547732192,544057061,opj,,.cache/worker enc opj 24 1 2 150 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-opj24 6
+2,150,opj24,-1,dec,0,6,22.808,247978864,263065567,280702350,opj,,.cache/worker dec opj 24 1 2 150 -1 0 3 1 .cache/camera/2k/150/enc-opj24 .cache/camera/2k/150/dec-opj24 6
+2,150,kdu24,-1,enc,0,6,41.75632,157512668,141607944,143690817,kdu,,.cache/worker enc kdu 24 1 2 150 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-kdu24 6
+2,150,kdu24,-1,dec,0,6,98.92966,69211964,60649151,59055294,kdu,,.cache/worker dec kdu 24 1 2 150 -1 0 3 1 .cache/camera/2k/150/enc-opj24 .cache/camera/2k/150/dec-kdu24 6
+2,150,cpu24,-1,enc,0,6,12.28854,515004905,486825748,488259933,CPU (24 threads),,.cache/worker enc cpu 24 1 2 150 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-cpu24 6
+2,150,cpu24,-1,dec,0,6,56.61634,108955268,103178025,105976475,CPU (24 threads),,.cache/worker dec cpu 24 1 2 150 -1 0 3 1 .cache/camera/2k/150/enc-opj24 .cache/camera/2k/150/dec-cpu24 6
+2,150,cuda3,-1,enc,0,24,72.70014,347862012,315655071,330123169,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker enc cuda 1 3 2 150 -1 0 3 4 .cache/camera/2k/ref .cache/camera/2k/150/enc-cuda3 6
+2,150,cuda3,-1,dec,0,24,136.79559,175444253,164729656,176354273,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker dec cuda 1 3 2 150 -1 0 3 4 .cache/camera/2k/150/enc-opj24 .cache/camera/2k/150/dec-cuda3 6
+2,150,vk3,-1,enc,0,24,70.9759,333407725,338142926,351445592,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker enc vulkan 1 3 2 150 -1 0 3 4 .cache/camera/2k/ref .cache/camera/2k/150/enc-vk3 6
+2,150,vk3,-1,dec,0,24,39.42807,572496191,660235458,608703336,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker dec vulkan 1 3 2 150 -1 0 3 4 .cache/camera/2k/150/enc-opj24 .cache/camera/2k/150/dec-vk3 6
+2,200,opj24,-1,enc,0,6,10.69055,582369239,561243349,546800392,opj,,.cache/worker enc opj 24 1 2 200 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/200/enc-opj24 6
+2,200,opj24,-1,dec,0,6,23.48534,262568403,253894318,255478536,opj,,.cache/worker dec opj 24 1 2 200 -1 0 3 1 .cache/camera/2k/200/enc-opj24 .cache/camera/2k/200/dec-opj24 6
+2,200,kdu24,-1,enc,0,6,35.92342,177557886,167021941,163956787,kdu,,.cache/worker enc kdu 24 1 2 200 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/200/enc-kdu24 6
+2,200,kdu24,-1,dec,0,6,81.93808,77128971,68474447,73226028,kdu,,.cache/worker dec kdu 24 1 2 200 -1 0 3 1 .cache/camera/2k/200/enc-opj24 .cache/camera/2k/200/dec-kdu24 6
+2,200,cpu24,-1,enc,0,6,12.25655,505589082,488013521,489534057,CPU (24 threads),,.cache/worker enc cpu 24 1 2 200 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/200/enc-cpu24 6
+2,200,cpu24,-1,dec,0,6,50.66042,136201795,118435651,117384020,CPU (24 threads),,.cache/worker dec cpu 24 1 2 200 -1 0 3 1 .cache/camera/2k/200/enc-opj24 .cache/camera/2k/200/dec-cpu24 6
+2,200,cuda3,-1,enc,0,24,68.97783,347937903,325511798,357114024,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker enc cuda 1 3 2 200 -1 0 3 4 .cache/camera/2k/ref .cache/camera/2k/200/enc-cuda3 6
+2,200,cuda3,-1,dec,0,24,120.77768,198712206,199080901,181180735,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker dec cuda 1 3 2 200 -1 0 3 4 .cache/camera/2k/200/enc-opj24 .cache/camera/2k/200/dec-cuda3 6
+2,200,vk3,-1,enc,0,24,66.55787,372608222,345641068,360588481,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker enc vulkan 1 3 2 200 -1 0 3 4 .cache/camera/2k/ref .cache/camera/2k/200/enc-vk3 6
+2,200,vk3,-1,dec,0,24,33.39921,646065883,718579834,725930975,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker dec vulkan 1 3 2 200 -1 0 3 4 .cache/camera/2k/200/enc-opj24 .cache/camera/2k/200/dec-vk3 6
+2,230,opj24,-1,enc,0,6,10.49309,617607223,556503537,571805104,opj,,.cache/worker enc opj 24 1 2 230 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/230/enc-opj24 6
+2,230,opj24,-1,dec,0,6,22.78953,263376442,263278781,255661567,opj,,.cache/worker dec opj 24 1 2 230 -1 0 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-opj24 6
+2,230,kdu24,-1,enc,0,6,34.2115,179287455,170560699,175379642,kdu,,.cache/worker enc kdu 24 1 2 230 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/230/enc-kdu24 6
+2,230,kdu24,-1,dec,0,6,80.51942,85362281,74516182,73909326,kdu,,.cache/worker dec kdu 24 1 2 230 -1 0 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-kdu24 6
+2,230,cpu24,-1,enc,0,6,11.85107,524369007,502190235,506283440,CPU (24 threads),,.cache/worker enc cpu 24 1 2 230 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/230/enc-cpu24 6
+2,230,cpu24,-1,dec,0,6,45.80875,141485552,124317485,130979338,CPU (24 threads),,.cache/worker dec cpu 24 1 2 230 -1 0 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-cpu24 6
+2,230,cuda3,-1,enc,0,24,69.81198,355592267,343780558,308711786,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker enc cuda 1 3 2 230 -1 0 3 4 .cache/camera/2k/ref .cache/camera/2k/230/enc-cuda3 6
+2,230,cuda3,-1,dec,0,24,124.54245,207845635,175319731,192705381,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker dec cuda 1 3 2 230 -1 0 3 4 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-cuda3 6
+2,230,vk3,-1,enc,0,24,62.45249,384292119,372018126,385497082,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker enc vulkan 1 3 2 230 -1 0 3 4 .cache/camera/2k/ref .cache/camera/2k/230/enc-vk3 6
+2,230,vk3,-1,dec,0,24,30.88313,767534658,786311832,777123323,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker dec vulkan 1 3 2 230 -1 0 3 4 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-vk3 6
+2,230,cuda1,-1,enc,0,24,36.08015,664166681,665185672,677708658,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker enc cuda 1 1 2 230 -1 0 3 4 .cache/camera/2k/ref .cache/camera/2k/230/enc-cuda1 6
+2,230,cuda1,-1,dec,0,24,76.98469,309343783,311750289,312068563,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker dec cuda 1 1 2 230 -1 0 3 4 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-cuda1 6
+2,230,vk1,-1,enc,0,24,33.35332,719568525,726228038,717472842,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker enc vulkan 1 1 2 230 -1 0 3 4 .cache/camera/2k/ref .cache/camera/2k/230/enc-vk1 6
+2,230,vk1,-1,dec,0,24,41.73634,554895959,575038489,581553180,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker dec vulkan 1 1 2 230 -1 0 3 4 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-vk1 6
+2,230,opj1,-1,enc,0,6,1.41033,4300530786,4254312212,4207710584,opj,,.cache/worker enc opj 1 1 2 230 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/230/enc-opj1 6
+2,230,opj1,-1,dec,0,6,4.65652,1367377938,1288515028,1277033352,opj,,.cache/worker dec opj 1 1 2 230 -1 0 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-opj1 6
+2,230,kdu1,-1,enc,0,6,3.06941,1882339102,1954773722,1956472190,kdu,,.cache/worker enc kdu 1 1 2 230 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/230/enc-kdu1 6
+2,230,kdu1,-1,dec,0,6,6.39457,936246508,938296780,952829718,kdu,,.cache/worker dec kdu 1 1 2 230 -1 0 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-kdu1 6
+2,230,cpu1,-1,enc,0,6,0.88206,6845777824,6802281871,6724997538,CPU (1 threads),,.cache/worker enc cpu 1 1 2 230 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/230/enc-cpu1 6
+2,230,cpu1,-1,dec,0,6,4.16452,1440740547,1431088313,1468258087,CPU (1 threads),,.cache/worker dec cpu 1 1 2 230 -1 0 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-cpu1 6
+2,230,opj12,-1,enc,0,6,8.23384,755924172,728700184,727307240,opj,,.cache/worker enc opj 12 1 2 230 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/230/enc-opj12 6
+2,230,opj12,-1,dec,0,6,20.58683,319224181,291448468,288578257,opj,,.cache/worker dec opj 12 1 2 230 -1 0 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-opj12 6
+2,230,kdu12,-1,enc,0,6,26.27874,237314477,227803364,228321419,kdu,,.cache/worker enc kdu 12 1 2 230 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/230/enc-kdu12 6
+2,230,kdu12,-1,dec,0,6,56.60031,109292981,106006495,104348267,kdu,,.cache/worker dec kdu 12 1 2 230 -1 0 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-kdu12 6
+2,230,cpu12,-1,enc,0,6,7.47509,825276427,802665980,785429233,CPU (12 threads),,.cache/worker enc cpu 12 1 2 230 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/230/enc-cpu12 6
+2,230,cpu12,-1,dec,0,6,32.8257,182783592,178579777,182860774,CPU (12 threads),,.cache/worker dec cpu 12 1 2 230 -1 0 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-cpu12 6
+2,230,cpu24x2,-1,enc,0,6,11.37209,568609830,527607322,515746643,CPU (24 threads),,.cache/worker enc cpu 24 2 2 230 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/230/enc-cpu24x2 6
+2,230,cpu24x2,-1,dec,0,6,47.99515,128882075,124989683,125012643,CPU (24 threads),,.cache/worker dec cpu 24 2 2 230 -1 0 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-cpu24x2 6
+2,230,cuda6,-1,enc,0,24,101.18188,250016766,237196626,223606378,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker enc cuda 1 6 2 230 -1 0 3 4 .cache/camera/2k/ref .cache/camera/2k/230/enc-cuda6 6
+2,230,cuda6,-1,dec,0,24,148.01882,183880974,162141547,152035828,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker dec cuda 1 6 2 230 -1 0 3 4 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-cuda6 6
+2,230,vk6,-1,enc,0,24,89.57704,258922892,267925801,296975048,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker enc vulkan 1 6 2 230 -1 0 3 4 .cache/camera/2k/ref .cache/camera/2k/230/enc-vk6 6
+2,230,vk6,-1,dec,0,24,27.8267,888231904,847929044,862481152,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker dec vulkan 1 6 2 230 -1 0 3 4 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-vk6 6
+2,250,opj24,-1,enc,0,6,10.39546,577174863,561503412,577264174,opj,,.cache/worker enc opj 24 1 2 250 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/250/enc-opj24 6
+2,250,opj24,-1,dec,0,6,22.84253,273760604,261553701,262667893,opj,,.cache/worker dec opj 24 1 2 250 -1 0 3 1 .cache/camera/2k/250/enc-opj24 .cache/camera/2k/250/dec-opj24 6
+2,250,kdu24,-1,enc,0,6,32.1573,194703203,186582824,175656685,kdu,,.cache/worker enc kdu 24 1 2 250 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/250/enc-kdu24 6
+2,250,kdu24,-1,dec,0,6,75.11382,88649817,79878780,78660197,kdu,,.cache/worker dec kdu 24 1 2 250 -1 0 3 1 .cache/camera/2k/250/enc-opj24 .cache/camera/2k/250/dec-kdu24 6
+2,250,cpu24,-1,enc,0,6,11.20866,535300307,549469460,528843846,CPU (24 threads),,.cache/worker enc cpu 24 1 2 250 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/250/enc-cpu24 6
+2,250,cpu24,-1,dec,0,6,42.67912,147051664,140583972,138553420,CPU (24 threads),,.cache/worker dec cpu 24 1 2 250 -1 0 3 1 .cache/camera/2k/250/enc-opj24 .cache/camera/2k/250/dec-cpu24 6
+2,250,cuda3,-1,enc,0,24,71.37242,342963639,336264356,330393092,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker enc cuda 1 3 2 250 -1 0 3 4 .cache/camera/2k/ref .cache/camera/2k/250/enc-cuda3 6
+2,250,cuda3,-1,dec,0,24,119.87251,196528192,204362578,200212703,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker dec cuda 1 3 2 250 -1 0 3 4 .cache/camera/2k/250/enc-opj24 .cache/camera/2k/250/dec-cuda3 6
+2,250,vk3,-1,enc,0,24,64.72011,370827533,370866793,358837132,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker enc vulkan 1 3 2 250 -1 0 3 4 .cache/camera/2k/ref .cache/camera/2k/250/enc-vk3 6
+2,250,vk3,-1,dec,0,24,30.99303,774367713,818294882,743299203,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker dec vulkan 1 3 2 250 -1 0 3 4 .cache/camera/2k/250/enc-opj24 .cache/camera/2k/250/dec-vk3 6
+2,230,opj24,-1,dec,1,6,67.47383,95960876,86312023,88923371,opj,,.cache/worker dec opj 24 1 2 230 -1 1 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-opj24-r1 6
+2,230,kdu24,-1,dec,1,6,175.06683,38022347,34272626,29166912,kdu,,.cache/worker dec kdu 24 1 2 230 -1 1 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-kdu24-r1 6
+2,230,cpu24,-1,dec,1,6,124.8814,63587600,48045584,45908430,CPU (24 threads),,.cache/worker dec cpu 24 1 2 230 -1 1 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-cpu24-r1 6
+2,230,cuda3,-1,dec,1,24,224.37216,113528274,105258816,106965144,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker dec cuda 1 3 2 230 -1 1 3 4 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-cuda3-r1 6
+2,230,vk3,-1,dec,1,24,58.01145,421861471,407309906,413711445,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker dec vulkan 1 3 2 230 -1 1 3 4 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-vk3-r1 6
+2,230,opj24,-1,dec,2,6,150.45759,41909049,39878347,39376661,opj,,.cache/worker dec opj 24 1 2 230 -1 2 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-opj24-r2 6
+2,230,kdu24,-1,dec,2,6,366.96586,16350295,17219835,15513276,kdu,,.cache/worker dec kdu 24 1 2 230 -1 2 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-kdu24-r2 6
+2,230,cpu24,-1,dec,2,6,286.58682,30168683,20936064,19004883,CPU (24 threads),,.cache/worker dec cpu 24 1 2 230 -1 2 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-cpu24-r2 6
+2,230,cuda3,-1,dec,2,24,279.90001,89160833,84005618,85744907,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker dec cuda 1 3 2 230 -1 2 3 4 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-cuda3-r2 6
+2,230,vk3,-1,dec,2,24,70.82709,301566415,338853414,341981417,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker dec vulkan 1 3 2 230 -1 2 3 4 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-vk3-r2 6
+4,50,opj24,-1,enc,0,6,2.52796,2426580095,2373453646,2355818384,opj,,.cache/worker enc opj 24 1 4 50 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/50/enc-opj24 6
+4,50,opj24,-1,dec,0,6,6.4099,936051905,928894477,942720458,opj,,.cache/worker dec opj 24 1 4 50 -1 0 3 1 .cache/camera/4k/50/enc-opj24 .cache/camera/4k/50/dec-opj24 6
+4,50,kdu24,-1,enc,0,6,15.49242,387286062,396060448,367921401,kdu,,.cache/worker enc kdu 24 1 4 50 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/50/enc-kdu24 6
+4,50,kdu24,-1,dec,0,6,31.11112,197766576,192857072,188913800,kdu,,.cache/worker dec kdu 24 1 4 50 -1 0 3 1 .cache/camera/4k/50/enc-opj24 .cache/camera/4k/50/dec-kdu24 6
+4,50,cpu24,-1,enc,0,6,4.28205,1415290340,1401197596,1400774752,CPU (24 threads),,.cache/worker enc cpu 24 1 4 50 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/50/enc-cpu24 6
+4,50,cpu24,-1,dec,0,6,22.68402,265934730,256224983,264503344,CPU (24 threads),,.cache/worker dec cpu 24 1 4 50 -1 0 3 1 .cache/camera/4k/50/enc-opj24 .cache/camera/4k/50/dec-cpu24 6
+4,50,cuda3,-1,enc,0,6,28.57558,261608361,191133074,209969459,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker enc cuda 1 3 4 50 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/50/enc-cuda3 6
+4,50,cuda3,-1,dec,0,24,103.8011,232522015,211146152,231211431,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker dec cuda 1 3 4 50 -1 0 3 4 .cache/camera/4k/50/enc-opj24 .cache/camera/4k/50/dec-cuda3 6
+4,50,vk3,-1,enc,0,24,2.51749,9566687608,9477015021,9533321536,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker enc vulkan 1 3 4 50 -1 0 3 4 .cache/camera/4k/ref .cache/camera/4k/50/enc-vk3 6
+4,50,vk3,-1,dec,0,24,54.16835,489165963,424483149,443063150,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker dec vulkan 1 3 4 50 -1 0 3 4 .cache/camera/4k/50/enc-opj24 .cache/camera/4k/50/dec-vk3 6
+4,100,opj24,-1,enc,0,6,2.42814,2581965599,2471032110,2451252634,opj,,.cache/worker enc opj 24 1 4 100 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/100/enc-opj24 6
+4,100,opj24,-1,dec,0,6,6.42268,921324684,939840956,934189664,opj,,.cache/worker dec opj 24 1 4 100 -1 0 3 1 .cache/camera/4k/100/enc-opj24 .cache/camera/4k/100/dec-opj24 6
+4,100,kdu24,-1,enc,0,6,15.45167,394166287,388307633,384690044,kdu,,.cache/worker enc kdu 24 1 4 100 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/100/enc-kdu24 6
+4,100,kdu24,-1,dec,0,6,29.50397,207200269,203362487,196462832,kdu,,.cache/worker dec kdu 24 1 4 100 -1 0 3 1 .cache/camera/4k/100/enc-opj24 .cache/camera/4k/100/dec-kdu24 6
+4,100,cpu24,-1,enc,0,6,4.05773,1528533795,1474026020,1478660971,CPU (24 threads),,.cache/worker enc cpu 24 1 4 100 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/100/enc-cpu24 6
+4,100,cpu24,-1,dec,0,6,22.37988,270266487,268098003,265421013,CPU (24 threads),,.cache/worker dec cpu 24 1 4 100 -1 0 3 1 .cache/camera/4k/100/enc-opj24 .cache/camera/4k/100/dec-cpu24 6
+4,100,cuda3,-1,enc,0,6,26.28428,272006805,219933707,228273339,NVIDIA GeForce RTX 2080 SUPER (CUDA),"libgail: cuda: Tier-1 buffer overflow (flags 1), using CPU fallback for this frame [gail_cuda13]",.cache/worker enc cuda 1 3 4 100 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/100/enc-cuda3 6
+4,100,cuda3,-1,dec,0,24,101.54707,279618548,236343608,225256415,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker dec cuda 1 3 4 100 -1 0 3 4 .cache/camera/4k/100/enc-opj24 .cache/camera/4k/100/dec-cuda3 6
+4,100,vk3,-1,enc,0,24,24.97757,960862235,4977002790,813118245,NVIDIA GeForce RTX 2080 SUPER (Vulkan),"libgail: vulkan: Tier-1 buffer overflow (flags 1), using CPU fallback for this frame",.cache/worker enc vulkan 1 3 4 100 -1 0 3 4 .cache/camera/4k/ref .cache/camera/4k/100/enc-vk3 6
+4,100,vk3,-1,dec,0,24,42.34748,600535077,532967140,566739808,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker dec vulkan 1 3 4 100 -1 0 3 4 .cache/camera/4k/100/enc-opj24 .cache/camera/4k/100/dec-vk3 6
+4,150,opj24,-1,enc,0,6,2.31854,2617245804,2587835694,2560943710,opj,,.cache/worker enc opj 24 1 4 150 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/150/enc-opj24 6
+4,150,opj24,-1,dec,0,6,6.53671,917892388,915562282,931033530,opj,,.cache/worker dec opj 24 1 4 150 -1 0 3 1 .cache/camera/4k/150/enc-opj24 .cache/camera/4k/150/dec-opj24 6
+4,150,kdu24,-1,enc,0,6,14.80629,401699449,405233189,413305156,kdu,,.cache/worker enc kdu 24 1 4 150 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/150/enc-kdu24 6
+4,150,kdu24,-1,dec,0,6,30.359,204553941,197634955,194528081,kdu,,.cache/worker dec kdu 24 1 4 150 -1 0 3 1 .cache/camera/4k/150/enc-opj24 .cache/camera/4k/150/dec-kdu24 6
+4,150,cpu24,-1,enc,0,6,3.78923,1609710109,1553205094,1583433903,CPU (24 threads),,.cache/worker enc cpu 24 1 4 150 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/150/enc-cpu24 6
+4,150,cpu24,-1,dec,0,6,20.80912,288335054,286770097,290710249,CPU (24 threads),,.cache/worker dec cpu 24 1 4 150 -1 0 3 1 .cache/camera/4k/150/enc-opj24 .cache/camera/4k/150/dec-cpu24 6
+4,150,cuda3,-1,enc,0,6,22.34605,273668677,268503812,267711533,NVIDIA GeForce RTX 2080 SUPER (CUDA),"libgail: cuda: Tier-1 buffer overflow (flags 1), using CPU fallback for this frame [gail_cuda13]",.cache/worker enc cuda 1 3 4 150 -1 0 1 1 .cache/camera/4k/ref .cache/camera/4k/150/enc-cuda3 6
+4,150,cuda3,-1,dec,0,24,83.90459,286039189,281839333,290117472,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker dec cuda 1 3 4 150 -1 0 3 4 .cache/camera/4k/150/enc-opj24 .cache/camera/4k/150/dec-cuda3 6
+4,150,vk3,-1,enc,0,24,4.60119,5322414256,5216037757,4754965910,NVIDIA GeForce RTX 2080 SUPER (Vulkan),"libgail: vulkan: Tier-1 buffer overflow (flags 1), using CPU fallback for this frame",.cache/worker enc vulkan 1 3 4 150 -1 0 3 4 .cache/camera/4k/ref .cache/camera/4k/150/enc-vk3 6
+4,150,vk3,-1,dec,0,24,38.87119,617222779,617423811,670441329,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker dec vulkan 1 3 4 150 -1 0 3 4 .cache/camera/4k/150/enc-opj24 .cache/camera/4k/150/dec-vk3 6
+4,200,opj24,-1,enc,0,6,2.28708,2623427871,2612935877,2650134241,opj,,.cache/worker enc opj 24 1 4 200 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/200/enc-opj24 6
+4,200,opj24,-1,dec,0,6,6.5277,919159291,917406012,924753092,opj,,.cache/worker dec opj 24 1 4 200 -1 0 3 1 .cache/camera/4k/200/enc-opj24 .cache/camera/4k/200/dec-opj24 6
+4,200,kdu24,-1,enc,0,6,13.84323,429682515,433424735,436010254,kdu,,.cache/worker enc kdu 24 1 4 200 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/200/enc-kdu24 6
+4,200,kdu24,-1,dec,0,6,29.76631,211230403,201570168,198715766,kdu,,.cache/worker dec kdu 24 1 4 200 -1 0 3 1 .cache/camera/4k/200/enc-opj24 .cache/camera/4k/200/dec-kdu24 6
+4,200,cpu24,-1,enc,0,6,3.79771,1687058943,1579898064,1568756183,CPU (24 threads),,.cache/worker enc cpu 24 1 4 200 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/200/enc-cpu24 6
+4,200,cpu24,-1,dec,0,6,20.17485,297399953,296990668,300064691,CPU (24 threads),,.cache/worker dec cpu 24 1 4 200 -1 0 3 1 .cache/camera/4k/200/enc-opj24 .cache/camera/4k/200/dec-cpu24 6
+4,200,cuda3,-1,enc,0,6,21.45134,272671456,287106441,,NVIDIA GeForce RTX 2080 SUPER (CUDA),"libgail: cuda: Tier-1 buffer overflow (flags 1), using CPU fallback for this frame [gail_cuda13]",.cache/worker enc cuda 1 3 4 200 -1 0 1 1 .cache/camera/4k/ref .cache/camera/4k/200/enc-cuda3 6
+4,200,cuda3,-1,dec,0,24,80.10519,338712603,299606057,275125639,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker dec cuda 1 3 4 200 -1 0 3 4 .cache/camera/4k/200/enc-opj24 .cache/camera/4k/200/dec-cuda3 6
+4,200,vk3,-1,enc,0,24,25.23118,1070071664,845598043,951204203,NVIDIA GeForce RTX 2080 SUPER (Vulkan),"libgail: vulkan: Tier-1 buffer overflow (flags 1), using CPU fallback for this frame",.cache/worker enc vulkan 1 3 4 200 -1 0 3 4 .cache/camera/4k/ref .cache/camera/4k/200/enc-vk3 6
+4,200,vk3,-1,dec,0,24,35.08528,684047606,685885865,658992868,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker dec vulkan 1 3 4 200 -1 0 3 4 .cache/camera/4k/200/enc-opj24 .cache/camera/4k/200/dec-vk3 6
+4,230,opj24,-1,enc,0,6,2.21601,2784119565,2702638934,2707570266,opj,,.cache/worker enc opj 24 1 4 230 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-opj24 6
+4,230,opj24,-1,dec,0,6,6.35905,954254195,930321189,943537261,opj,,.cache/worker dec opj 24 1 4 230 -1 0 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-opj24 6
+4,230,kdu24,-1,enc,0,6,13.70049,470533452,437940524,430994959,kdu,,.cache/worker enc kdu 24 1 4 230 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-kdu24 6
+4,230,kdu24,-1,dec,0,6,29.34475,216054831,204465887,202274183,kdu,,.cache/worker dec kdu 24 1 4 230 -1 0 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-kdu24 6
+4,230,cpu24,-1,enc,0,6,3.72265,1658219823,1611754237,1607791785,CPU (24 threads),,.cache/worker enc cpu 24 1 4 230 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-cpu24 6
+4,230,cpu24,-1,dec,0,6,18.90989,319049103,317294273,308810042,CPU (24 threads),,.cache/worker dec cpu 24 1 4 230 -1 0 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-cpu24 6
+4,230,cuda3,-1,enc,0,6,20.94699,284165409,286437304,295183757,NVIDIA GeForce RTX 2080 SUPER (CUDA),"libgail: cuda: Tier-1 buffer overflow (flags 1), using CPU fallback for this frame [gail_cuda13]",.cache/worker enc cuda 1 3 4 230 -1 0 1 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-cuda3 6
+4,230,cuda3,-1,dec,0,24,79.6695,335731230,300085649,301244522,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker dec cuda 1 3 4 230 -1 0 3 4 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-cuda3 6
+4,230,vk3,-1,enc,0,24,2.49281,1138219422,9627682514,16368238882,NVIDIA GeForce RTX 2080 SUPER (Vulkan),"libgail: vulkan: Tier-1 buffer overflow (flags 1), using CPU fallback for this frame",.cache/worker enc vulkan 1 3 4 230 -1 0 3 4 .cache/camera/4k/ref .cache/camera/4k/230/enc-vk3 6
+4,230,vk3,-1,dec,0,24,33.67343,712728072,735787959,671795374,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker dec vulkan 1 3 4 230 -1 0 3 4 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-vk3 6
+4,230,cuda1,-1,enc,0,0,,,,,cuda,FAILED - no complete batch,.cache/worker enc cuda 1 1 4 230 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-cuda1 6
+4,230,cuda1,-1,dec,0,24,48.68159,494114284,492999522,488192731,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker dec cuda 1 1 4 230 -1 0 3 4 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-cuda1 6
+4,230,vk1,-1,enc,0,24,0.64305,37011993928,37873814955,37322289816,NVIDIA GeForce RTX 2080 SUPER (Vulkan),"libgail: vulkan: Tier-1 buffer overflow (flags 1), using CPU fallback for this frame",.cache/worker enc vulkan 1 1 4 230 -1 0 3 4 .cache/camera/4k/ref .cache/camera/4k/230/enc-vk1 6
+4,230,vk1,-1,dec,0,24,31.5995,733476404,759505762,773932497,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker dec vulkan 1 1 4 230 -1 0 3 4 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-vk1 6
+4,230,opj1,-1,enc,0,6,0.36606,16254144981,16491225416,16390640011,opj,,.cache/worker enc opj 1 1 4 230 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-opj1 6
+4,230,opj1,-1,dec,0,6,3.02926,1998781246,1980681752,1949453439,opj,,.cache/worker dec opj 1 1 4 230 -1 0 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-opj1 6
+4,230,kdu1,-1,enc,0,6,1.83343,3272546269,3262723224,3298870940,kdu,,.cache/worker enc kdu 1 1 4 230 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-kdu1 6
+4,230,kdu1,-1,dec,0,6,5.27968,1157887113,1129742372,1136432363,kdu,,.cache/worker dec kdu 1 1 4 230 -1 0 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-kdu1 6
+4,230,cpu1,-1,enc,0,6,0.29551,20032657031,20304220155,20316721069,CPU (1 threads),,.cache/worker enc cpu 1 1 4 230 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-cpu1 6
+4,230,cpu1,-1,dec,0,6,2.97003,2020184745,2024114047,2011049708,CPU (1 threads),,.cache/worker dec cpu 1 1 4 230 -1 0 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-cpu1 6
+4,230,opj12,-1,enc,0,6,1.80154,3377995716,3330488477,3324388602,opj,,.cache/worker enc opj 12 1 4 230 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-opj12 6
+4,230,opj12,-1,dec,0,6,6.78346,887046027,869652581,884504399,opj,,.cache/worker dec opj 12 1 4 230 -1 0 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-opj12 6
+4,230,kdu12,-1,enc,0,6,12.88787,481748833,465553909,464024333,kdu,,.cache/worker enc kdu 12 1 4 230 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-kdu12 6
+4,230,kdu12,-1,dec,0,6,30.679,204416266,195573531,194115746,kdu,,.cache/worker dec kdu 12 1 4 230 -1 0 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-kdu12 6
+4,230,cpu12,-1,enc,0,6,2.52919,2426286388,2349886101,2372303760,CPU (12 threads),,.cache/worker enc cpu 12 1 4 230 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-cpu12 6
+4,230,cpu12,-1,dec,0,6,15.64655,389114411,383471012,376156762,CPU (12 threads),,.cache/worker dec cpu 12 1 4 230 -1 0 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-cpu12 6
+4,230,cpu24x2,-1,enc,0,6,3.52366,1735646012,1702775441,1698923549,CPU (24 threads),,.cache/worker enc cpu 24 2 4 230 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-cpu24x2 6
+4,230,cpu24x2,-1,dec,0,6,19.88235,301775197,298952558,307755191,CPU (24 threads),,.cache/worker dec cpu 24 2 4 230 -1 0 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-cpu24x2 6
+4,230,cuda6,-1,enc,0,6,27.93323,201983480,214797958,218425226,NVIDIA GeForce RTX 2080 SUPER (CUDA),"libgail: cuda: Tier-1 buffer overflow (flags 1), using CPU fallback for this frame [gail_cuda13]",.cache/worker enc cuda 1 6 4 230 -1 0 1 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-cuda6 6
+4,230,cuda6,-1,dec,0,24,99.35319,297413731,239745934,241562454,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker dec cuda 1 6 4 230 -1 0 3 4 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-cuda6 6
+4,230,vk6,-1,enc,0,24,2.53086,9482936126,9476299986,9748920720,NVIDIA GeForce RTX 2080 SUPER (Vulkan),"libgail: vulkan: Tier-1 buffer overflow (flags 1), using CPU fallback for this frame",.cache/worker enc vulkan 1 6 4 230 -1 0 3 4 .cache/camera/4k/ref .cache/camera/4k/230/enc-vk6 6
+4,230,vk6,-1,dec,0,24,27.84495,863505395,853861822,861915628,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker dec vulkan 1 6 4 230 -1 0 3 4 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-vk6 6
+4,250,opj24,-1,enc,0,6,2.18617,2775275840,2671374349,2744524602,opj,,.cache/worker enc opj 24 1 4 250 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/250/enc-opj24 6
+4,250,opj24,-1,dec,0,6,6.47129,924412716,927172486,934788737,opj,,.cache/worker dec opj 24 1 4 250 -1 0 3 1 .cache/camera/4k/250/enc-opj24 .cache/camera/4k/250/dec-opj24 6
+4,250,kdu24,-1,enc,0,6,14.44884,432098721,414929888,415258211,kdu,,.cache/worker enc kdu 24 1 4 250 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/250/enc-kdu24 6
+4,250,kdu24,-1,dec,0,6,29.04937,212516103,206544939,196762795,kdu,,.cache/worker dec kdu 24 1 4 250 -1 0 3 1 .cache/camera/4k/250/enc-opj24 .cache/camera/4k/250/dec-kdu24 6
+4,250,cpu24,-1,enc,0,6,3.71019,1709139588,1617166495,1594747995,CPU (24 threads),,.cache/worker enc cpu 24 1 4 250 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/250/enc-cpu24 6
+4,250,cpu24,-1,dec,0,6,19.26606,312733355,308542540,311428560,CPU (24 threads),,.cache/worker dec cpu 24 1 4 250 -1 0 3 1 .cache/camera/4k/250/enc-opj24 .cache/camera/4k/250/dec-cpu24 6
+4,250,cuda3,-1,enc,0,6,21.27595,280766493,291988303,282008496,NVIDIA GeForce RTX 2080 SUPER (CUDA),"libgail: cuda: Tier-1 buffer overflow (flags 1), using CPU fallback for this frame [gail_cuda13]",.cache/worker enc cuda 1 3 4 250 -1 0 1 1 .cache/camera/4k/ref .cache/camera/4k/250/enc-cuda3 6
+4,250,cuda3,-1,dec,0,24,72.83495,331395985,283899166,329512154,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker dec cuda 1 3 4 250 -1 0 3 4 .cache/camera/4k/250/enc-opj24 .cache/camera/4k/250/dec-cuda3 6
+4,250,vk3,-1,enc,0,24,5.01437,9623716362,4786247667,893726078,NVIDIA GeForce RTX 2080 SUPER (Vulkan),"libgail: vulkan: Tier-1 buffer overflow (flags 1), using CPU fallback for this frame",.cache/worker enc vulkan 1 3 4 250 -1 0 3 4 .cache/camera/4k/ref .cache/camera/4k/250/enc-vk3 6
+4,250,vk3,-1,dec,0,24,34.00526,705773258,676533685,756718783,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker dec vulkan 1 3 4 250 -1 0 3 4 .cache/camera/4k/250/enc-opj24 .cache/camera/4k/250/dec-vk3 6
+4,230,opj24,-1,dec,1,6,22.16866,270652394,273261822,263573679,opj,,.cache/worker dec opj 24 1 4 230 -1 1 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-opj24-r1 6
+4,230,kdu24,-1,dec,1,6,93.23907,81299260,64350708,62633960,kdu,,.cache/worker dec kdu 24 1 4 230 -1 1 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-kdu24-r1 6
+4,230,cpu24,-1,dec,1,6,58.36708,109623502,102797679,100744308,CPU (24 threads),,.cache/worker dec cpu 24 1 4 230 -1 1 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-cpu24-r1 6
+4,230,cuda3,-1,dec,1,24,125.34562,211140028,191470598,191023372,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker dec cuda 1 3 4 230 -1 1 3 4 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-cuda3-r1 6
+4,230,vk3,-1,dec,1,24,41.25395,658224010,581762422,470050576,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker dec vulkan 1 3 4 230 -1 1 3 4 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-vk3-r1 6
+4,230,opj24,-1,dec,2,6,54.36529,110866816,104828231,110364540,opj,,.cache/worker dec opj 24 1 4 230 -1 2 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-opj24-r2 6
+4,230,kdu24,-1,dec,2,6,202.75396,36220897,29592517,27528224,kdu,,.cache/worker dec kdu 24 1 4 230 -1 2 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-kdu24-r2 6
+4,230,cpu24,-1,dec,2,6,139.32434,52446361,43064980,40989669,CPU (24 threads),,.cache/worker dec cpu 24 1 4 230 -1 2 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-cpu24-r2 6
+4,230,cuda3,-1,dec,2,24,218.16657,114752947,109534041,110007687,NVIDIA GeForce RTX 2080 SUPER (CUDA),,.cache/worker dec cuda 1 3 4 230 -1 2 3 4 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-cuda3-r2 6
+4,230,vk3,-1,dec,2,24,60.56206,416471034,396287697,379592880,NVIDIA GeForce RTX 2080 SUPER (Vulkan),,.cache/worker dec vulkan 1 3 4 230 -1 2 3 4 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-vk3-r2 6
+2,150,opj24,0,enc,0,1,12.24226,86100061,81684273,80142817,opj,,.cache/worker enc opj 24 1 2 150 0 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style0 1
+2,150,opj24,0,dec,0,1,24.27994,51210318,41186260,33985744,opj,,.cache/worker dec opj 24 1 2 150 0 0 3 1 .cache/camera/2k/150/enc-style0 .cache/camera/2k/150/dec-style0 1
+2,150,opj24,1,enc,0,1,14.87868,72695257,67210249,57836859,opj,,.cache/worker enc opj 24 1 2 150 1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style1 1
+2,150,opj24,1,dec,0,1,28.39611,45788210,35216087,33839282,opj,,.cache/worker dec opj 24 1 2 150 1 0 3 1 .cache/camera/2k/150/enc-style1 .cache/camera/2k/150/dec-style1 1
+2,150,opj24,2,enc,0,1,13.293,85061479,75227564,69712556,opj,,.cache/worker enc opj 24 1 2 150 2 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style2 1
+2,150,opj24,2,dec,0,1,21.12085,50204147,47346586,36360880,opj,,.cache/worker dec opj 24 1 2 150 2 0 3 1 .cache/camera/2k/150/enc-style2 .cache/camera/2k/150/dec-style2 1
+2,150,opj24,3,enc,0,1,14.13221,76418877,70760346,67307799,opj,,.cache/worker enc opj 24 1 2 150 3 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style3 1
+2,150,opj24,3,dec,0,1,19.94073,50383569,50148626,35837634,opj,,.cache/worker dec opj 24 1 2 150 3 0 3 1 .cache/camera/2k/150/enc-style3 .cache/camera/2k/150/dec-style3 1
+2,150,opj24,4,enc,0,1,11.55915,91499928,84964729,86511575,opj,,.cache/worker enc opj 24 1 2 150 4 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style4 1
+2,150,opj24,4,dec,0,1,27.3454,50111696,36569221,35089526,opj,,.cache/worker dec opj 24 1 2 150 4 0 3 1 .cache/camera/2k/150/enc-style4 .cache/camera/2k/150/dec-style4 1
+2,150,opj24,5,enc,0,1,12.52027,84823597,79870454,66778094,opj,,.cache/worker enc opj 24 1 2 150 5 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style5 1
+2,150,opj24,5,dec,0,1,25.90543,48290066,38601942,32975882,opj,,.cache/worker dec opj 24 1 2 150 5 0 3 1 .cache/camera/2k/150/enc-style5 .cache/camera/2k/150/dec-style5 1
+2,150,opj24,6,enc,0,1,11.93566,97162639,81018757,83782516,opj,,.cache/worker enc opj 24 1 2 150 6 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style6 1
+2,150,opj24,6,dec,0,1,23.73448,47395718,42132790,33914622,opj,,.cache/worker dec opj 24 1 2 150 6 0 3 1 .cache/camera/2k/150/enc-style6 .cache/camera/2k/150/dec-style6 1
+2,150,opj24,7,enc,0,1,15.61539,73462946,64039395,62282176,opj,,.cache/worker enc opj 24 1 2 150 7 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style7 1
+2,150,opj24,7,dec,0,1,27.89913,52189398,35843413,34050145,opj,,.cache/worker dec opj 24 1 2 150 7 0 3 1 .cache/camera/2k/150/enc-style7 .cache/camera/2k/150/dec-style7 1
+2,150,opj24,8,enc,0,1,12.84046,81231979,77878824,74063672,opj,,.cache/worker enc opj 24 1 2 150 8 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style8 1
+2,150,opj24,8,dec,0,1,18.9644,52730384,54989568,49288858,opj,,.cache/worker dec opj 24 1 2 150 8 0 3 1 .cache/camera/2k/150/enc-style8 .cache/camera/2k/150/dec-style8 1
+2,150,opj24,9,enc,0,1,15.2586,80649603,57486025,65536791,opj,,.cache/worker enc opj 24 1 2 150 9 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style9 1
+2,150,opj24,9,dec,0,1,29.77027,46367706,33590560,32680999,opj,,.cache/worker dec opj 24 1 2 150 9 0 3 1 .cache/camera/2k/150/enc-style9 .cache/camera/2k/150/dec-style9 1
+2,150,opj24,10,enc,0,1,11.25538,89562757,88846420,71553775,opj,,.cache/worker enc opj 24 1 2 150 10 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style10 1
+2,150,opj24,10,dec,0,1,20.82465,55767296,48020013,35923685,opj,,.cache/worker dec opj 24 1 2 150 10 0 3 1 .cache/camera/2k/150/enc-style10 .cache/camera/2k/150/dec-style10 1
+2,150,opj24,11,enc,0,1,14.42748,77157816,64459300,69312181,opj,,.cache/worker enc opj 24 1 2 150 11 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style11 1
+2,150,opj24,11,dec,0,1,29.5666,50109956,33821952,31909451,opj,,.cache/worker dec opj 24 1 2 150 11 0 3 1 .cache/camera/2k/150/enc-style11 .cache/camera/2k/150/dec-style11 1
+2,150,opj24,12,enc,0,1,13.12154,86463325,72958271,76210565,opj,,.cache/worker enc opj 24 1 2 150 12 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style12 1
+2,150,opj24,12,dec,0,1,25.13162,50894435,35669922,39790505,opj,,.cache/worker dec opj 24 1 2 150 12 0 3 1 .cache/camera/2k/150/enc-style12 .cache/camera/2k/150/dec-style12 1
+2,150,opj24,13,enc,0,1,14.86993,76855932,67249829,66341580,opj,,.cache/worker enc opj 24 1 2 150 13 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style13 1
+2,150,opj24,13,dec,0,1,29.00411,58814849,34477869,33731411,opj,,.cache/worker dec opj 24 1 2 150 13 0 3 1 .cache/camera/2k/150/enc-style13 .cache/camera/2k/150/dec-style13 1
+2,150,opj24,14,enc,0,1,12.5989,83068229,75764490,79372028,opj,,.cache/worker enc opj 24 1 2 150 14 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style14 1
+2,150,opj24,14,dec,0,1,29.16037,48697461,34293116,34281616,opj,,.cache/worker dec opj 24 1 2 150 14 0 3 1 .cache/camera/2k/150/enc-style14 .cache/camera/2k/150/dec-style14 1
+2,150,opj24,15,enc,0,1,15.30061,73939390,65356869,61697160,opj,,.cache/worker enc opj 24 1 2 150 15 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style15 1
+2,150,opj24,15,dec,0,1,29.84248,49139645,33071864,33509279,opj,,.cache/worker dec opj 24 1 2 150 15 0 3 1 .cache/camera/2k/150/enc-style15 .cache/camera/2k/150/dec-style15 1
+2,150,opj24,16,enc,0,1,12.8438,83355072,77858593,76968073,opj,,.cache/worker enc opj 24 1 2 150 16 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style16 1
+2,150,opj24,16,dec,0,1,27.40535,49447969,36489230,34933483,opj,,.cache/worker dec opj 24 1 2 150 16 0 3 1 .cache/camera/2k/150/enc-style16 .cache/camera/2k/150/dec-style16 1
+2,150,opj24,17,enc,0,1,14.5108,79505690,68914177,65445890,opj,,.cache/worker enc opj 24 1 2 150 17 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style17 1
+2,150,opj24,17,dec,0,1,26.52573,52093477,32799141,37699243,opj,,.cache/worker dec opj 24 1 2 150 17 0 3 1 .cache/camera/2k/150/enc-style17 .cache/camera/2k/150/dec-style17 1
+2,150,opj24,18,enc,0,1,13.35982,86842479,71493285,74851330,opj,,.cache/worker enc opj 24 1 2 150 18 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style18 1
+2,150,opj24,18,dec,0,1,19.36915,54005948,51628482,36401739,opj,PTERM check failure: 3 synthesized 0xFF markers read,.cache/worker dec opj 24 1 2 150 18 0 3 1 .cache/camera/2k/150/enc-style18 .cache/camera/2k/150/dec-style18 1
+2,150,opj24,19,enc,0,1,14.93112,70757816,62571759,66974206,opj,,.cache/worker enc opj 24 1 2 150 19 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style19 1
+2,150,opj24,19,dec,0,1,29.33486,47863821,33344686,34089134,opj,,.cache/worker dec opj 24 1 2 150 19 0 3 1 .cache/camera/2k/150/enc-style19 .cache/camera/2k/150/dec-style19 1
+2,150,opj24,20,enc,0,1,12.95861,83960338,71161921,77168745,opj,,.cache/worker enc opj 24 1 2 150 20 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style20 1
+2,150,opj24,20,dec,0,1,28.03891,53218049,35664721,34208716,opj,,.cache/worker dec opj 24 1 2 150 20 0 3 1 .cache/camera/2k/150/enc-style20 .cache/camera/2k/150/dec-style20 1
+2,150,opj24,21,enc,0,1,15.79229,75262824,63322047,59838720,opj,,.cache/worker enc opj 24 1 2 150 21 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style21 1
+2,150,opj24,21,dec,0,1,30.4806,47770541,32807751,32491778,opj,,.cache/worker dec opj 24 1 2 150 21 0 3 1 .cache/camera/2k/150/enc-style21 .cache/camera/2k/150/dec-style21 1
+2,150,opj24,22,enc,0,1,12.45156,88763230,80311209,78274877,opj,,.cache/worker enc opj 24 1 2 150 22 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style22 1
+2,150,opj24,22,dec,0,1,28.64213,51201237,33781041,34913604,opj,,.cache/worker dec opj 24 1 2 150 22 0 3 1 .cache/camera/2k/150/enc-style22 .cache/camera/2k/150/dec-style22 1
+2,150,opj24,23,enc,0,1,14.78392,72094111,67641064,66890405,opj,,.cache/worker enc opj 24 1 2 150 23 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style23 1
+2,150,opj24,23,dec,0,1,30.0587,54016098,32526288,33268236,opj,,.cache/worker dec opj 24 1 2 150 23 0 3 1 .cache/camera/2k/150/enc-style23 .cache/camera/2k/150/dec-style23 1
+2,150,opj24,24,enc,0,1,14.40516,91340947,69419553,68393021,opj,,.cache/worker enc opj 24 1 2 150 24 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style24 1
+2,150,opj24,24,dec,0,1,19.07032,52437501,52786345,33417938,opj,,.cache/worker dec opj 24 1 2 150 24 0 3 1 .cache/camera/2k/150/enc-style24 .cache/camera/2k/150/dec-style24 1
+2,150,opj24,25,enc,0,1,14.77802,76113064,62528039,67668074,opj,,.cache/worker enc opj 24 1 2 150 25 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style25 1
+2,150,opj24,25,dec,0,1,28.38834,47452318,35225727,33033703,opj,,.cache/worker dec opj 24 1 2 150 25 0 3 1 .cache/camera/2k/150/enc-style25 .cache/camera/2k/150/dec-style25 1
+2,150,opj24,26,enc,0,1,13.92781,82258640,71059580,71798798,opj,,.cache/worker enc opj 24 1 2 150 26 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style26 1
+2,150,opj24,26,dec,0,1,26.24289,48623260,37485421,38105558,opj,,.cache/worker dec opj 24 1 2 150 26 0 3 1 .cache/camera/2k/150/enc-style26 .cache/camera/2k/150/dec-style26 1
+2,150,opj24,27,enc,0,1,14.0347,72354153,71251962,58689188,opj,,.cache/worker enc opj 24 1 2 150 27 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style27 1
+2,150,opj24,27,dec,0,1,28.20857,49412098,34441389,35450219,opj,,.cache/worker dec opj 24 1 2 150 27 0 3 1 .cache/camera/2k/150/enc-style27 .cache/camera/2k/150/dec-style27 1
+2,150,opj24,28,enc,0,1,13.61936,99633886,73424875,72704408,opj,,.cache/worker enc opj 24 1 2 150 28 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style28 1
+2,150,opj24,28,dec,0,1,27.80505,50513100,35535280,35964695,opj,,.cache/worker dec opj 24 1 2 150 28 0 3 1 .cache/camera/2k/150/enc-style28 .cache/camera/2k/150/dec-style28 1
+2,150,opj24,29,enc,0,1,14.73735,80772574,67854785,66782825,opj,,.cache/worker enc opj 24 1 2 150 29 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style29 1
+2,150,opj24,29,dec,0,1,27.83319,52348210,35928335,32566948,opj,,.cache/worker dec opj 24 1 2 150 29 0 3 1 .cache/camera/2k/150/enc-style29 .cache/camera/2k/150/dec-style29 1
+2,150,opj24,30,enc,0,1,13.11246,91397198,76263366,75122784,opj,,.cache/worker enc opj 24 1 2 150 30 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style30 1
+2,150,opj24,30,dec,0,1,19.34405,51994166,51695493,33290666,opj,,.cache/worker dec opj 24 1 2 150 30 0 3 1 .cache/camera/2k/150/enc-style30 .cache/camera/2k/150/dec-style30 1
+2,150,opj24,31,enc,0,1,16.34566,77161555,61178314,60048922,opj,,.cache/worker enc opj 24 1 2 150 31 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style31 1
+2,150,opj24,31,dec,0,1,30.41669,52219128,32755750,32876692,opj,,.cache/worker dec opj 24 1 2 150 31 0 3 1 .cache/camera/2k/150/enc-style31 .cache/camera/2k/150/dec-style31 1
+2,150,opj24,32,enc,0,1,12.60173,83181379,75070363,79354198,opj,,.cache/worker enc opj 24 1 2 150 32 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style32 1
+2,150,opj24,32,dec,0,1,24.96287,48049434,35613751,40059499,opj,,.cache/worker dec opj 24 1 2 150 32 0 3 1 .cache/camera/2k/150/enc-style32 .cache/camera/2k/150/dec-style32 1
+2,150,opj24,33,enc,0,1,14.78293,72708367,67645593,61057843,opj,,.cache/worker enc opj 24 1 2 150 33 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style33 1
+2,150,opj24,33,dec,0,1,29.06195,49544030,32389747,34409258,opj,,.cache/worker dec opj 24 1 2 150 33 0 3 1 .cache/camera/2k/150/enc-style33 .cache/camera/2k/150/dec-style33 1
+2,150,opj24,34,enc,0,1,11.71038,86497596,85394313,70701556,opj,,.cache/worker enc opj 24 1 2 150 34 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style34 1
+2,150,opj24,34,dec,0,1,27.73451,53461042,36056165,34061975,opj,,.cache/worker dec opj 24 1 2 150 34 0 3 1 .cache/camera/2k/150/enc-style34 .cache/camera/2k/150/dec-style34 1
+2,150,opj24,35,enc,0,1,15.14832,81817025,66013906,63006113,opj,,.cache/worker enc opj 24 1 2 150 35 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style35 1
+2,150,opj24,35,dec,0,1,21.03148,55375872,47547779,33926193,opj,,.cache/worker dec opj 24 1 2 150 35 0 3 1 .cache/camera/2k/150/enc-style35 .cache/camera/2k/150/dec-style35 1
+2,150,opj24,36,enc,0,1,12.08138,92311517,78621981,82771976,opj,,.cache/worker enc opj 24 1 2 150 36 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style36 1
+2,150,opj24,36,dec,0,1,25.84377,51349379,38694044,34025944,opj,,.cache/worker dec opj 24 1 2 150 36 0 3 1 .cache/camera/2k/150/enc-style36 .cache/camera/2k/150/dec-style36 1
+2,150,opj24,37,enc,0,1,15.91884,70111219,61688950,62818652,opj,,.cache/worker enc opj 24 1 2 150 37 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style37 1
+2,150,opj24,37,dec,0,1,21.08999,50451880,47415867,34513619,opj,,.cache/worker dec opj 24 1 2 150 37 0 3 1 .cache/camera/2k/150/enc-style37 .cache/camera/2k/150/dec-style37 1
+2,150,opj24,38,enc,0,1,13.10476,95738364,75985382,76308136,opj,,.cache/worker enc opj 24 1 2 150 38 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style38 1
+2,150,opj24,38,dec,0,1,29.18654,49175276,33350797,34262367,opj,,.cache/worker dec opj 24 1 2 150 38 0 3 1 .cache/camera/2k/150/enc-style38 .cache/camera/2k/150/dec-style38 1
+2,150,opj24,39,enc,0,1,14.12091,76581468,65419670,70816987,opj,,.cache/worker enc opj 24 1 2 150 39 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style39 1
+2,150,opj24,39,dec,0,1,25.46242,43567276,35623161,39273561,opj,,.cache/worker dec opj 24 1 2 150 39 0 3 1 .cache/camera/2k/150/enc-style39 .cache/camera/2k/150/dec-style39 1
+2,150,opj24,40,enc,0,1,12.07903,95157348,77615400,82788096,opj,,.cache/worker enc opj 24 1 2 150 40 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style40 1
+2,150,opj24,40,dec,0,1,28.3137,50315948,35318597,33428517,opj,,.cache/worker dec opj 24 1 2 150 40 0 3 1 .cache/camera/2k/150/enc-style40 .cache/camera/2k/150/dec-style40 1
+2,150,opj24,41,enc,0,1,14.46139,77685941,69149649,65283839,opj,,.cache/worker enc opj 24 1 2 150 41 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style41 1
+2,150,opj24,41,dec,0,1,30.20076,49764312,31272515,33111754,opj,,.cache/worker dec opj 24 1 2 150 41 0 3 1 .cache/camera/2k/150/enc-style41 .cache/camera/2k/150/dec-style41 1
+2,150,opj24,42,enc,0,1,12.28638,89887441,72299504,81390940,opj,,.cache/worker enc opj 24 1 2 150 42 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style42 1
+2,150,opj24,42,dec,0,1,28.34018,52746744,35285597,34474519,opj,,.cache/worker dec opj 24 1 2 150 42 0 3 1 .cache/camera/2k/150/enc-style42 .cache/camera/2k/150/dec-style42 1
+2,150,opj24,43,enc,0,1,14.25984,77434928,63369757,70127000,opj,,.cache/worker enc opj 24 1 2 150 43 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style43 1
+2,150,opj24,43,dec,0,1,27.41886,47705830,36471250,35774672,opj,,.cache/worker dec opj 24 1 2 150 43 0 3 1 .cache/camera/2k/150/enc-style43 .cache/camera/2k/150/dec-style43 1
+2,150,opj24,44,enc,0,1,13.30098,83736886,74443527,75182404,opj,,.cache/worker enc opj 24 1 2 150 44 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style44 1
+2,150,opj24,44,dec,0,1,27.38939,54428072,35278447,36510491,opj,,.cache/worker dec opj 24 1 2 150 44 0 3 1 .cache/camera/2k/150/enc-style44 .cache/camera/2k/150/dec-style44 1
+2,150,opj24,45,enc,0,1,13.95503,73024711,71658726,61657510,opj,,.cache/worker enc opj 24 1 2 150 45 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style45 1
+2,150,opj24,45,dec,0,1,28.67054,48959883,33660670,34879003,opj,,.cache/worker dec opj 24 1 2 150 45 0 3 1 .cache/camera/2k/150/enc-style45 .cache/camera/2k/150/dec-style45 1
+2,150,opj24,46,enc,0,1,11.81252,97775506,84655926,81922856,opj,,.cache/worker enc opj 24 1 2 150 46 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style46 1
+2,150,opj24,46,dec,0,1,25.61085,49725602,39045958,36371089,opj,,.cache/worker dec opj 24 1 2 150 46 0 3 1 .cache/camera/2k/150/enc-style46 .cache/camera/2k/150/dec-style46 1
+2,150,opj24,47,enc,0,1,14.80336,77965584,67552222,67528982,opj,,.cache/worker enc opj 24 1 2 150 47 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style47 1
+2,150,opj24,47,dec,0,1,24.55575,48154835,40723655,35692941,opj,,.cache/worker dec opj 24 1 2 150 47 0 3 1 .cache/camera/2k/150/enc-style47 .cache/camera/2k/150/dec-style47 1
+2,150,opj24,48,enc,0,1,12.56991,82079378,79555060,77674720,opj,,.cache/worker enc opj 24 1 2 150 48 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style48 1
+2,150,opj24,48,dec,0,1,19.32778,54557193,50997115,51738994,opj,,.cache/worker dec opj 24 1 2 150 48 0 3 1 .cache/camera/2k/150/enc-style48 .cache/camera/2k/150/dec-style48 1
+2,150,opj24,49,enc,0,1,13.41278,77133535,74555768,62147824,opj,,.cache/worker enc opj 24 1 2 150 49 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style49 1
+2,150,opj24,49,dec,0,1,20.91871,49329557,47804091,33275186,opj,,.cache/worker dec opj 24 1 2 150 49 0 3 1 .cache/camera/2k/150/enc-style49 .cache/camera/2k/150/dec-style49 1
+2,150,opj24,50,enc,0,1,12.79262,78170086,80260689,71291073,opj,,.cache/worker enc opj 24 1 2 150 50 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style50 1
+2,150,opj24,50,dec,0,1,18.96916,52717134,56056870,36861314,opj,,.cache/worker dec opj 24 1 2 150 50 0 3 1 .cache/camera/2k/150/enc-style50 .cache/camera/2k/150/dec-style50 1
+2,150,opj24,51,enc,0,1,15.00809,77278146,63307587,66630722,opj,,.cache/worker enc opj 24 1 2 150 51 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style51 1
+2,150,opj24,51,dec,0,1,21.34882,51590062,46840991,36722033,opj,,.cache/worker dec opj 24 1 2 150 51 0 3 1 .cache/camera/2k/150/enc-style51 .cache/camera/2k/150/dec-style51 1
+2,150,opj24,52,enc,0,1,12.76157,87077791,74659218,78360238,opj,,.cache/worker enc opj 24 1 2 150 52 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style52 1
+2,150,opj24,52,dec,0,1,24.80186,49940994,40319552,37078577,opj,,.cache/worker dec opj 24 1 2 150 52 0 3 1 .cache/camera/2k/150/enc-style52 .cache/camera/2k/150/dec-style52 1
+2,150,opj24,53,enc,0,1,15.41385,72028690,64876734,59489756,opj,,.cache/worker enc opj 24 1 2 150 53 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style53 1
+2,150,opj24,53,dec,0,1,28.59061,46473637,34976515,33510608,opj,,.cache/worker dec opj 24 1 2 150 53 0 3 1 .cache/camera/2k/150/enc-style53 .cache/camera/2k/150/dec-style53 1
+2,150,opj24,54,enc,0,1,12.3162,94894734,81193858,77558729,opj,,.cache/worker enc opj 24 1 2 150 54 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style54 1
+2,150,opj24,54,dec,0,1,21.0963,51814805,34673141,47401677,opj,,.cache/worker dec opj 24 1 2 150 54 0 3 1 .cache/camera/2k/150/enc-style54 .cache/camera/2k/150/dec-style54 1
+2,150,opj24,55,enc,0,1,14.15038,86604006,70669466,66813184,opj,,.cache/worker enc opj 24 1 2 150 55 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style55 1
+2,150,opj24,55,dec,0,1,29.56231,48889343,33826861,32843672,opj,,.cache/worker dec opj 24 1 2 150 55 0 3 1 .cache/camera/2k/150/enc-style55 .cache/camera/2k/150/dec-style55 1
+2,150,opj24,56,enc,0,1,12.50131,91968163,79991586,72749848,opj,,.cache/worker enc opj 24 1 2 150 56 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style56 1
+2,150,opj24,56,dec,0,1,19.48806,51313469,52693614,35203486,opj,,.cache/worker dec opj 24 1 2 150 56 0 3 1 .cache/camera/2k/150/enc-style56 .cache/camera/2k/150/dec-style56 1
+2,150,opj24,57,enc,0,1,16.55908,71982139,58059641,60389826,opj,,.cache/worker enc opj 24 1 2 150 57 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style57 1
+2,150,opj24,57,dec,0,1,29.84473,52825545,33506748,31710429,opj,,.cache/worker dec opj 24 1 2 150 57 0 3 1 .cache/camera/2k/150/enc-style57 .cache/camera/2k/150/dec-style57 1
+2,150,opj24,58,enc,0,1,12.65654,87369044,76371896,79010505,opj,,.cache/worker enc opj 24 1 2 150 58 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style58 1
+2,150,opj24,58,dec,0,1,25.19629,48432108,35133506,39688375,opj,,.cache/worker dec opj 24 1 2 150 58 0 3 1 .cache/camera/2k/150/enc-style58 .cache/camera/2k/150/dec-style58 1
+2,150,opj24,59,enc,0,1,15.60593,72264343,60615648,64078215,opj,,.cache/worker enc opj 24 1 2 150 59 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style59 1
+2,150,opj24,59,dec,0,1,30.37983,48602740,32744291,32916572,opj,,.cache/worker dec opj 24 1 2 150 59 0 3 1 .cache/camera/2k/150/enc-style59 .cache/camera/2k/150/dec-style59 1
+2,150,opj24,60,enc,0,1,12.64898,93158127,79057765,77673360,opj,,.cache/worker enc opj 24 1 2 150 60 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style60 1
+2,150,opj24,60,dec,0,1,26.08872,53189869,38330739,35904174,opj,,.cache/worker dec opj 24 1 2 150 60 0 3 1 .cache/camera/2k/150/enc-style60 .cache/camera/2k/150/dec-style60 1
+2,150,opj24,61,enc,0,1,14.19203,73341104,70462084,61701640,opj,,.cache/worker enc opj 24 1 2 150 61 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style61 1
+2,150,opj24,61,dec,0,1,27.78468,46023972,35140296,35991055,opj,,.cache/worker dec opj 24 1 2 150 61 0 3 1 .cache/camera/2k/150/enc-style61 .cache/camera/2k/150/dec-style61 1
+2,150,opj24,62,enc,0,1,12.40855,91551879,80589621,77183966,opj,,.cache/worker enc opj 24 1 2 150 62 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style62 1
+2,150,opj24,62,dec,0,1,29.01012,48115024,33768041,34470729,opj,,.cache/worker dec opj 24 1 2 150 62 0 3 1 .cache/camera/2k/150/enc-style62 .cache/camera/2k/150/dec-style62 1
+2,150,opj24,63,enc,0,1,13.49231,77109854,74116303,65336199,opj,,.cache/worker enc opj 24 1 2 150 63 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style63 1
+2,150,opj24,63,dec,0,1,27.9497,50952315,35778563,33340266,opj,,.cache/worker dec opj 24 1 2 150 63 0 3 1 .cache/camera/2k/150/enc-style63 .cache/camera/2k/150/dec-style63 1
+2,0,opj24,64,enc,0,1,13.86783,90771131,68006358,72109351,opj,,.cache/worker enc opj 24 1 2 0 64 0 3 1 .cache/camera/2k/ref .cache/camera/2k/0/enc-style64 1
+2,0,opj24,64,dec,0,1,14.07257,72033191,71060210,65567031,opj,,.cache/worker dec opj 24 1 2 0 64 0 3 1 .cache/camera/2k/0/enc-style64 .cache/camera/2k/0/dec-style64 1

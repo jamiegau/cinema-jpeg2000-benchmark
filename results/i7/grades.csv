@@ -1,0 +1,7 @@
+k,implementation,grade,failed_encoder_jobs,enc_mode,enc_fps,enc_grade,enc_speed_grade,dec_mode,dec_fps,dec_grade,psnr_db,ssim_y,actual_mbps,qc_flags,frame_overs,component_overs
+4,OpenJPEG,D,0,opj12,1.4771,D,D,opj12,5.2462,C,46.4912327,0.9693321,228.9788,0,0,0
+4,Kakadu,C,0,kdu12,8.3315,C,C,kdu12,17.7449,B,46.5512206,0.9699687,230.020016,1,0,0
+4,libgail CPU,D,0,cpu12,1.8767,D,D,cpu24x2,12.4961,B,46.5208783,0.9695463,228.991312,0,0,0
+2,OpenJPEG,C,0,opj12,6.1906,C,C,opj12,16.147,B,55.2200408,0.9962295,229.995632,0,0,0
+2,Kakadu,B,0,kdu12,16.5417,B,B,kdu12,32.6767,A,55.2563398,0.9962478,230.008208,0,0,0
+2,libgail CPU,C,0,cpu24,5.5161,C,C,cpu24,21.2323,B,55.2413588,0.9962441,229.734432,0,0,0

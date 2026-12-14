@@ -1,0 +1,49 @@
+name,index,scene,frame,max_delta,mean_delta
+film-4-250-3-dec,0,Trail,250,1,0.0124913
+film-4-250-3-dec,1,Portrait,790,1,0.0051972
+film-4-250-3-dec,2,Fountains,4250,1,0.0105503
+film-4-250-3-dec,3,Backlight,650,1,0.0119404
+film-4-250-3-dec,4,Stairwell,3750,1,0.0115718
+film-4-250-3-dec,5,Grinding,5000,1,0.0054766
+camera-4-250-3-dec,0,Branches,5415,1,0.0129702
+camera-4-250-3-dec,1,Low light,4354,1,0.0025785
+camera-4-250-3-dec,2,Waterfront,4437,1,0.0026396
+camera-4-250-3-dec,3,Workshop,970,1,0.0083872
+camera-4-250-3-dec,4,Leaves,4145,1,0.005172
+camera-4-250-3-dec,5,Brickwork,7790,1,0.0086242
+film-2-230-3-dec,0,Trail,250,1,0.0124005
+film-2-230-3-dec,1,Portrait,790,1,0.0050194
+film-2-230-3-dec,2,Fountains,4250,1,0.0104106
+film-2-230-3-dec,3,Backlight,650,1,0.0120477
+film-2-230-3-dec,4,Stairwell,3750,1,0.011531
+film-2-230-3-dec,5,Grinding,5000,1,0.0054908
+camera-2-230-3-dec,0,Branches,5415,1,0.0130451
+camera-2-230-3-dec,1,Low light,4354,1,0.0025462
+camera-2-230-3-dec,2,Waterfront,4437,1,0.0026083
+camera-2-230-3-dec,3,Workshop,970,1,0.0075762
+camera-2-230-3-dec,4,Leaves,4145,1,0.0050694
+camera-2-230-3-dec,5,Brickwork,7790,1,0.0085973
+film-4-230-3-dec,0,Trail,250,1,0.0124226
+film-4-230-3-dec,1,Portrait,790,1,0.0051607
+film-4-230-3-dec,2,Fountains,4250,1,0.0105294
+film-4-230-3-dec,3,Backlight,650,1,0.0119635
+film-4-230-3-dec,4,Stairwell,3750,1,0.011548
+film-4-230-3-dec,5,Grinding,5000,1,0.0054908
+camera-4-230-3-dec,0,Branches,5415,1,0.01302
+camera-4-230-3-dec,1,Low light,4354,1,0.0025515
+camera-4-230-3-dec,2,Waterfront,4437,1,0.0026201
+camera-4-230-3-dec,3,Workshop,970,1,0.0082573
+camera-4-230-3-dec,4,Leaves,4145,1,0.0051291
+camera-4-230-3-dec,5,Brickwork,7790,1,0.0086073
+film-2-250-3-dec,0,Trail,250,1,0.0123444
+film-2-250-3-dec,1,Portrait,790,1,0.0050357
+film-2-250-3-dec,2,Fountains,4250,1,0.010578
+film-2-250-3-dec,3,Backlight,650,1,0.0120546
+film-2-250-3-dec,4,Stairwell,3750,1,0.0115549
+film-2-250-3-dec,5,Grinding,5000,1,0.0055352
+camera-2-250-3-dec,0,Branches,5415,1,0.0130053
+camera-2-250-3-dec,1,Low light,4354,1,0.0025254
+camera-2-250-3-dec,2,Waterfront,4437,1,0.0026045
+camera-2-250-3-dec,3,Workshop,970,1,0.0075222
+camera-2-250-3-dec,4,Leaves,4145,1,0.0050081
+camera-2-250-3-dec,5,Brickwork,7790,1,0.0085786

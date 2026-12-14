@@ -1,0 +1,62 @@
+[
+  {
+    "id": 250,
+    "scene": "Trail",
+    "title": "Chimera",
+    "file": "Chimera_DCI4k2398p_HDR_P3PQ_00250.tif",
+    "depth": "16bit",
+    "url": "https://s3.amazonaws.com/download.opencontent.netflix.com/Chimera/tif_DCI4k2398p/Chimera_DCI4k2398p_HDR_P3PQ_00250.tif",
+    "sha256": "c6c13ead400ce44b002daa5571dfe008f31b755d471161bcebb937b797009b8c",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": 790,
+    "scene": "Portrait",
+    "title": "Chimera",
+    "file": "Chimera_DCI4k2398p_HDR_P3PQ_00790.tif",
+    "depth": "16bit",
+    "url": "https://s3.amazonaws.com/download.opencontent.netflix.com/Chimera/tif_DCI4k2398p/Chimera_DCI4k2398p_HDR_P3PQ_00790.tif",
+    "sha256": "5de25150fbceb737d05ed7c7b16d106e385145c779f9e44906d416d0abdba9a9",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": 4250,
+    "scene": "Fountains",
+    "title": "Chimera",
+    "file": "Chimera_DCI4k2398p_HDR_P3PQ_04250.tif",
+    "depth": "16bit",
+    "url": "https://s3.amazonaws.com/download.opencontent.netflix.com/Chimera/tif_DCI4k2398p/Chimera_DCI4k2398p_HDR_P3PQ_04250.tif",
+    "sha256": "fc3769df8dac9a853fc054c26747bd5fd0f5f23a0614ff755c7747fd0e70c768",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": 650,
+    "scene": "Backlight",
+    "title": "Sparks",
+    "file": "SPARKS_HDR10_4K_2020_PQ_1000nits_00650.tif",
+    "depth": "16bit",
+    "url": "https://s3.amazonaws.com/download.opencontent.netflix.com/sparks/HDR10_1000nit_PQ_2020_image_sequence/SPARKS_HDR10_4K_2020_PQ_1000nits_00650.tif",
+    "sha256": "ef2afe6662edac996ccc3196d69b160eac856788207b3670b5543f1e1e3439c0",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": 3750,
+    "scene": "Stairwell",
+    "title": "Sparks",
+    "file": "SPARKS_HDR10_4K_2020_PQ_1000nits_03750.tif",
+    "depth": "16bit",
+    "url": "https://s3.amazonaws.com/download.opencontent.netflix.com/sparks/HDR10_1000nit_PQ_2020_image_sequence/SPARKS_HDR10_4K_2020_PQ_1000nits_03750.tif",
+    "sha256": "2cc70a252383ecb6b8c442342edea5668e4fa5f1d5dc6c7c8ee4506c29438ee3",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": 5000,
+    "scene": "Grinding",
+    "title": "Sparks",
+    "file": "SPARKS_HDR10_4K_2020_PQ_1000nits_05000.tif",
+    "depth": "16bit",
+    "url": "https://s3.amazonaws.com/download.opencontent.netflix.com/sparks/HDR10_1000nit_PQ_2020_image_sequence/SPARKS_HDR10_4K_2020_PQ_1000nits_05000.tif",
+    "sha256": "cd4abf50c4f782a03b120ab4501dd3933122eb71cc4711c213c9c275a55e6779",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+]

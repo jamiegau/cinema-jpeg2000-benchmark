@@ -1,0 +1,20 @@
+#!/bin/bash
+# Resolve the private build only for this invocation. Force the requested GPU.
+set -euo pipefail
+here=$(cd "$(dirname "$0")" && pwd)
+prefix=${GAIL_FIX_PREFIX:-"$here/../.cache/gpu-fix/candidate"}
+if [[ ! -r "$prefix/lib/libgail.so.1" ]]; then
+    echo "Missing patched library under $prefix. See gpu_fix/README.md." >&2
+    exit 1
+fi
+export LD_LIBRARY_PATH="$prefix/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+case ${1:-} in
+    enc|dec) action=$1; shift ;;
+    check) shift; exec "$prefix/bin/gail-check" "$@" ;;
+    *) echo "Usage: $0 enc|dec cuda|vulkan [options]  or  $0 check FILE" >&2; exit 2 ;;
+esac
+case ${1:-} in
+    cuda|vulkan) backend=$1; shift ;;
+    *) echo "Specify cuda or vulkan" >&2; exit 2 ;;
+esac
+exec "$prefix/bin/gail-$action" "$@" --backend "$backend"

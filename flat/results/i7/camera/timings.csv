@@ -1,0 +1,243 @@
+k,mbps,mode,style,operation,reduce,frames,fps,ns_1,ns_2,ns_3,device,warnings,command
+2,50,opj24,-1,enc,0,6,5.0816,1507969860,1180731034,1151952687,opj,,.cache/worker enc opj 24 1 2 50 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/50/enc-opj24 6
+2,50,opj24,-1,dec,0,6,16.6113,365295101,360249397,361199831,opj,,.cache/worker dec opj 24 1 2 50 -1 0 3 1 .cache/camera/2k/50/enc-opj24 .cache/camera/2k/50/dec-opj24 6
+2,50,kdu24,-1,enc,0,6,25.94379,238150115,231269192,231214927,kdu,,.cache/worker enc kdu 24 1 2 50 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/50/enc-kdu24 6
+2,50,kdu24,-1,dec,0,6,57.19407,105945809,104905981,103939204,kdu,,.cache/worker dec kdu 24 1 2 50 -1 0 3 1 .cache/camera/2k/50/enc-opj24 .cache/camera/2k/50/dec-kdu24 6
+2,50,cpu24,-1,enc,0,6,5.13363,1168763272,1170202227,1145557421,CPU (24 threads),,.cache/worker enc cpu 24 1 2 50 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/50/enc-cpu24 6
+2,50,cpu24,-1,dec,0,6,46.59716,128763216,126815835,130034071,CPU (24 threads),,.cache/worker dec cpu 24 1 2 50 -1 0 3 1 .cache/camera/2k/50/enc-opj24 .cache/camera/2k/50/dec-cpu24 6
+2,100,opj24,-1,enc,0,6,4.98385,1376158954,1203889254,1185901679,opj,,.cache/worker enc opj 24 1 2 100 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/100/enc-opj24 6
+2,100,opj24,-1,dec,0,6,15.80979,379511598,373470345,382488052,opj,,.cache/worker dec opj 24 1 2 100 -1 0 3 1 .cache/camera/2k/100/enc-opj24 .cache/camera/2k/100/dec-opj24 6
+2,100,kdu24,-1,enc,0,6,19.74944,308695475,303806140,302115625,kdu,,.cache/worker enc kdu 24 1 2 100 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/100/enc-kdu24 6
+2,100,kdu24,-1,dec,0,6,48.49115,127219014,123733925,121948919,kdu,,.cache/worker dec kdu 24 1 2 100 -1 0 3 1 .cache/camera/2k/100/enc-opj24 .cache/camera/2k/100/dec-kdu24 6
+2,100,cpu24,-1,enc,0,6,4.74298,1311213888,1253896670,1265027346,CPU (24 threads),,.cache/worker enc cpu 24 1 2 100 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/100/enc-cpu24 6
+2,100,cpu24,-1,dec,0,6,34.46871,175210257,174070909,172580901,CPU (24 threads),,.cache/worker dec cpu 24 1 2 100 -1 0 3 1 .cache/camera/2k/100/enc-opj24 .cache/camera/2k/100/dec-cpu24 6
+2,150,opj24,-1,enc,0,6,4.90831,1222417382,1210707673,1248016045,opj,,.cache/worker enc opj 24 1 2 150 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-opj24 6
+2,150,opj24,-1,dec,0,6,15.15957,392972651,395789663,396790312,opj,,.cache/worker dec opj 24 1 2 150 -1 0 3 1 .cache/camera/2k/150/enc-opj24 .cache/camera/2k/150/dec-opj24 6
+2,150,kdu24,-1,enc,0,6,16.66882,384260417,359953420,359472442,kdu,,.cache/worker enc kdu 24 1 2 150 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-kdu24 6
+2,150,kdu24,-1,dec,0,6,37.12171,160621798,168555610,161630478,kdu,,.cache/worker dec kdu 24 1 2 150 -1 0 3 1 .cache/camera/2k/150/enc-opj24 .cache/camera/2k/150/dec-kdu24 6
+2,150,cpu24,-1,enc,0,6,4.46748,1343038388,1324852540,1368460848,CPU (24 threads),,.cache/worker enc cpu 24 1 2 150 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-cpu24 6
+2,150,cpu24,-1,dec,0,6,27.32319,220584435,219363934,219593704,CPU (24 threads),,.cache/worker dec cpu 24 1 2 150 -1 0 3 1 .cache/camera/2k/150/enc-opj24 .cache/camera/2k/150/dec-cpu24 6
+2,200,opj24,-1,enc,0,6,4.8983,1237559172,1224914184,1218267429,opj,,.cache/worker enc opj 24 1 2 200 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/200/enc-opj24 6
+2,200,opj24,-1,dec,0,6,13.78556,403098908,435238100,530800297,opj,,.cache/worker dec opj 24 1 2 200 -1 0 3 1 .cache/camera/2k/200/enc-opj24 .cache/camera/2k/200/dec-opj24 6
+2,200,kdu24,-1,enc,0,6,14.36237,426471184,417758392,408592486,kdu,,.cache/worker enc kdu 24 1 2 200 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/200/enc-kdu24 6
+2,200,kdu24,-1,dec,0,6,32.05401,187184095,215930386,178515092,kdu,,.cache/worker dec kdu 24 1 2 200 -1 0 3 1 .cache/camera/2k/200/enc-opj24 .cache/camera/2k/200/dec-kdu24 6
+2,200,cpu24,-1,enc,0,6,4.25958,1424385972,1398303537,1408590493,CPU (24 threads),,.cache/worker enc cpu 24 1 2 200 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/200/enc-cpu24 6
+2,200,cpu24,-1,dec,0,6,22.46918,265937103,267032383,269019223,CPU (24 threads),,.cache/worker dec cpu 24 1 2 200 -1 0 3 1 .cache/camera/2k/200/enc-opj24 .cache/camera/2k/200/dec-cpu24 6
+2,230,opj24,-1,enc,0,6,4.81334,1396533685,1246535884,1240748704,opj,,.cache/worker enc opj 24 1 2 230 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/230/enc-opj24 6
+2,230,opj24,-1,dec,0,6,14.11324,425545892,420044211,425132586,opj,,.cache/worker dec opj 24 1 2 230 -1 0 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-opj24 6
+2,230,kdu24,-1,enc,0,6,13.86438,457050391,432763647,424528272,kdu,,.cache/worker enc kdu 24 1 2 230 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/230/enc-kdu24 6
+2,230,kdu24,-1,dec,0,6,30.52849,199816931,196500014,196537727,kdu,,.cache/worker dec kdu 24 1 2 230 -1 0 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-kdu24 6
+2,230,cpu24,-1,enc,0,6,4.08313,1547279878,1469459355,1432914391,CPU (24 threads),,.cache/worker enc cpu 24 1 2 230 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/230/enc-cpu24 6
+2,230,cpu24,-1,dec,0,6,20.18324,309802138,295340367,297276294,CPU (24 threads),,.cache/worker dec cpu 24 1 2 230 -1 0 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-cpu24 6
+2,230,opj1,-1,enc,0,6,0.89037,6713748515,6776380806,6738787282,opj,,.cache/worker enc opj 1 1 2 230 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/230/enc-opj1 6
+2,230,opj1,-1,dec,0,6,3.43938,1765317926,1744498252,1710963472,opj,,.cache/worker dec opj 1 1 2 230 -1 0 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-opj1 6
+2,230,kdu1,-1,enc,0,6,2.10276,2853397778,2933721248,2752137446,kdu,,.cache/worker enc kdu 1 1 2 230 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/230/enc-kdu1 6
+2,230,kdu1,-1,dec,0,6,4.24201,1436417009,1414422649,1372621346,kdu,,.cache/worker dec kdu 1 1 2 230 -1 0 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-kdu1 6
+2,230,cpu1,-1,enc,0,6,0.57894,10952421499,10271592601,10363854712,CPU (1 threads),,.cache/worker enc cpu 1 1 2 230 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/230/enc-cpu1 6
+2,230,cpu1,-1,dec,0,6,2.84233,2110944294,2090090190,2179088111,CPU (1 threads),,.cache/worker dec cpu 1 1 2 230 -1 0 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-cpu1 6
+2,230,opj12,-1,enc,0,6,4.85117,1245377749,1236565856,1236814133,opj,,.cache/worker enc opj 12 1 2 230 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/230/enc-opj12 6
+2,230,opj12,-1,dec,0,6,13.41707,447191477,456832006,435253117,opj,,.cache/worker dec opj 12 1 2 230 -1 0 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-opj12 6
+2,230,kdu12,-1,enc,0,6,14.84338,408313620,404220516,401735098,kdu,,.cache/worker enc kdu 12 1 2 230 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/230/enc-kdu12 6
+2,230,kdu12,-1,dec,0,6,31.93887,187574703,187858876,191417994,kdu,,.cache/worker dec kdu 12 1 2 230 -1 0 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-kdu12 6
+2,230,cpu12,-1,enc,0,6,4.14686,1446876676,1498781328,1415916009,CPU (12 threads),,.cache/worker enc cpu 12 1 2 230 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/230/enc-cpu12 6
+2,230,cpu12,-1,dec,0,6,20.44177,294601823,293516600,289310078,CPU (12 threads),,.cache/worker dec cpu 12 1 2 230 -1 0 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-cpu12 6
+2,230,cpu24x2,-1,enc,0,6,4.26135,1408005315,1405196962,1571658809,CPU (24 threads),,.cache/worker enc cpu 24 2 2 230 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/230/enc-cpu24x2 6
+2,230,cpu24x2,-1,dec,0,6,19.39347,293528054,309382477,312718041,CPU (24 threads),,.cache/worker dec cpu 24 2 2 230 -1 0 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-cpu24x2 6
+2,250,opj24,-1,enc,0,6,4.7671,1270287314,1258627960,1241478728,opj,,.cache/worker enc opj 24 1 2 250 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/250/enc-opj24 6
+2,250,opj24,-1,dec,0,6,13.14426,467273305,456472895,425357397,opj,,.cache/worker dec opj 24 1 2 250 -1 0 3 1 .cache/camera/2k/250/enc-opj24 .cache/camera/2k/250/dec-opj24 6
+2,250,kdu24,-1,enc,0,6,12.94372,478509018,463545107,458464066,kdu,,.cache/worker enc kdu 24 1 2 250 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/250/enc-kdu24 6
+2,250,kdu24,-1,dec,0,6,28.20475,210766516,213453209,212730099,kdu,,.cache/worker dec kdu 24 1 2 250 -1 0 3 1 .cache/camera/2k/250/enc-opj24 .cache/camera/2k/250/dec-kdu24 6
+2,250,cpu24,-1,enc,0,6,4.13117,1452373886,1434552247,1512362083,CPU (24 threads),,.cache/worker enc cpu 24 1 2 250 -1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/250/enc-cpu24 6
+2,250,cpu24,-1,dec,0,6,19.27612,311265956,307699855,316886013,CPU (24 threads),,.cache/worker dec cpu 24 1 2 250 -1 0 3 1 .cache/camera/2k/250/enc-opj24 .cache/camera/2k/250/dec-cpu24 6
+2,230,opj24,-1,dec,1,6,38.97103,163409760,153910305,153960519,opj,,.cache/worker dec opj 24 1 2 230 -1 1 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-opj24-r1 6
+2,230,kdu24,-1,dec,1,6,72.48906,83569433,81665701,82771107,kdu,,.cache/worker dec kdu 24 1 2 230 -1 1 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-kdu24-r1 6
+2,230,cpu24,-1,dec,1,6,48.91628,122658551,124591476,121361299,CPU (24 threads),,.cache/worker dec cpu 24 1 2 230 -1 1 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-cpu24-r1 6
+2,230,opj24,-1,dec,2,6,88.00785,68316949,68175734,66644871,opj,,.cache/worker dec opj 24 1 2 230 -1 2 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-opj24-r2 6
+2,230,kdu24,-1,dec,2,6,186.76464,32550194,32091285,32125995,kdu,,.cache/worker dec kdu 24 1 2 230 -1 2 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-kdu24-r2 6
+2,230,cpu24,-1,dec,2,6,132.20856,47417589,44834047,45382839,CPU (24 threads),,.cache/worker dec cpu 24 1 2 230 -1 2 3 1 .cache/camera/2k/230/enc-opj24 .cache/camera/2k/230/dec-cpu24-r2 6
+4,50,opj24,-1,enc,0,6,1.11024,5404234431,5367121258,5435492750,opj,,.cache/worker enc opj 24 1 4 50 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/50/enc-opj24 6
+4,50,opj24,-1,dec,0,6,4.40454,1362229843,1362720879,1356077406,opj,,.cache/worker dec opj 24 1 4 50 -1 0 3 1 .cache/camera/4k/50/enc-opj24 .cache/camera/4k/50/dec-opj24 6
+4,50,kdu24,-1,enc,0,6,10.40457,608498113,576669562,562970429,kdu,,.cache/worker enc kdu 24 1 4 50 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/50/enc-kdu24 6
+4,50,kdu24,-1,dec,0,6,17.57102,341721199,341471387,334598564,kdu,,.cache/worker dec kdu 24 1 4 50 -1 0 3 1 .cache/camera/4k/50/enc-opj24 .cache/camera/4k/50/dec-kdu24 6
+4,50,cpu24,-1,enc,0,6,1.48619,4037167423,4226199379,3972898813,CPU (24 threads),,.cache/worker enc cpu 24 1 4 50 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/50/enc-cpu24 6
+4,50,cpu24,-1,dec,0,6,16.51827,368079498,363234091,359948741,CPU (24 threads),,.cache/worker dec cpu 24 1 4 50 -1 0 3 1 .cache/camera/4k/50/enc-opj24 .cache/camera/4k/50/dec-cpu24 6
+4,100,opj24,-1,enc,0,6,1.07876,5561921120,5227289313,5883772592,opj,,.cache/worker enc opj 24 1 4 100 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/100/enc-opj24 6
+4,100,opj24,-1,dec,0,6,3.96548,1513059423,1496102525,1530733283,opj,,.cache/worker dec opj 24 1 4 100 -1 0 3 1 .cache/camera/4k/100/enc-opj24 .cache/camera/4k/100/dec-opj24 6
+4,100,kdu24,-1,enc,0,6,8.20925,731656427,683146493,730882685,kdu,,.cache/worker enc kdu 24 1 4 100 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/100/enc-kdu24 6
+4,100,kdu24,-1,dec,0,6,16.48774,370880726,363906777,354412840,kdu,,.cache/worker dec kdu 24 1 4 100 -1 0 3 1 .cache/camera/4k/100/enc-opj24 .cache/camera/4k/100/dec-kdu24 6
+4,100,cpu24,-1,enc,0,6,1.41051,4253776012,4415850594,4213279715,CPU (24 threads),,.cache/worker enc cpu 24 1 4 100 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/100/enc-cpu24 6
+4,100,cpu24,-1,dec,0,6,13.72981,437005228,439976026,416359593,CPU (24 threads),,.cache/worker dec cpu 24 1 4 100 -1 0 3 1 .cache/camera/4k/100/enc-opj24 .cache/camera/4k/100/dec-cpu24 6
+4,150,opj24,-1,enc,0,6,1.04332,5750846600,5716288544,5780038533,opj,,.cache/worker enc opj 24 1 4 150 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/150/enc-opj24 6
+4,150,opj24,-1,dec,0,6,4.15859,1466142114,1442795398,1402147341,opj,,.cache/worker dec opj 24 1 4 150 -1 0 3 1 .cache/camera/4k/150/enc-opj24 .cache/camera/4k/150/dec-opj24 6
+4,150,kdu24,-1,enc,0,6,7.77919,792810106,766845488,771288763,kdu,,.cache/worker enc kdu 24 1 4 150 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/150/enc-kdu24 6
+4,150,kdu24,-1,dec,0,6,15.49294,387273194,419201196,372599114,kdu,,.cache/worker dec kdu 24 1 4 150 -1 0 3 1 .cache/camera/4k/150/enc-opj24 .cache/camera/4k/150/dec-kdu24 6
+4,150,cpu24,-1,enc,0,6,1.37254,4371464568,4390706098,4359634457,CPU (24 threads),,.cache/worker enc cpu 24 1 4 150 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/150/enc-cpu24 6
+4,150,cpu24,-1,dec,0,6,12.67985,476368821,464803888,473191720,CPU (24 threads),,.cache/worker dec cpu 24 1 4 150 -1 0 3 1 .cache/camera/4k/150/enc-opj24 .cache/camera/4k/150/dec-cpu24 6
+4,200,opj24,-1,enc,0,6,1.07786,5660618750,5566594259,5483826016,opj,,.cache/worker enc opj 24 1 4 200 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/200/enc-opj24 6
+4,200,opj24,-1,dec,0,6,4.28217,1394302015,1402693200,1401157867,opj,,.cache/worker dec opj 24 1 4 200 -1 0 3 1 .cache/camera/4k/200/enc-opj24 .cache/camera/4k/200/dec-opj24 6
+4,200,kdu24,-1,enc,0,6,7.13043,853286757,837365218,841463979,kdu,,.cache/worker enc kdu 24 1 4 200 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/200/enc-kdu24 6
+4,200,kdu24,-1,dec,0,6,15.1135,401721277,396996063,388670666,kdu,,.cache/worker dec kdu 24 1 4 200 -1 0 3 1 .cache/camera/4k/200/enc-opj24 .cache/camera/4k/200/dec-kdu24 6
+4,200,cpu24,-1,enc,0,6,1.29957,4637770214,4531079436,4616917018,CPU (24 threads),,.cache/worker enc cpu 24 1 4 200 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/200/enc-cpu24 6
+4,200,cpu24,-1,dec,0,6,11.79437,528776731,508717181,500213067,CPU (24 threads),,.cache/worker dec cpu 24 1 4 200 -1 0 3 1 .cache/camera/4k/200/enc-opj24 .cache/camera/4k/200/dec-cpu24 6
+4,230,opj24,-1,enc,0,6,1.00303,5981889589,6100486044,5722338179,opj,,.cache/worker enc opj 24 1 4 230 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-opj24 6
+4,230,opj24,-1,dec,0,6,4.29382,1397358504,1389262247,1430548700,opj,,.cache/worker dec opj 24 1 4 230 -1 0 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-opj24 6
+4,230,kdu24,-1,enc,0,6,6.63829,902228784,937970885,903847295,kdu,,.cache/worker enc kdu 24 1 4 230 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-kdu24 6
+4,230,kdu24,-1,dec,0,6,14.85896,403796742,408198743,402495089,kdu,,.cache/worker dec kdu 24 1 4 230 -1 0 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-kdu24 6
+4,230,cpu24,-1,enc,0,6,1.28813,4832668482,4657921392,4583270775,CPU (24 threads),,.cache/worker enc cpu 24 1 4 230 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-cpu24 6
+4,230,cpu24,-1,dec,0,6,11.35269,596351504,528509319,527946139,CPU (24 threads),,.cache/worker dec cpu 24 1 4 230 -1 0 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-cpu24 6
+4,230,opj1,-1,enc,0,6,0.23345,25915278927,25700979410,25674669020,opj,,.cache/worker enc opj 1 1 4 230 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-opj1 6
+4,230,opj1,-1,dec,0,6,1.69174,3590736481,3546634762,3505586110,opj,,.cache/worker dec opj 1 1 4 230 -1 0 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-opj1 6
+4,230,kdu1,-1,enc,0,6,1.11327,5389542494,5439667937,5349868197,kdu,,.cache/worker enc kdu 1 1 4 230 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-kdu1 6
+4,230,kdu1,-1,dec,0,6,3.14747,1906290439,1870619713,1954279797,kdu,,.cache/worker dec kdu 1 1 4 230 -1 0 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-kdu1 6
+4,230,cpu1,-1,enc,0,6,0.18344,33884608548,32566788808,32708985634,CPU (1 threads),,.cache/worker enc cpu 1 1 4 230 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-cpu1 6
+4,230,cpu1,-1,dec,0,6,1.77496,3380350861,3370041068,3415382004,CPU (1 threads),,.cache/worker dec cpu 1 1 4 230 -1 0 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-cpu1 6
+4,230,opj12,-1,enc,0,6,1.02503,5857837546,5844806350,5853503359,opj,,.cache/worker enc opj 12 1 4 230 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-opj12 6
+4,230,opj12,-1,dec,0,6,4.17388,1437512243,1505552979,1420636150,opj,,.cache/worker dec opj 12 1 4 230 -1 0 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-opj12 6
+4,230,kdu12,-1,enc,0,6,7.22207,887636414,821159226,830787114,kdu,,.cache/worker enc kdu 12 1 4 230 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-kdu12 6
+4,230,kdu12,-1,dec,0,6,15.07081,398120535,398159016,397444846,kdu,,.cache/worker dec kdu 12 1 4 230 -1 0 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-kdu12 6
+4,230,cpu12,-1,enc,0,6,1.25683,4773916917,4625256174,4820831248,CPU (12 threads),,.cache/worker enc cpu 12 1 4 230 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-cpu12 6
+4,230,cpu12,-1,dec,0,6,10.74787,558250392,544720967,560813820,CPU (12 threads),,.cache/worker dec cpu 12 1 4 230 -1 0 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-cpu12 6
+4,230,cpu24x2,-1,enc,0,6,1.1566,5187632565,5062091073,5743361642,CPU (24 threads),,.cache/worker enc cpu 24 2 4 230 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/230/enc-cpu24x2 6
+4,230,cpu24x2,-1,dec,0,6,10.16508,589195345,590255776,612512659,CPU (24 threads),,.cache/worker dec cpu 24 2 4 230 -1 0 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-cpu24x2 6
+4,250,opj24,-1,enc,0,6,1.02293,5863550977,6261042755,5865519031,opj,,.cache/worker enc opj 24 1 4 250 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/250/enc-opj24 6
+4,250,opj24,-1,dec,0,6,4.26463,1413570083,1404373378,1406922071,opj,,.cache/worker dec opj 24 1 4 250 -1 0 3 1 .cache/camera/4k/250/enc-opj24 .cache/camera/4k/250/dec-opj24 6
+4,250,kdu24,-1,enc,0,6,6.62618,905499328,952151415,904597571,kdu,,.cache/worker enc kdu 24 1 4 250 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/250/enc-kdu24 6
+4,250,kdu24,-1,dec,0,6,14.48733,417619909,408068843,414155073,kdu,,.cache/worker dec kdu 24 1 4 250 -1 0 3 1 .cache/camera/4k/250/enc-opj24 .cache/camera/4k/250/dec-kdu24 6
+4,250,cpu24,-1,enc,0,6,1.26563,4740707305,4761425014,4633307384,CPU (24 threads),,.cache/worker enc cpu 24 1 4 250 -1 0 3 1 .cache/camera/4k/ref .cache/camera/4k/250/enc-cpu24 6
+4,250,cpu24,-1,dec,0,6,10.78161,543630856,570507287,556503309,CPU (24 threads),,.cache/worker dec cpu 24 1 4 250 -1 0 3 1 .cache/camera/4k/250/enc-opj24 .cache/camera/4k/250/dec-cpu24 6
+4,230,opj24,-1,dec,1,6,14.11747,428450838,425005207,424521994,opj,,.cache/worker dec opj 24 1 4 230 -1 1 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-opj24-r1 6
+4,230,kdu24,-1,dec,1,6,36.93605,163694213,159345220,162442914,kdu,,.cache/worker dec kdu 24 1 4 230 -1 1 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-kdu24-r1 6
+4,230,cpu24,-1,dec,1,6,23.55399,276769992,254733939,239056346,CPU (24 threads),,.cache/worker dec cpu 24 1 4 230 -1 1 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-cpu24-r1 6
+4,230,opj24,-1,dec,2,6,34.53632,179554364,173730169,173499072,opj,,.cache/worker dec opj 24 1 4 230 -1 2 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-opj24-r2 6
+4,230,kdu24,-1,dec,2,6,82.20368,72989434,74448364,72531502,kdu,,.cache/worker dec kdu 24 1 4 230 -1 2 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-kdu24-r2 6
+4,230,cpu24,-1,dec,2,6,61.27035,99723395,97926656,97705686,CPU (24 threads),,.cache/worker dec cpu 24 1 4 230 -1 2 3 1 .cache/camera/4k/230/enc-opj24 .cache/camera/4k/230/dec-cpu24-r2 6
+2,150,opj24,0,enc,0,1,5.49808,197482507,181881668,170663274,opj,,.cache/worker enc opj 24 1 2 150 0 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style0 1
+2,150,opj24,0,dec,0,1,17.48695,65617125,57185503,57031439,opj,,.cache/worker dec opj 24 1 2 150 0 0 3 1 .cache/camera/2k/150/enc-style0 .cache/camera/2k/150/dec-style0 1
+2,150,opj24,1,enc,0,1,7.0465,154533336,141914467,140929253,opj,,.cache/worker enc opj 24 1 2 150 1 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style1 1
+2,150,opj24,1,dec,0,1,18.15953,62166537,55067507,54168682,opj,,.cache/worker dec opj 24 1 2 150 1 0 3 1 .cache/camera/2k/150/enc-style1 .cache/camera/2k/150/dec-style1 1
+2,150,opj24,2,enc,0,1,5.76132,181681371,173571426,169696008,opj,,.cache/worker enc opj 24 1 2 150 2 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style2 1
+2,150,opj24,2,dec,0,1,15.58995,67613952,64143878,56232346,opj,,.cache/worker dec opj 24 1 2 150 2 0 3 1 .cache/camera/2k/150/enc-style2 .cache/camera/2k/150/dec-style2 1
+2,150,opj24,3,enc,0,1,6.97598,150153544,143348954,140191268,opj,,.cache/worker enc opj 24 1 2 150 3 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style3 1
+2,150,opj24,3,dec,0,1,18.32533,61872376,54569277,51568589,opj,,.cache/worker dec opj 24 1 2 150 3 0 3 1 .cache/camera/2k/150/enc-style3 .cache/camera/2k/150/dec-style3 1
+2,150,opj24,4,enc,0,1,5.75058,182663302,172963200,173895407,opj,,.cache/worker enc opj 24 1 2 150 4 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style4 1
+2,150,opj24,4,dec,0,1,17.42714,66166825,57378956,57381750,opj,,.cache/worker dec opj 24 1 2 150 4 0 3 1 .cache/camera/2k/150/enc-style4 .cache/camera/2k/150/dec-style4 1
+2,150,opj24,5,enc,0,1,6.29678,162251486,158811443,145295706,opj,,.cache/worker enc opj 24 1 2 150 5 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style5 1
+2,150,opj24,5,dec,0,1,18.15766,63547177,55073164,54161769,opj,,.cache/worker dec opj 24 1 2 150 5 0 3 1 .cache/camera/2k/150/enc-style5 .cache/camera/2k/150/dec-style5 1
+2,150,opj24,6,enc,0,1,5.64832,184677519,177043944,175457628,opj,,.cache/worker enc opj 24 1 2 150 6 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style6 1
+2,150,opj24,6,dec,0,1,17.31373,65224911,57757621,55630825,opj,,.cache/worker dec opj 24 1 2 150 6 0 3 1 .cache/camera/2k/150/enc-style6 .cache/camera/2k/150/dec-style6 1
+2,150,opj24,7,enc,0,1,6.79999,153776844,147059063,141426435,opj,,.cache/worker enc opj 24 1 2 150 7 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style7 1
+2,150,opj24,7,dec,0,1,18.27397,64570243,54722643,54062598,opj,,.cache/worker dec opj 24 1 2 150 7 0 3 1 .cache/camera/2k/150/enc-style7 .cache/camera/2k/150/dec-style7 1
+2,150,opj24,8,enc,0,1,5.85074,181359344,170645186,170918604,opj,,.cache/worker enc opj 24 1 2 150 8 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style8 1
+2,150,opj24,8,dec,0,1,14.8922,67466663,67149245,56483136,opj,,.cache/worker dec opj 24 1 2 150 8 0 3 1 .cache/camera/2k/150/enc-style8 .cache/camera/2k/150/dec-style8 1
+2,150,opj24,9,enc,0,1,7.0496,150698845,141852101,140446389,opj,,.cache/worker enc opj 24 1 2 150 9 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style9 1
+2,150,opj24,9,dec,0,1,15.69737,64623042,63704943,53565486,opj,,.cache/worker dec opj 24 1 2 150 9 0 3 1 .cache/camera/2k/150/enc-style9 .cache/camera/2k/150/dec-style9 1
+2,150,opj24,10,enc,0,1,5.74394,178265282,174096403,169019132,opj,,.cache/worker enc opj 24 1 2 150 10 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style10 1
+2,150,opj24,10,dec,0,1,14.9851,68431902,66732938,56229692,opj,,.cache/worker dec opj 24 1 2 150 10 0 3 1 .cache/camera/2k/150/enc-style10 .cache/camera/2k/150/dec-style10 1
+2,150,opj24,11,enc,0,1,7.03581,149682552,141118865,142130059,opj,,.cache/worker enc opj 24 1 2 150 11 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style11 1
+2,150,opj24,11,dec,0,1,18.21972,62334917,54265339,54885576,opj,,.cache/worker dec opj 24 1 2 150 11 0 3 1 .cache/camera/2k/150/enc-style11 .cache/camera/2k/150/dec-style11 1
+2,150,opj24,12,enc,0,1,5.28252,180893940,189303632,208114886,opj,,.cache/worker enc opj 24 1 2 150 12 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style12 1
+2,150,opj24,12,dec,0,1,15.26154,65524170,59259572,67515410,opj,,.cache/worker dec opj 24 1 2 150 12 0 3 1 .cache/camera/2k/150/enc-style12 .cache/camera/2k/150/dec-style12 1
+2,150,opj24,13,enc,0,1,7.00289,149841924,142798275,141688051,opj,,.cache/worker enc opj 24 1 2 150 13 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style13 1
+2,150,opj24,13,dec,0,1,16.016,62837267,58765813,62437581,opj,,.cache/worker dec opj 24 1 2 150 13 0 3 1 .cache/camera/2k/150/enc-style13 .cache/camera/2k/150/dec-style13 1
+2,150,opj24,14,enc,0,1,5.68795,182704577,175810244,173535947,opj,,.cache/worker enc opj 24 1 2 150 14 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style14 1
+2,150,opj24,14,dec,0,1,12.33059,81539502,81099099,71278456,opj,,.cache/worker dec opj 24 1 2 150 14 0 3 1 .cache/camera/2k/150/enc-style14 .cache/camera/2k/150/dec-style14 1
+2,150,opj24,15,enc,0,1,6.94679,152115243,142285590,143951312,opj,,.cache/worker enc opj 24 1 2 150 15 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style15 1
+2,150,opj24,15,dec,0,1,18.14531,62300418,53787573,55110667,opj,,.cache/worker dec opj 24 1 2 150 15 0 3 1 .cache/camera/2k/150/enc-style15 .cache/camera/2k/150/dec-style15 1
+2,150,opj24,16,enc,0,1,5.86221,180676253,170449358,170584147,opj,,.cache/worker enc opj 24 1 2 150 16 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style16 1
+2,150,opj24,16,dec,0,1,17.10365,65813652,58467043,55883222,opj,,.cache/worker dec opj 24 1 2 150 16 0 3 1 .cache/camera/2k/150/enc-style16 .cache/camera/2k/150/dec-style16 1
+2,150,opj24,17,enc,0,1,6.97172,149828794,142854635,143436531,opj,,.cache/worker enc opj 24 1 2 150 17 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style17 1
+2,150,opj24,17,dec,0,1,15.75036,64122229,63490608,55279327,opj,,.cache/worker dec opj 24 1 2 150 17 0 3 1 .cache/camera/2k/150/enc-style17 .cache/camera/2k/150/dec-style17 1
+2,150,opj24,18,enc,0,1,5.73123,180702162,174482750,171015470,opj,,.cache/worker enc opj 24 1 2 150 18 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style18 1
+2,150,opj24,18,dec,0,1,14.72892,68700433,67893656,65355719,opj,,.cache/worker dec opj 24 1 2 150 18 0 3 1 .cache/camera/2k/150/enc-style18 .cache/camera/2k/150/dec-style18 1
+2,150,opj24,19,enc,0,1,6.97328,153129719,143404476,142459837,opj,,.cache/worker enc opj 24 1 2 150 19 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style19 1
+2,150,opj24,19,dec,0,1,17.6068,78411987,55749481,56796223,opj,,.cache/worker dec opj 24 1 2 150 19 0 3 1 .cache/camera/2k/150/enc-style19 .cache/camera/2k/150/dec-style19 1
+2,150,opj24,20,enc,0,1,5.63665,183311893,177410387,174213313,opj,,.cache/worker enc opj 24 1 2 150 20 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style20 1
+2,150,opj24,20,dec,0,1,17.46206,64305905,55121002,57267005,opj,,.cache/worker dec opj 24 1 2 150 20 0 3 1 .cache/camera/2k/150/enc-style20 .cache/camera/2k/150/dec-style20 1
+2,150,opj24,21,enc,0,1,6.50489,153730610,142985583,157787678,opj,,.cache/worker enc opj 24 1 2 150 21 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style21 1
+2,150,opj24,21,dec,0,1,16.33691,65662241,61211074,59631603,opj,,.cache/worker dec opj 24 1 2 150 21 0 3 1 .cache/camera/2k/150/enc-style21 .cache/camera/2k/150/dec-style21 1
+2,150,opj24,22,enc,0,1,5.08197,196774273,199566982,173027103,opj,,.cache/worker enc opj 24 1 2 150 22 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style22 1
+2,150,opj24,22,dec,0,1,17.33115,65254174,57699586,56507230,opj,,.cache/worker dec opj 24 1 2 150 22 0 3 1 .cache/camera/2k/150/enc-style22 .cache/camera/2k/150/dec-style22 1
+2,150,opj24,23,enc,0,1,6.85651,154495483,145823267,145846803,opj,,.cache/worker enc opj 24 1 2 150 23 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style23 1
+2,150,opj24,23,dec,0,1,18.18933,69140695,54977275,53059645,opj,,.cache/worker dec opj 24 1 2 150 23 0 3 1 .cache/camera/2k/150/enc-style23 .cache/camera/2k/150/dec-style23 1
+2,150,opj24,24,enc,0,1,5.87489,178667134,170215957,168028541,opj,,.cache/worker enc opj 24 1 2 150 24 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style24 1
+2,150,opj24,24,dec,0,1,15.55758,66680908,64277340,55864854,opj,,.cache/worker dec opj 24 1 2 150 24 0 3 1 .cache/camera/2k/150/enc-style24 .cache/camera/2k/150/dec-style24 1
+2,150,opj24,25,enc,0,1,7.04671,148422174,141910277,140197484,opj,,.cache/worker enc opj 24 1 2 150 25 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style25 1
+2,150,opj24,25,dec,0,1,16.15754,65849967,61890604,55079030,opj,,.cache/worker dec opj 24 1 2 150 25 0 3 1 .cache/camera/2k/150/enc-style25 .cache/camera/2k/150/dec-style25 1
+2,150,opj24,26,enc,0,1,5.55155,180129905,170995776,205094922,opj,,.cache/worker enc opj 24 1 2 150 26 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style26 1
+2,150,opj24,26,dec,0,1,17.47274,74323423,57232016,55585569,opj,,.cache/worker dec opj 24 1 2 150 26 0 3 1 .cache/camera/2k/150/enc-style26 .cache/camera/2k/150/dec-style26 1
+2,150,opj24,27,enc,0,1,7.03381,150678033,142170426,141171384,opj,,.cache/worker enc opj 24 1 2 150 27 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style27 1
+2,150,opj24,27,dec,0,1,15.26644,67551587,65503148,63038542,opj,,.cache/worker dec opj 24 1 2 150 27 0 3 1 .cache/camera/2k/150/enc-style27 .cache/camera/2k/150/dec-style27 1
+2,150,opj24,28,enc,0,1,5.44235,183744125,173886677,186956424,opj,,.cache/worker enc opj 24 1 2 150 28 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style28 1
+2,150,opj24,28,dec,0,1,17.51261,68135857,57101697,56311473,opj,,.cache/worker dec opj 24 1 2 150 28 0 3 1 .cache/camera/2k/150/enc-style28 .cache/camera/2k/150/dec-style28 1
+2,150,opj24,29,enc,0,1,6.94221,155936185,142431692,144046293,opj,,.cache/worker enc opj 24 1 2 150 29 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style29 1
+2,150,opj24,29,dec,0,1,18.04715,62298462,54073353,55410414,opj,,.cache/worker dec opj 24 1 2 150 29 0 3 1 .cache/camera/2k/150/enc-style29 .cache/camera/2k/150/dec-style29 1
+2,150,opj24,30,enc,0,1,5.69582,181360462,175567205,171159896,opj,,.cache/worker enc opj 24 1 2 150 30 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style30 1
+2,150,opj24,30,dec,0,1,16.54213,67775419,60313786,60451717,opj,,.cache/worker dec opj 24 1 2 150 30 0 3 1 .cache/camera/2k/150/enc-style30 .cache/camera/2k/150/dec-style30 1
+2,150,opj24,31,enc,0,1,6.01491,166253661,167699530,144318524,opj,,.cache/worker enc opj 24 1 2 150 31 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style31 1
+2,150,opj24,31,dec,0,1,18.17015,61739682,54472272,55035311,opj,,.cache/worker dec opj 24 1 2 150 31 0 3 1 .cache/camera/2k/150/enc-style31 .cache/camera/2k/150/dec-style31 1
+2,150,opj24,32,enc,0,1,5.26804,193212292,189824000,186602342,opj,,.cache/worker enc opj 24 1 2 150 32 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style32 1
+2,150,opj24,32,dec,0,1,16.84018,70369856,57913432,59381790,opj,,.cache/worker dec opj 24 1 2 150 32 0 3 1 .cache/camera/2k/150/enc-style32 .cache/camera/2k/150/dec-style32 1
+2,150,opj24,33,enc,0,1,6.50082,171827485,153826779,143387435,opj,,.cache/worker enc opj 24 1 2 150 33 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style33 1
+2,150,opj24,33,dec,0,1,14.89934,67117051,57420441,67515689,opj,,.cache/worker dec opj 24 1 2 150 33 0 3 1 .cache/camera/2k/150/enc-style33 .cache/camera/2k/150/dec-style33 1
+2,150,opj24,34,enc,0,1,5.7652,180741622,173454446,172668971,opj,,.cache/worker enc opj 24 1 2 150 34 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style34 1
+2,150,opj24,34,dec,0,1,17.97075,64475123,55645980,55618254,opj,,.cache/worker dec opj 24 1 2 150 34 0 3 1 .cache/camera/2k/150/enc-style34 .cache/camera/2k/150/dec-style34 1
+2,150,opj24,35,enc,0,1,6.70451,168506167,149153315,140105228,opj,,.cache/worker enc opj 24 1 2 150 35 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style35 1
+2,150,opj24,35,dec,0,1,16.12688,67176972,62008282,54479604,opj,,.cache/worker dec opj 24 1 2 150 35 0 3 1 .cache/camera/2k/150/enc-style35 .cache/camera/2k/150/dec-style35 1
+2,150,opj24,36,enc,0,1,5.64964,198456408,177002529,171984273,opj,,.cache/worker enc opj 24 1 2 150 36 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style36 1
+2,150,opj24,36,dec,0,1,17.45934,66973672,57275944,56048460,opj,,.cache/worker dec opj 24 1 2 150 36 0 3 1 .cache/camera/2k/150/enc-style36 .cache/camera/2k/150/dec-style36 1
+2,150,opj24,37,enc,0,1,6.91578,155281657,144596831,142209117,opj,,.cache/worker enc opj 24 1 2 150 37 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style37 1
+2,150,opj24,37,dec,0,1,17.67597,61655108,56573997,54937397,opj,,.cache/worker dec opj 24 1 2 150 37 0 3 1 .cache/camera/2k/150/enc-style37 .cache/camera/2k/150/dec-style37 1
+2,150,opj24,38,enc,0,1,5.72643,179695718,174628992,171945093,opj,,.cache/worker enc opj 24 1 2 150 38 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style38 1
+2,150,opj24,38,dec,0,1,17.5439,65831949,56999873,56467841,opj,,.cache/worker dec opj 24 1 2 150 38 0 3 1 .cache/camera/2k/150/enc-style38 .cache/camera/2k/150/dec-style38 1
+2,150,opj24,39,enc,0,1,6.76698,151701728,147776515,142912462,opj,,.cache/worker enc opj 24 1 2 150 39 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style39 1
+2,150,opj24,39,dec,0,1,18.09831,64014119,55253766,54129503,opj,,.cache/worker dec opj 24 1 2 150 39 0 3 1 .cache/camera/2k/150/enc-style39 .cache/camera/2k/150/dec-style39 1
+2,150,opj24,40,enc,0,1,5.89261,179114241,169629383,169704110,opj,,.cache/worker enc opj 24 1 2 150 40 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style40 1
+2,150,opj24,40,dec,0,1,15.82168,68578005,63204409,62759607,opj,,.cache/worker dec opj 24 1 2 150 40 0 3 1 .cache/camera/2k/150/enc-style40 .cache/camera/2k/150/dec-style40 1
+2,150,opj24,41,enc,0,1,7.12769,157429825,140297842,139398041,opj,,.cache/worker enc opj 24 1 2 150 41 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style41 1
+2,150,opj24,41,dec,0,1,17.97601,62419352,55629708,54682765,opj,,.cache/worker dec opj 24 1 2 150 41 0 3 1 .cache/camera/2k/150/enc-style41 .cache/camera/2k/150/dec-style41 1
+2,150,opj24,42,enc,0,1,5.48058,182462516,179476564,185260672,opj,,.cache/worker enc opj 24 1 2 150 42 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style42 1
+2,150,opj24,42,dec,0,1,14.6547,67083248,68763496,68237471,opj,,.cache/worker dec opj 24 1 2 150 42 0 3 1 .cache/camera/2k/150/enc-style42 .cache/camera/2k/150/dec-style42 1
+2,150,opj24,43,enc,0,1,6.54044,156717890,152894921,145892618,opj,,.cache/worker enc opj 24 1 2 150 43 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style43 1
+2,150,opj24,43,dec,0,1,15.21794,65711897,65919527,63884149,opj,,.cache/worker dec opj 24 1 2 150 43 0 3 1 .cache/camera/2k/150/enc-style43 .cache/camera/2k/150/dec-style43 1
+2,150,opj24,44,enc,0,1,5.68013,183985767,176052444,173932770,opj,,.cache/worker enc opj 24 1 2 150 44 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style44 1
+2,150,opj24,44,dec,0,1,14.69818,68304726,59235059,68035638,opj,,.cache/worker dec opj 24 1 2 150 44 0 3 1 .cache/camera/2k/150/enc-style44 .cache/camera/2k/150/dec-style44 1
+2,150,opj24,45,enc,0,1,6.99989,176323209,142859315,142165119,opj,,.cache/worker enc opj 24 1 2 150 45 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style45 1
+2,150,opj24,45,dec,0,1,18.04929,63063964,54156670,55403849,opj,,.cache/worker dec opj 24 1 2 150 45 0 3 1 .cache/camera/2k/150/enc-style45 .cache/camera/2k/150/dec-style45 1
+2,150,opj24,46,enc,0,1,5.75812,182570068,173667733,170484138,opj,,.cache/worker enc opj 24 1 2 150 46 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style46 1
+2,150,opj24,46,dec,0,1,17.11979,66610650,58411941,57764745,opj,,.cache/worker dec opj 24 1 2 150 46 0 3 1 .cache/camera/2k/150/enc-style46 .cache/camera/2k/150/dec-style46 1
+2,150,opj24,47,enc,0,1,6.85606,153924832,145133122,145856302,opj,,.cache/worker enc opj 24 1 2 150 47 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style47 1
+2,150,opj24,47,dec,0,1,17.76994,62555677,56274807,55073652,opj,,.cache/worker dec opj 24 1 2 150 47 0 3 1 .cache/camera/2k/150/enc-style47 .cache/camera/2k/150/dec-style47 1
+2,150,opj24,48,enc,0,1,5.79421,179660100,171666227,172586002,opj,,.cache/worker enc opj 24 1 2 150 48 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style48 1
+2,150,opj24,48,dec,0,1,14.81709,70119274,67081363,67489640,opj,,.cache/worker dec opj 24 1 2 150 48 0 3 1 .cache/camera/2k/150/enc-style48 .cache/camera/2k/150/dec-style48 1
+2,150,opj24,49,enc,0,1,6.99941,148309175,142554190,142869232,opj,,.cache/worker enc opj 24 1 2 150 49 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style49 1
+2,150,opj24,49,dec,0,1,18.91463,62731042,52869125,52780291,opj,,.cache/worker dec opj 24 1 2 150 49 0 3 1 .cache/camera/2k/150/enc-style49 .cache/camera/2k/150/dec-style49 1
+2,150,opj24,50,enc,0,1,5.7629,185416133,173523726,170936832,opj,,.cache/worker enc opj 24 1 2 150 50 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style50 1
+2,150,opj24,50,dec,0,1,17.65724,64750148,55579145,56633988,opj,,.cache/worker dec opj 24 1 2 150 50 0 3 1 .cache/camera/2k/150/enc-style50 .cache/camera/2k/150/dec-style50 1
+2,150,opj24,51,enc,0,1,7.06045,153808621,141633996,141194151,opj,,.cache/worker enc opj 24 1 2 150 51 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style51 1
+2,150,opj24,51,dec,0,1,17.90019,63357425,55865344,53263015,opj,,.cache/worker dec opj 24 1 2 150 51 0 3 1 .cache/camera/2k/150/enc-style51 .cache/camera/2k/150/dec-style51 1
+2,150,opj24,52,enc,0,1,5.36553,183326560,189861783,186374878,opj,,.cache/worker enc opj 24 1 2 150 52 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style52 1
+2,150,opj24,52,dec,0,1,17.2648,64254363,57921324,57733667,opj,,.cache/worker dec opj 24 1 2 150 52 0 3 1 .cache/camera/2k/150/enc-style52 .cache/camera/2k/150/dec-style52 1
+2,150,opj24,53,enc,0,1,6.90286,153248095,144867526,143941745,opj,,.cache/worker enc opj 24 1 2 150 53 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style53 1
+2,150,opj24,53,dec,0,1,18.57668,63661363,53497323,53830943,opj,,.cache/worker dec opj 24 1 2 150 53 0 3 1 .cache/camera/2k/150/enc-style53 .cache/camera/2k/150/dec-style53 1
+2,150,opj24,54,enc,0,1,5.5138,182052004,181363116,173717737,opj,,.cache/worker enc opj 24 1 2 150 54 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style54 1
+2,150,opj24,54,dec,0,1,15.73952,63534327,59035180,64410662,opj,,.cache/worker dec opj 24 1 2 150 54 0 3 1 .cache/camera/2k/150/enc-style54 .cache/camera/2k/150/dec-style54 1
+2,150,opj24,55,enc,0,1,6.79888,153481007,147083087,144902934,opj,,.cache/worker enc opj 24 1 2 150 55 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style55 1
+2,150,opj24,55,dec,0,1,18.06313,61466892,55361388,53597402,opj,,.cache/worker dec opj 24 1 2 150 55 0 3 1 .cache/camera/2k/150/enc-style55 .cache/camera/2k/150/dec-style55 1
+2,150,opj24,56,enc,0,1,5.79436,179639987,172581672,172538093,opj,,.cache/worker enc opj 24 1 2 150 56 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style56 1
+2,150,opj24,56,dec,0,1,17.71991,65955424,56433691,55876098,opj,,.cache/worker dec opj 24 1 2 150 56 0 3 1 .cache/camera/2k/150/enc-style56 .cache/camera/2k/150/dec-style56 1
+2,150,opj24,57,enc,0,1,7.14814,148338717,139896619,139697928,opj,,.cache/worker enc opj 24 1 2 150 57 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style57 1
+2,150,opj24,57,dec,0,1,18.37205,63816195,53245416,54430507,opj,,.cache/worker dec opj 24 1 2 150 57 0 3 1 .cache/camera/2k/150/enc-style57 .cache/camera/2k/150/dec-style57 1
+2,150,opj24,58,enc,0,1,5.80299,183261470,172324876,171613359,opj,,.cache/worker enc opj 24 1 2 150 58 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style58 1
+2,150,opj24,58,dec,0,1,17.45451,67992338,57291798,55328354,opj,,.cache/worker dec opj 24 1 2 150 58 0 3 1 .cache/camera/2k/150/enc-style58 .cache/camera/2k/150/dec-style58 1
+2,150,opj24,59,enc,0,1,6.88616,152297801,145218884,139347129,opj,,.cache/worker enc opj 24 1 2 150 59 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style59 1
+2,150,opj24,59,dec,0,1,14.87469,67228303,67323982,57693650,opj,,.cache/worker dec opj 24 1 2 150 59 0 3 1 .cache/camera/2k/150/enc-style59 .cache/camera/2k/150/dec-style59 1
+2,150,opj24,60,enc,0,1,5.60939,182816389,178272615,171022874,opj,,.cache/worker enc opj 24 1 2 150 60 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style60 1
+2,150,opj24,60,dec,0,1,12.21593,126752983,81860341,58257666,opj,,.cache/worker dec opj 24 1 2 150 60 0 3 1 .cache/camera/2k/150/enc-style60 .cache/camera/2k/150/dec-style60 1
+2,150,opj24,61,enc,0,1,6.82064,152316098,146613772,141809082,opj,,.cache/worker enc opj 24 1 2 150 61 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style61 1
+2,150,opj24,61,dec,0,1,18.10095,62387157,54913652,55245734,opj,,.cache/worker dec opj 24 1 2 150 61 0 3 1 .cache/camera/2k/150/enc-style61 .cache/camera/2k/150/dec-style61 1
+2,150,opj24,62,enc,0,1,5.67481,182724760,176217403,173532386,opj,,.cache/worker enc opj 24 1 2 150 62 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style62 1
+2,150,opj24,62,dec,0,1,15.60079,65019446,59618683,64099322,opj,,.cache/worker dec opj 24 1 2 150 62 0 3 1 .cache/camera/2k/150/enc-style62 .cache/camera/2k/150/dec-style62 1
+2,150,opj24,63,enc,0,1,6.92774,153018885,144347157,143795013,opj,,.cache/worker enc opj 24 1 2 150 63 0 3 1 .cache/camera/2k/ref .cache/camera/2k/150/enc-style63 1
+2,150,opj24,63,dec,0,1,17.91882,64511160,53450182,55807238,opj,,.cache/worker dec opj 24 1 2 150 63 0 3 1 .cache/camera/2k/150/enc-style63 .cache/camera/2k/150/dec-style63 1
+2,0,opj24,64,enc,0,1,5.85997,182406436,170421771,170649446,opj,,.cache/worker enc opj 24 1 2 0 64 0 3 1 .cache/camera/2k/ref .cache/camera/2k/0/enc-style64 1
+2,0,opj24,64,dec,0,1,7.35571,137781835,135948849,132268631,opj,,.cache/worker dec opj 24 1 2 0 64 0 3 1 .cache/camera/2k/0/enc-style64 .cache/camera/2k/0/dec-style64 1

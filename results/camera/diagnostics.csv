@@ -1,0 +1,17 @@
+test,backend,slots,step,target,frames,trial,passed,cli_fps,wall_sec,fallbacks,messages
+scene5415-cuda-1-1-1,cuda,1,1,230,1,1,True,0.21,5.1245,1,
+scene4354-cuda-1-1-1,cuda,1,1,230,1,1,True,1.15,1.3213,0,
+scene4437-cuda-1-1-1,cuda,1,1,230,1,1,True,1.15,1.3075,0,
+scene970-cuda-1-1-1,cuda,1,1,230,1,1,True,0.18,5.995,1,
+scene4145-cuda-1-1-1,cuda,1,1,230,1,1,True,0.2,5.3403,1,
+scene7790-cuda-1-1-1,cuda,1,1,230,1,1,True,0.23,4.8294,1,
+batch-cuda-6-2-1,cuda,6,2,230,24,1,False,,13.9695,1,error: CUDA error: misaligned address at cudaStreamSynchronize(st)
+batch-cuda-6-4-1,cuda,6,4,230,24,1,False,,13.0505,1,error: CUDA error: misaligned address at cudaStreamSynchronize(st)
+batch-cuda-6-8-1,cuda,6,8,230,24,1,True,1.23,20.2717,0,
+batch-cuda-6-8-2,cuda,6,8,230,24,2,True,1.22,20.5356,0,
+batch-cuda-6-8-3,cuda,6,8,230,24,3,True,1.22,20.4657,0,
+batch-vulkan-6-2-1,vulkan,6,2,230,24,1,True,1.05,23.7824,4,
+batch-vulkan-6-4-1,vulkan,6,4,230,24,1,True,1.12,22.4098,4,
+batch-vulkan-6-8-1,vulkan,6,8,230,24,1,True,1.2,20.906,0,
+batch-vulkan-6-8-2,vulkan,6,8,230,24,2,True,1.21,20.677,0,
+batch-vulkan-6-8-3,vulkan,6,8,230,24,3,True,1.21,20.7254,0,

@@ -1,0 +1,6 @@
+1:   (skipped: test-media/real_4k_hdr_30s.mkv not found)
+1:   (skipped: test-media/real_4k_hdr_30s.mkv not found)
+1/2 Test #1: gail-tests .......................   Passed   56.22 sec
+2/2 Test #2: gail-api-test ....................   Passed    8.94 sec
+100% tests passed, 0 tests failed out of 2
+Total Test time (real) =  65.17 sec

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4K cinema | Blind picture comparison</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101518;color:#f7f9fa;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1104px;margin:auto;padding:34px 28px}h1{margin:6px 0 12px;font-size:clamp(27px,4vw,40px);letter-spacing:-.035em;line-height:1.12}
+.kicker{font-size:12px;color:#69dccc;font-weight:700;letter-spacing:.16em}
+p{color:#b8c7ce;margin:8px 0 18px}label,.note{font-size:13px;color:#afc1c9}label{display:grid;gap:6px}
+.controls{display:flex;flex-wrap:wrap;align-items:end;gap:14px;margin:26px 0 16px}
+select,button{padding:9px 12px;font:600 14px system-ui;color:#fff;border:1px solid #435359;border-radius:6px;background:#1a2429;cursor:pointer;min-height:42px}
+button:hover,select:hover{border-color:#91e9da}button:focus-visible,select:focus-visible{outline:2px solid #91e9da}
+.primary,button[aria-pressed=true]{background:#77dfcc;color:#102828;border-color:#77dfcc}
+#scene{min-width:160px}.gap{flex:1}figure{margin:0;min-width:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:22px 0}
+figcaption{font-size:16px;font-weight:650;margin-bottom:9px}img{width:100%;display:block;background:#090c0d;aspect-ratio:16/9}
+.caption{font-size:13px;font-variant-numeric:tabular-nums;color:#c6d2d8;margin-top:8px;min-height:20px}
+hr{border:0;border-top:1px solid #314148;margin:22px 0}.tools{display:flex;gap:10px;flex-wrap:wrap}
+strong{color:#fff}a{color:#77dfcc}.bottom{font-size:13px;max-width:940px}#label{font-weight:600;color:#d8e7ed}
+@media(max-width:760px){main{padding:24px 15px}.grid{grid-template-columns:1fr;gap:10px}.gap{display:none}.controls{gap:10px}}
+</style></head><body><main>
+<div class="kicker">DIGITAL CINEMA &nbsp; / &nbsp; JPEG 2000</div>
+<h1>Can you see a difference?</h1>
+<p>Compare two randomly assigned encoders. Decide which looks closer to the source, then reveal their names. Use the original to check fine detail and shadow noise.</p>
+<div class="controls">
+<label>Camera scene<select id="scene"></select></label>
+<label>Target<select id="rate"><option value="230">230 Mbit/s</option><option value="50">50 Mbit/s</option></select></label>
+<label>Pair<select id="pair"></select></label>
+<div class="gap"></div>
+<button id="shuffle">Reshuffle</button><button class="primary" id="reveal">Reveal labels</button>
+</div>
+<div id="label"></div>
+<div class="grid">
+<figure><figcaption id="la"></figcaption><img id="a" alt="Left sample" width="512" height="288"><div class="caption" id="aa"></div></figure>
+<figure><figcaption id="lb"></figcaption><img id="b" alt="Right sample" width="512" height="288"><div class="caption" id="bb"></div></figure>
+</div>
+<div class="tools">
+<button id="pic" aria-pressed="true">Reconstruction</button><button id="orig" aria-pressed="false">Show original</button>
+<button id="err" aria-pressed="false">Show amplified error</button>
+</div><p class="note" id="hint" aria-live="polite"></p>
+<hr>
+<p class="bottom"><strong>What you see</strong> &nbsp; Each preview shows the same central 512 × 288 pixels of a 4096 × 1716 frame. At full desktop width each source pixel occupies one CSS pixel. Previews are 8-bit sRGB. The scores after reveal describe the entire 12-bit XYZ frame. Darker error maps indicate less absolute Y′ error. This informal comparison cannot establish visibility on a cinema screen.</p>
+<p class="bottom">OpenJPEG decoded each stream. CPUs used 24 threads and GPUs used three frames in flight. All camera samples come from <a href="https://raw.pixls.us/">raw.pixls.us</a> under CC0. This file works offline.</p>
+</main><script>
+const data=/*DATA*/;
+const el=id=>document.getElementById(id);
+const scenes=[5415,4354,4437,970,4145,7790];
+for(const id of scenes)el('scene').add(new Option(data[id].scene,id));
+const options=Object.keys(data[5415].rates[230]);
+const pairs=[];
+for(let i=0;i<options.length;i++)for(let j=i+1;j<options.length;j++)pairs.push([options[i],options[j]]);
+for(const [i,p] of pairs.entries())el('pair').add(new Option(p.join(' / '),i));
+el('pair').value=String(pairs.findIndex(p=>p.includes('Kakadu')&&p.includes('libgail CUDA')));
+let visible=false, order, view='pic';
+function randomise(){
+  order=pairs[el('pair').value].slice();
+  if(crypto.getRandomValues(new Uint8Array(1))[0]<128)order.reverse();
+  visible=false;view='pic';draw();
+}
+function draw(){
+  const scene=data[el('scene').value], rate=el('rate').value;
+  el('label').textContent=scene.camera+'   /   '+scene.scene;
+  for(const [i,side] of ['a','b'].entries()){
+    const name=order[i], record=scene.rates[rate][name];
+    el(side).src=view==='orig'?scene.original:record[view==='pic'?'picture':'error'];
+    el(side).style.height='auto';
+    el('l'+side).textContent=view==='orig'?'Source':side.toUpperCase()+(visible?'   /   '+name:'');
+    el(side+side).textContent=visible&&view!=='orig'?record.psnr.toFixed(3)+' dB   ·   SSIM '+record.ssim.toFixed(5)+'   ·   '+record.bytes.toLocaleString('en-US')+' bytes':'';
+  }
+  for(const id of ['pic','orig','err'])el(id).setAttribute('aria-pressed',String(id===view));
+  el('reveal').textContent=visible?'Hide labels':'Reveal labels';
+  el('hint').textContent={pic:'Press and hold Space to compare both sides to the original. Release to return.',orig:'Both panels show the uncompressed reference.',err:'Absolute Y′ differences from the original. Each 12-bit code of error adds four grey levels, clipped to 255.'}[view];
+}
+for(const id of ['rate','scene','pair'])el(id).onchange=randomise;
+for(const id of ['pic','orig','err'])el(id).onclick=()=>{view=id;draw()};
+el('shuffle').onclick=randomise;
+el('reveal').onclick=()=>{visible=!visible;draw()};
+let previous=null;
+window.addEventListener('keydown',e=>{
+ if(e.code==='Space'&&e.target===document.body){e.preventDefault();if(previous===null){previous=view;view='orig';draw()}}
+});
+function restore(){if(previous!==null){view=previous;previous=null;draw()}}
+window.addEventListener('keyup',e=>{if(e.code==='Space')restore()});
+window.addEventListener('blur',restore);
+randomise();
+</script></body></html>
